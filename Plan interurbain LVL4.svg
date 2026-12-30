@@ -1,0 +1,1531 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="825.5mm"
+   height="582.08331mm"
+   viewBox="0 0 825.5 582.08331"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="Plan Réseaux TM.svg"
+   inkscape:export-batch-path="C:\Users\thoma\OneDrive\Bureau"
+   inkscape:export-batch-name=""
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.097659757"
+     inkscape:cx="271.35025"
+     inkscape:cy="629.73738"
+     inkscape:window-width="1920"
+     inkscape:window-height="1057"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="825.5"
+       height="582.08331"
+       id="page1"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Calque 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-625.30913,-467.61357)">
+    <g
+       style="font-family:Arial, Helvetica, sans-serif;fill:#13223d"
+       id="g34"
+       transform="matrix(0.26458333,0,0,0.26458333,625.30913,467.61357)"
+       inkscape:label="Plan interurbain LVL4">
+      <g
+         id="background-09">
+        <rect
+           x="0"
+           y="0"
+           width="3120"
+           height="2200"
+           fill="#ffffff"
+           id="rect1-891" />
+        <g
+           id="geographie-7">
+          <path
+             d="m 1056,0 h 962 L 1788,230 H 1264 L 1124,90 h -68 z"
+             fill="#e9f5ec"
+             id="path1-33" />
+          <path
+             d="m 0,860 h 230 l 215,215 v 247 L 345,1422 H 0 Z"
+             fill="#e9f5ec"
+             id="path2-0" />
+          <path
+             d="m 2085,305 h 75 l 60,60 v 155 l -50,50 h -85 l -55,-55 V 360 Z"
+             fill="#e9f5ec"
+             id="path3-7" />
+          <path
+             d="m 2140,350 36,36 v 103 l -36,36 -36,-36 V 386 Z"
+             fill="#dfeffb"
+             id="path4-660" />
+          <path
+             d="m 3030,0 h 90 v 2200 h -120 v -170 l -38,-38 v -180 l 54,-54 v -688 l -46,-46 V 426 l 60,-60 z"
+             fill="#fff5ce"
+             id="path5-28" />
+          <path
+             d="m 3050,0 h 70 v 2200 h -100 v -178 l -38,-38 v -164 l 54,-54 v -704 l -46,-46 V 434 l 60,-60 z"
+             fill="#dfeffb"
+             id="path6-98" />
+          <path
+             d="m 2810,720 h 140 v 165 h -95 l -45,-45 z"
+             fill="#f2f5f8"
+             id="path7-99" />
+          <path
+             d="m 2280,1318 h 148 l 34,34 v 158 h -220 l -42,-42 v -70 z"
+             fill="#e9f5ec"
+             id="path9-20" />
+          <g
+             id="fleuve-87"
+             fill="none"
+             stroke="#dfeffb"
+             stroke-linejoin="round">
+            <path
+               d="M 1.3417972,914 H 440 l 322,322 h 628 l 86,-86 h 219 l 105,-105 h 1307.7206"
+               stroke-width="30"
+               id="path10-87"
+               sodipodi:nodetypes="cccccccc" />
+            <path
+               d="M 134,1916 814,1236"
+               stroke-width="22"
+               id="path11-30" />
+          </g>
+        </g>
+        <g
+           id="perimetre-du-centre-ville-7">
+          <g
+             id="renvoi-centre-ville-2"
+             transform="translate(1360,1665)"
+             stroke="#506885"
+             stroke-width="3.5"
+             stroke-linecap="round"
+             fill="none">
+            <circle
+               cx="-2"
+               cy="-2"
+               r="10"
+               id="circle12-1" />
+            <path
+               d="m 5,5 9,9"
+               id="path13-91" />
+          </g>
+          <text
+             x="1388"
+             y="1674"
+             font-weight="bold"
+             font-size="27px"
+             fill="#506885"
+             id="text13-6">Centre-ville</text>
+        </g>
+      </g>
+      <g
+         id="lines-0"
+         fill="none"
+         stroke-width="8"
+         stroke-linecap="round"
+         stroke-linejoin="round">
+        <!-- Les lignes scolaires utilisent des tirets courts. -->
+        <!-- Ligne 201 · Campus Alan Turing – Lusignol · Gare -->
+        <path
+           d="M 1378,805 V 585 l 120,-120 h 352 l 249,-249 h 511"
+           id="ligne-201-3"
+           stroke="#8e5f34"
+           stroke-width="8"
+           stroke-linecap="round">
+          <title
+             id="title13-36">Ligne 201 · Campus Alan Turing – Lusignol · Gare</title>
+        </path>
+        <!-- Ligne 202 · Campus Alan Turing – Minia · Gare routière -->
+        <path
+           d="M 1362,805 V 318 L 1260,216 H 880"
+           id="ligne-202-2"
+           stroke="#ff0004"
+           stroke-width="8"
+           stroke-linecap="round">
+          <title
+             id="title14-2">Ligne 202 · Campus Alan Turing – Minia · Gare routière</title>
+        </path>
+        <!-- Ligne 203 · Gare de l’Ouest – Ludorgue · Mont Ludorgue -->
+        <path
+           d="M 1370,1090 H 770 L 530,1330 H 150"
+           id="ligne-203-1"
+           stroke="#00aaff"
+           stroke-width="8"
+           stroke-linecap="round">
+          <title
+             id="title15-4">Ligne 203 · Gare de l’Ouest – Ludorgue · Mont Ludorgue</title>
+        </path>
+        <!-- Ligne JD651 · Lycée Karl Marx – Naubourg · Grand-Place -->
+        <path
+           d="m 1722,755 v 351.627 L 1865.373,1250 H 2586 l 318,318"
+           id="ligne-JD651-3"
+           stroke="#4e7313"
+           stroke-width="7"
+           stroke-dasharray="10, 8"
+           stroke-linecap="butt">
+          <title
+             id="title16-2">Ligne JD651 · Lycée Karl Marx – Naubourg · Grand-Place</title>
+        </path>
+        <!-- Ligne JD652 · Salanbourg · Église Sainte-Marie – Lycée Anne Frank -->
+        <path
+           d="m 1012,1830 v -580 l 56,-56 h 547"
+           id="ligne-JD652-6"
+           stroke="#c20344"
+           stroke-width="7"
+           stroke-dasharray="10, 8"
+           stroke-linecap="butt">
+          <title
+             id="title17-05">Ligne JD652 · Salanbourg · Église Sainte-Marie – Lycée Anne Frank</title>
+        </path>
+      </g>
+      <g
+         id="stations-4"
+         fill="#ffffff"
+         stroke="#111820"
+         stroke-width="3.6">
+        <g
+           id="arrets-simples-9"
+           stroke-width="3">
+          <g
+             id="arrets-201-6"
+             stroke="#8e5f34">
+            <circle
+               cx="1920"
+               cy="395"
+               r="7"
+               id="station-arronay-centre-ville-0"
+               data-lignes="201">
+              <title
+                 id="title18-8">Arronay · Centre-ville · Ligne 201</title>
+            </circle>
+            <circle
+               cx="2269"
+               cy="216"
+               r="5.8000002"
+               id="arret-004-2"
+               data-lignes="201" />
+            <circle
+               cx="2440"
+               cy="216"
+               r="5.8000002"
+               id="arret-005"
+               data-lignes="201" />
+          </g>
+          <g
+             id="arrets-202-7"
+             stroke="#ff0004">
+            <circle
+               cx="1020"
+               cy="216"
+               r="5.8000002"
+               id="arret-001"
+               data-lignes="202" />
+            <circle
+               cx="1160"
+               cy="216"
+               r="5.8000002"
+               id="arret-002"
+               data-lignes="202" />
+          </g>
+          <g
+             id="arrets-203-40"
+             stroke="#00aaff">
+            <circle
+               cx="276.66699"
+               cy="1330"
+               r="5.8000002"
+               id="arret-006"
+               data-lignes="203" />
+            <circle
+               cx="403.33301"
+               cy="1330"
+               r="5.8000002"
+               id="arret-007-7"
+               data-lignes="203" />
+            <circle
+               cx="530"
+               cy="1330"
+               r="7"
+               id="station-ludorgue-vallee-6"
+               data-lignes="203">
+              <title
+                 id="title19-0">Ludorgue · Vallée · Ligne 203</title>
+            </circle>
+          </g>
+          <g
+             id="arrets-JD651-1"
+             stroke="#4e7313">
+            <circle
+               cx="1722"
+               cy="875"
+               r="7"
+               id="station-college-rosa-parks-29"
+               data-lignes="JD651">
+              <title
+                 id="title20-3">Collège Rosa Parks · Ligne JD651</title>
+            </circle>
+            <circle
+               cx="1722"
+               cy="995"
+               r="7"
+               id="station-institut-simone-weil-85"
+               data-lignes="JD651">
+              <title
+                 id="title21-15">Institut Simone Weil · Ligne JD651</title>
+            </circle>
+            <circle
+               cx="1930"
+               cy="1250"
+               r="7"
+               id="station-college-victor-hugo-6"
+               data-lignes="JD651">
+              <title
+                 id="title22-6">Collège Victor Hugo · Ligne JD651</title>
+            </circle>
+            <circle
+               cx="2130"
+               cy="1250"
+               r="7"
+               id="station-lycee-caroline-herschel-8"
+               data-lignes="JD651">
+              <title
+                 id="title23-8">Lycée Caroline Herschel · Ligne JD651</title>
+            </circle>
+            <circle
+               cx="2330"
+               cy="1250"
+               r="7"
+               id="station-lycee-jean-zay-98"
+               data-lignes="JD651">
+              <title
+                 id="title24-7">Lycée Jean Zay · Ligne JD651</title>
+            </circle>
+            <circle
+               cx="2510"
+               cy="1250"
+               r="7"
+               id="station-brinte-avenue-de-la-liberte-0"
+               data-lignes="JD651">
+              <title
+                 id="title25-79">Brinte · Avenue de la Liberté · Ligne JD651</title>
+            </circle>
+          </g>
+          <g
+             id="arrets-JD652-15"
+             stroke="#c20344">
+            <circle
+               cx="1012"
+               cy="1622"
+               r="7"
+               id="station-tutillus-bureau-de-poste-8"
+               data-lignes="JD652">
+              <title
+                 id="title26-6">Tutillus · Bureau de poste · Ligne JD652</title>
+            </circle>
+            <circle
+               cx="1068"
+               cy="1194"
+               r="7"
+               id="station-college-saint-paul-3"
+               data-lignes="JD652">
+              <title
+                 id="title27-94">Collège Saint Paul · Ligne JD652</title>
+            </circle>
+            <circle
+               cx="1350"
+               cy="1194"
+               r="7"
+               id="station-college-rosa-luxembourg-53"
+               data-lignes="JD652">
+              <title
+                 id="title28-82">Collège Rosa Luxembourg · Ligne JD652</title>
+            </circle>
+          </g>
+        </g>
+        <g
+           id="correspondances-3" />
+        <g
+           id="terminus-9">
+          <circle
+             cx="880"
+             cy="216"
+             r="14"
+             id="station-minia-gare-routiere-48"
+             data-lignes="202"
+             data-terminus="202">
+            <title
+               id="title29-5">Minia · Gare routière · Ligne 202</title>
+          </circle>
+          <circle
+             cx="2610"
+             cy="216"
+             r="14"
+             id="station-lusignol-gare-1"
+             data-lignes="201"
+             data-terminus="201">
+            <title
+               id="title30-3">Lusignol · Gare · Ligne 201</title>
+          </circle>
+          <rect
+             x="1348"
+             y="791"
+             width="44"
+             height="28"
+             rx="14"
+             id="station-campus-alan-turing-2"
+             data-lignes="201 202"
+             data-terminus="201 202">
+            <title
+               id="title31-8">Campus Alan Turing · Lignes 201, 202</title>
+          </rect>
+          <circle
+             cx="150"
+             cy="1330"
+             r="14"
+             id="station-ludorgue-mont-ludorgue-1"
+             data-lignes="203"
+             data-terminus="203">
+            <title
+               id="title32-6">Ludorgue · Mont Ludorgue · Ligne 203</title>
+          </circle>
+          <circle
+             cx="1370"
+             cy="1090"
+             r="14"
+             id="station-gare-de-louest-4"
+             data-lignes="203"
+             data-terminus="203">
+            <title
+               id="title33-6">Gare de l’Ouest · Ligne 203</title>
+          </circle>
+          <circle
+             cx="1012"
+             cy="1830"
+             r="14"
+             id="station-salanbourg-eglise-sainte-marie"
+             data-lignes="JD652"
+             data-terminus="JD652">
+            <title
+               id="title34-77">Salanbourg · Église Sainte-Marie · Ligne JD652</title>
+          </circle>
+          <circle
+             cx="1722"
+             cy="755"
+             r="14"
+             id="station-lycee-karl-marx-9"
+             data-lignes="JD651"
+             data-terminus="JD651">
+            <title
+               id="title35-6">Lycée Karl Marx · Ligne JD651</title>
+          </circle>
+          <circle
+             cx="1615"
+             cy="1194"
+             r="14"
+             id="station-lycee-anne-frank-4"
+             data-lignes="JD652"
+             data-terminus="JD652">
+            <title
+               id="title36-1">Lycée Anne Frank · Ligne JD652</title>
+          </circle>
+          <circle
+             cx="2904"
+             cy="1568"
+             r="14"
+             id="station-naubourg-grand-place-9"
+             data-lignes="JD651"
+             data-terminus="JD651">
+            <title
+               id="title37-2">Naubourg · Grand-Place · Ligne JD651</title>
+          </circle>
+        </g>
+      </g>
+      <g
+         id="labels-6">
+        <g
+           id="traits-de-rappel-31"
+           fill="none"
+           stroke="#8093aa"
+           stroke-width="2"
+           stroke-linecap="round">
+          <path
+             d="m 880,238 v 13"
+             id="rappel-minia-gare-routiere-5"
+             data-arret="station-minia-gare-routiere" />
+          <path
+             d="m 1931,406 16,16 h 18"
+             id="rappel-arronay-centre-ville-9"
+             data-arret="station-arronay-centre-ville" />
+          <path
+             d="m 2634,216 h 16"
+             id="rappel-lusignol-gare-7"
+             data-arret="station-lusignol-gare" />
+          <path
+             d="m 1340,805 h -12"
+             id="rappel-campus-alan-turing-02"
+             data-arret="station-campus-alan-turing" />
+          <path
+             d="m 150,1308 v -15"
+             id="rappel-ludorgue-mont-ludorgue-6"
+             data-arret="station-ludorgue-mont-ludorgue" />
+          <path
+             d="m 541,1341 14,14"
+             id="rappel-ludorgue-vallee-1"
+             data-arret="station-ludorgue-vallee" />
+          <path
+             d="m 1354,1074 -15,-15"
+             id="rappel-gare-de-louest-76"
+             data-arret="station-gare-de-louest" />
+          <path
+             d="m 1028,1622 h 30"
+             id="rappel-tutillus-bureau-de-poste-2"
+             data-arret="station-tutillus-bureau-de-poste" />
+          <path
+             d="m 1036,1830 h 28"
+             id="rappel-salanbourg-eglise-sainte-marie"
+             data-arret="station-salanbourg-eglise-sainte-marie" />
+          <path
+             d="m 1745,755 h 28"
+             id="rappel-lycee-karl-marx-5"
+             data-arret="station-lycee-karl-marx" />
+          <path
+             d="m 1738,875 h 31"
+             id="rappel-college-rosa-parks-3"
+             data-arret="station-college-rosa-parks" />
+          <path
+             d="m 1738,995 h 31"
+             id="rappel-institut-simone-weil-40"
+             data-arret="station-institut-simone-weil" />
+          <path
+             d="m 1930,1234 v -22"
+             id="rappel-college-victor-hugo-7"
+             data-arret="station-college-victor-hugo" />
+          <path
+             d="m 2130,1266 v 22"
+             id="rappel-lycee-caroline-herschel-5"
+             data-arret="station-lycee-caroline-herschel" />
+          <path
+             d="m 2330,1234 v -22"
+             id="rappel-lycee-jean-zay-53"
+             data-arret="station-lycee-jean-zay" />
+          <path
+             d="m 1057,1183 -22,-22"
+             id="rappel-college-saint-paul-1"
+             data-arret="station-college-saint-paul" />
+          <path
+             d="m 1350,1209 v 27"
+             id="rappel-college-rosa-luxembourg-88"
+             data-arret="station-college-rosa-luxembourg" />
+          <path
+             d="m 1615,1170 v -33"
+             id="rappel-lycee-anne-frank-8"
+             data-arret="station-lycee-anne-frank" />
+          <path
+             d="m 2521,1239 32,-32"
+             id="rappel-brinte-avenue-de-la-liberte-0"
+             data-arret="station-brinte-avenue-de-la-liberte" />
+          <path
+             d="m 2904,1591 v 21"
+             id="rappel-naubourg-grand-place-1"
+             data-arret="station-naubourg-grand-place" />
+        </g>
+        <g
+           id="noms-des-arrets-75">
+          <g
+             id="nom-minia-gare-routiere-0">
+            <text
+               x="880"
+               y="282.45001"
+               font-size="24px"
+               font-weight="bold"
+               text-anchor="middle"
+               letter-spacing="0.75"
+               id="text37">MINIA</text>
+            <text
+               x="880"
+               y="313.04999"
+               font-size="26px"
+               font-weight="bold"
+               text-anchor="middle"
+               id="text38">Gare routière</text>
+          </g>
+          <g
+             id="nom-arronay-centre-ville-5">
+            <text
+               x="1978"
+               y="415.125"
+               font-size="21px"
+               font-weight="bold"
+               fill="#263751"
+               letter-spacing="0.75"
+               id="text39">ARRONAY</text>
+            <text
+               x="1978"
+               y="442.27499"
+               font-size="23px"
+               fill="#263751"
+               id="text40">Centre-ville</text>
+          </g>
+          <g
+             id="nom-lusignol-gare-9">
+            <text
+               x="2663"
+               y="209.45"
+               font-size="24px"
+               font-weight="bold"
+               letter-spacing="0.75"
+               id="text41">LUSIGNOL</text>
+            <text
+               x="2663"
+               y="240.05"
+               font-size="26px"
+               font-weight="bold"
+               id="text42">Gare</text>
+          </g>
+          <g
+             id="nom-campus-alan-turing-0">
+            <text
+               x="1315"
+               y="814.09998"
+               font-size="26px"
+               font-weight="bold"
+               text-anchor="end"
+               id="text43">Campus Alan Turing</text>
+          </g>
+          <g
+             id="nom-ludorgue-mont-ludorgue-9">
+            <text
+               x="150"
+               y="1247.45"
+               font-size="24px"
+               font-weight="bold"
+               text-anchor="middle"
+               letter-spacing="0.75"
+               id="text44">LUDORGUE</text>
+            <text
+               x="150"
+               y="1278.05"
+               font-size="26px"
+               font-weight="bold"
+               text-anchor="middle"
+               id="text45">Mont Ludorgue</text>
+          </g>
+          <g
+             id="nom-ludorgue-vallee-3">
+            <text
+               x="562"
+               y="1387.125"
+               font-size="21px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#263751"
+               letter-spacing="0.75"
+               id="text46">LUDORGUE</text>
+            <text
+               x="562"
+               y="1414.275"
+               font-size="23px"
+               text-anchor="middle"
+               fill="#263751"
+               id="text47">Vallée</text>
+          </g>
+          <g
+             id="nom-gare-de-louest-5">
+            <text
+               x="1332"
+               y="1052.15"
+               font-size="29px"
+               font-weight="bold"
+               text-anchor="end"
+               id="text48">Gare de l’Ouest</text>
+          </g>
+          <g
+             id="nom-tutillus-bureau-de-poste-4">
+            <text
+               x="1070"
+               y="1616.125"
+               font-size="21px"
+               font-weight="bold"
+               fill="#263751"
+               letter-spacing="0.75"
+               id="text49">TUTILLUS</text>
+            <text
+               x="1070"
+               y="1643.275"
+               font-size="23px"
+               fill="#263751"
+               id="text50">Bureau de poste</text>
+          </g>
+          <g
+             id="nom-salanbourg-eglise-sainte-marie">
+            <text
+               x="1075"
+               y="1823.45"
+               font-size="24px"
+               font-weight="bold"
+               letter-spacing="0.75"
+               id="text51">SALANBOURG</text>
+            <text
+               x="1075"
+               y="1854.05"
+               font-size="26px"
+               font-weight="bold"
+               id="text52">Église Sainte-Marie</text>
+          </g>
+          <g
+             id="nom-lycee-karl-marx-27">
+            <text
+               x="1785"
+               y="759.09998"
+               font-size="26px"
+               font-weight="bold"
+               id="text53">Lycée Karl Marx</text>
+          </g>
+          <g
+             id="nom-college-rosa-parks-2">
+            <text
+               x="1780"
+               y="883.04999"
+               font-size="23px"
+               fill="#263751"
+               id="text54">Collège Rosa Parks</text>
+          </g>
+          <g
+             id="nom-institut-simone-weil-6">
+            <text
+               x="1780"
+               y="1003.05"
+               font-size="23px"
+               fill="#263751"
+               id="text55">Institut Simone Weil</text>
+          </g>
+          <g
+             id="nom-college-victor-hugo-7">
+            <text
+               x="1930"
+               y="1169.825"
+               font-size="23px"
+               text-anchor="middle"
+               fill="#263751"
+               id="text56">Collège</text>
+            <text
+               x="1930"
+               y="1196.275"
+               font-size="23px"
+               text-anchor="middle"
+               fill="#263751"
+               id="text57">Victor Hugo</text>
+          </g>
+          <g
+             id="nom-lycee-caroline-herschel-2">
+            <text
+               x="2130"
+               y="1319.825"
+               font-size="23px"
+               text-anchor="middle"
+               fill="#263751"
+               id="text58">Lycée Caroline</text>
+            <text
+               x="2130"
+               y="1346.275"
+               font-size="23px"
+               text-anchor="middle"
+               fill="#263751"
+               id="text59">Herschel</text>
+          </g>
+          <g
+             id="nom-lycee-jean-zay-2">
+            <text
+               x="2330"
+               y="1203.05"
+               font-size="23px"
+               text-anchor="middle"
+               fill="#263751"
+               id="text60">Lycée Jean Zay</text>
+          </g>
+          <g
+             id="nom-college-saint-paul-01">
+            <text
+               x="1022"
+               y="1139.825"
+               font-size="23px"
+               text-anchor="end"
+               fill="#263751"
+               id="text61">Collège</text>
+            <text
+               x="1022"
+               y="1166.275"
+               font-size="23px"
+               text-anchor="end"
+               fill="#263751"
+               id="text62">Saint Paul</text>
+          </g>
+          <g
+             id="nom-college-rosa-luxembourg-1">
+            <text
+               x="1331"
+               y="1271.825"
+               font-size="23px"
+               text-anchor="middle"
+               fill="#263751"
+               id="text63">Collège Rosa</text>
+            <text
+               x="1331"
+               y="1298.275"
+               font-size="23px"
+               text-anchor="middle"
+               fill="#263751"
+               id="text64">Luxembourg</text>
+          </g>
+          <g
+             id="nom-lycee-anne-frank-7">
+            <text
+               x="1615"
+               y="1042.15"
+               font-size="26px"
+               font-weight="bold"
+               text-anchor="middle"
+               id="text65">Lycée</text>
+            <text
+               x="1615"
+               y="1072.05"
+               font-size="26px"
+               font-weight="bold"
+               text-anchor="middle"
+               id="text66">Anne Frank</text>
+          </g>
+          <g
+             id="nom-brinte-avenue-de-la-liberte-5">
+            <text
+               x="2560"
+               y="1171.125"
+               font-size="21px"
+               font-weight="bold"
+               fill="#263751"
+               letter-spacing="0.75"
+               id="text67-9">BRINTE</text>
+            <text
+               x="2560"
+               y="1198.275"
+               font-size="23px"
+               fill="#263751"
+               id="text68-1">Avenue de la Liberté</text>
+          </g>
+          <g
+             id="nom-naubourg-grand-place-8">
+            <text
+               x="2897"
+               y="1643.45"
+               font-size="24px"
+               font-weight="bold"
+               text-anchor="middle"
+               letter-spacing="0.75"
+               id="text69-1">NAUBOURG</text>
+            <text
+               x="2897"
+               y="1674.05"
+               font-size="26px"
+               font-weight="bold"
+               text-anchor="middle"
+               id="text70-7">Grand-Place</text>
+          </g>
+        </g>
+        <g
+           id="indices-des-lignes-8"
+           font-weight="bold"
+           text-anchor="middle">
+          <g
+             data-indice="202"
+             id="g71-6">
+            <rect
+               x="850"
+               y="324.95001"
+               width="60"
+               height="32"
+               rx="16"
+               fill="#ff0004"
+               id="rect70" />
+            <text
+               x="880"
+               y="347.95001"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text71-6">202</text>
+          </g>
+          <g
+             data-indice="201"
+             id="g72">
+            <rect
+               x="2663"
+               y="251.95"
+               width="60"
+               height="32"
+               rx="16"
+               fill="#8e5f34"
+               id="rect71" />
+            <text
+               x="2693"
+               y="274.95001"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text72-9">201</text>
+          </g>
+          <g
+             data-indice="201"
+             id="g73">
+            <rect
+               x="1155"
+               y="826"
+               width="60"
+               height="32"
+               rx="16"
+               fill="#8e5f34"
+               id="rect72-9" />
+            <text
+               x="1185"
+               y="849"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text73-2">201</text>
+          </g>
+          <g
+             data-indice="202"
+             id="g74">
+            <rect
+               x="1221"
+               y="826"
+               width="60"
+               height="32"
+               rx="16"
+               fill="#ff0004"
+               id="rect73-6" />
+            <text
+               x="1251"
+               y="849"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text74-6">202</text>
+          </g>
+          <g
+             data-indice="203"
+             id="g75">
+            <rect
+               x="120"
+               y="1186.05"
+               width="60"
+               height="32"
+               rx="16"
+               fill="#00aaff"
+               id="rect74-5" />
+            <text
+               x="150"
+               y="1209.05"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#081525"
+               id="text75-8">203</text>
+          </g>
+          <g
+             data-indice="203"
+             id="g76">
+            <rect
+               x="1238"
+               y="987.5"
+               width="60"
+               height="32"
+               rx="16"
+               fill="#00aaff"
+               id="rect75-4" />
+            <text
+               x="1268"
+               y="1010.5"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#081525"
+               id="text76-0">203</text>
+          </g>
+          <g
+             data-indice="JD652"
+             id="g77">
+            <rect
+               x="1075"
+               y="1865.95"
+               width="91"
+               height="32"
+               rx="16"
+               fill="#c20344"
+               id="rect76-3" />
+            <text
+               x="1120.5"
+               y="1888.95"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text77-7">JD652</text>
+          </g>
+          <g
+             data-indice="JD651"
+             id="g78">
+            <rect
+               x="1785"
+               y="697"
+               width="91"
+               height="32"
+               rx="16"
+               fill="#4e7313"
+               id="rect77" />
+            <text
+               x="1830.5"
+               y="720"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text78-8">JD651</text>
+          </g>
+          <g
+             data-indice="JD652"
+             id="g79">
+            <rect
+               x="1569.5"
+               y="1083.95"
+               width="91"
+               height="32"
+               rx="16"
+               fill="#c20344"
+               id="rect78-3" />
+            <text
+               x="1615"
+               y="1106.95"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text79-1">JD652</text>
+          </g>
+          <g
+             data-indice="JD651"
+             id="g80">
+            <rect
+               x="2851.5"
+               y="1685.95"
+               width="91"
+               height="32"
+               rx="16"
+               fill="#4e7313"
+               id="rect79-12" />
+            <text
+               x="2897"
+               y="1708.95"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text80-5">JD651</text>
+          </g>
+        </g>
+        <g
+           id="pictogrammes-76"
+           fill="#52657b">
+          <g
+             transform="translate(2744,267.95)"
+             id="g81">
+            <title
+               id="title80-21">Information</title>
+            <rect
+               x="-12"
+               y="-12"
+               width="24"
+               height="24"
+               rx="4"
+               fill="#ffffff"
+               stroke="#52657b"
+               stroke-width="2"
+               id="rect80-6" />
+            <circle
+               cx="0"
+               cy="-6"
+               r="2"
+               id="circle80" />
+            <rect
+               x="-2"
+               y="-2"
+               width="4"
+               height="10"
+               rx="0.60000002"
+               id="rect81-1" />
+          </g>
+          <g
+             transform="translate(1302,842)"
+             id="g83">
+            <title
+               id="title81-1">Information</title>
+            <rect
+               x="-12"
+               y="-12"
+               width="24"
+               height="24"
+               rx="4"
+               fill="#ffffff"
+               stroke="#52657b"
+               stroke-width="2"
+               id="rect82-57" />
+            <circle
+               cx="0"
+               cy="-6"
+               r="2"
+               id="circle82-4" />
+            <rect
+               x="-2"
+               y="-2"
+               width="4"
+               height="10"
+               rx="0.60000002"
+               id="rect83-85" />
+          </g>
+          <g
+             transform="translate(1319,1003.5)"
+             id="g85">
+            <title
+               id="title83-6">Information</title>
+            <rect
+               x="-12"
+               y="-12"
+               width="24"
+               height="24"
+               rx="4"
+               fill="#ffffff"
+               stroke="#52657b"
+               stroke-width="2"
+               id="rect84-4" />
+            <circle
+               cx="0"
+               cy="-6"
+               r="2"
+               id="circle84" />
+            <rect
+               x="-2"
+               y="-2"
+               width="4"
+               height="10"
+               rx="0.60000002"
+               id="rect85-9" />
+          </g>
+        </g>
+        <g
+           id="reperes-8"
+           fill="#73879b">
+          <g
+             id="aeroport-4"
+             transform="rotate(-45,1545.6606,-3.2335854)">
+            <title
+               id="title85-32">Aéroport</title>
+          </g>
+          <g
+             id="port-3"
+             transform="translate(2880,807)"
+             stroke="#778a9f"
+             stroke-width="3"
+             fill="none"
+             stroke-linejoin="round"
+             stroke-linecap="round">
+            <title
+               id="title86-8">Zone portuaire</title>
+            <path
+               d="M -30,33 H 28"
+               id="path86-32" />
+            <path
+               d="M 12,33 V -23 H 22 V 33"
+               id="path87-7" />
+            <path
+               d="m 30,-22 h -62 v -7 h 62 v 7"
+               id="path88-0" />
+            <path
+               d="m -32,-29 43,-16 15,16"
+               id="path89" />
+            <path
+               d="M -21,-22 V 4"
+               id="path90" />
+            <rect
+               x="-34"
+               y="4"
+               width="26"
+               height="14"
+               rx="1"
+               id="rect90-6" />
+            <path
+               d="M 0,33 12,17"
+               id="path91" />
+          </g>
+        </g>
+      </g>
+      <g
+         id="legend-8">
+        <g
+           id="entete-0">
+          <rect
+             x="54"
+             y="49"
+             width="89"
+             height="89"
+             rx="16"
+             fill="#ffffff"
+             stroke="#13223d"
+             stroke-width="6"
+             id="rect91-1" />
+          <rect
+             x="91.5"
+             y="66"
+             width="14"
+             height="55"
+             fill="#13223d"
+             id="rect92-1" />
+          <text
+             x="171"
+             y="91.800003"
+             font-size="48px"
+             font-weight="bold"
+             letter-spacing="-1.3"
+             id="text92-9">Plan du réseau interurbain</text>
+          <text
+             x="173"
+             y="129.7"
+             font-size="22px"
+             fill="#44536a"
+             id="text93-5">Niveau 4 • 3 lignes régulières • 2 lignes scolaires</text>
+        </g>
+        <g
+           id="symboles-3"
+           transform="translate(0,263)">
+          <rect
+             x="51"
+             y="1480"
+             width="880"
+             height="402"
+             rx="21"
+             fill="#ffffff"
+             stroke="#cad5e0"
+             stroke-width="2"
+             id="rect93-6" />
+          <text
+             x="84"
+             y="1535.5"
+             font-size="30px"
+             font-weight="bold"
+             id="text94-3">Lignes et terminus</text>
+          <g
+             data-indice="201"
+             id="g95">
+            <rect
+               x="101"
+               y="1565.5"
+               width="60"
+               height="29"
+               rx="14.5"
+               fill="#8e5f34"
+               id="rect94-1" />
+            <text
+               x="131"
+               y="1586.3"
+               font-size="18px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text95-5">201</text>
+          </g>
+          <text
+             x="198"
+             y="1587"
+             font-size="20px"
+             id="text96-3">Campus Alan Turing</text>
+          <path
+             d="m 502,1580 h 43"
+             stroke="#8e5f34"
+             stroke-width="5"
+             id="path96" />
+          <text
+             x="564"
+             y="1587"
+             font-size="20px"
+             id="text97-4">Lusignol · Gare</text>
+          <g
+             data-indice="202"
+             id="g98">
+            <rect
+               x="101"
+               y="1613.5"
+               width="60"
+               height="29"
+               rx="14.5"
+               fill="#ff0004"
+               id="rect97-0" />
+            <text
+               x="131"
+               y="1634.3"
+               font-size="18px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text98-3">202</text>
+          </g>
+          <text
+             x="198"
+             y="1635"
+             font-size="20px"
+             id="text99-17">Campus Alan Turing</text>
+          <path
+             d="m 502,1628 h 43"
+             stroke="#ff0004"
+             stroke-width="5"
+             id="path99-9" />
+          <text
+             x="564"
+             y="1635"
+             font-size="20px"
+             id="text100-03">Minia · Gare routière</text>
+          <g
+             data-indice="203"
+             id="g101">
+            <rect
+               x="101"
+               y="1661.5"
+               width="60"
+               height="29"
+               rx="14.5"
+               fill="#00aaff"
+               id="rect100" />
+            <text
+               x="131"
+               y="1682.3"
+               font-size="18px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#081525"
+               id="text101-52">203</text>
+          </g>
+          <text
+             x="198"
+             y="1683"
+             font-size="20px"
+             id="text102-9">Gare de l’Ouest</text>
+          <path
+             d="m 502,1676 h 43"
+             stroke="#00aaff"
+             stroke-width="5"
+             id="path102-12" />
+          <text
+             x="564"
+             y="1683"
+             font-size="20px"
+             id="text103-6">Ludorgue · Mont Ludorgue</text>
+          <path
+             d="M 84,1712 H 896"
+             stroke="#d5dee8"
+             stroke-width="1.5"
+             id="path103-1" />
+          <g
+             data-indice="JD651"
+             id="g104">
+            <rect
+               x="85.5"
+               y="1724.5"
+               width="91"
+               height="29"
+               rx="14.5"
+               fill="#4e7313"
+               id="rect103-7" />
+            <text
+               x="131"
+               y="1745.3"
+               font-size="18px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text104-0">JD651</text>
+          </g>
+          <text
+             x="198"
+             y="1746"
+             font-size="20px"
+             id="text105-1">Lycée Karl Marx</text>
+          <path
+             d="m 502,1739 h 43"
+             stroke="#4e7313"
+             stroke-width="5"
+             stroke-dasharray="6, 4"
+             id="path105-5" />
+          <text
+             x="564"
+             y="1746"
+             font-size="20px"
+             id="text106-2">Naubourg · Grand-Place</text>
+          <g
+             data-indice="JD652"
+             id="g107">
+            <rect
+               x="85.5"
+               y="1772.5"
+               width="91"
+               height="29"
+               rx="14.5"
+               fill="#c20344"
+               id="rect106-2" />
+            <text
+               x="131"
+               y="1793.3"
+               font-size="18px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text107-9">JD652</text>
+          </g>
+          <text
+             x="198"
+             y="1794"
+             font-size="20px"
+             id="text108-0">Salanbourg · Église Ste-Marie</text>
+          <path
+             d="m 502,1787 h 43"
+             stroke="#c20344"
+             stroke-width="5"
+             stroke-dasharray="6, 4"
+             id="path108" />
+          <text
+             x="564"
+             y="1794"
+             font-size="20px"
+             id="text109-5">Lycée Anne Frank</text>
+          <path
+             d="M 84,1811 H 896"
+             stroke="#d5dee8"
+             stroke-width="1.5"
+             id="path109-18" />
+          <path
+             d="m 84,1846 h 60"
+             stroke="#00aaff"
+             stroke-width="7"
+             id="path110" />
+          <circle
+             cx="114"
+             cy="1846"
+             r="6.3000002"
+             fill="#ffffff"
+             stroke="#00aaff"
+             stroke-width="3"
+             id="circle110-3" />
+          <text
+             x="159"
+             y="1852.65"
+             font-size="19px"
+             id="text110-6">Arrêt</text>
+          <path
+             d="m 249,1840 h 64"
+             stroke="#ff0004"
+             stroke-width="7"
+             id="path111-8" />
+          <path
+             d="m 249,1852 h 64"
+             stroke="#8e5f34"
+             stroke-width="7"
+             id="path112" />
+          <rect
+             x="273"
+             y="1832"
+             width="16"
+             height="28"
+             rx="8"
+             stroke="#111820"
+             fill="#ffffff"
+             stroke-width="3"
+             id="rect112-8" />
+          <text
+             x="330"
+             y="1852.65"
+             font-size="19px"
+             id="text112-61">Correspondance</text>
+          <circle
+             cx="536"
+             cy="1846"
+             r="12"
+             stroke="#111820"
+             fill="#ffffff"
+             stroke-width="3.6"
+             id="circle112" />
+          <text
+             x="562"
+             y="1852.65"
+             font-size="19px"
+             id="text113-6">Terminus</text>
+          <g
+             transform="translate(706,1846)"
+             fill="#52657b"
+             id="g114">
+            <title
+               id="title113">Information</title>
+            <rect
+               x="-12"
+               y="-12"
+               width="24"
+               height="24"
+               rx="4"
+               fill="#ffffff"
+               stroke="#52657b"
+               stroke-width="2"
+               id="rect113" />
+            <circle
+               cx="0"
+               cy="-6"
+               r="2"
+               id="circle113" />
+            <rect
+               x="-2"
+               y="-2"
+               width="4"
+               height="10"
+               rx="0.60000002"
+               id="rect114-6" />
+          </g>
+          <text
+             x="732"
+             y="1852.65"
+             font-size="19px"
+             id="text114-7">Information</text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
