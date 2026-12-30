@@ -2,9 +2,9 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   width="806.45001mm"
+   width="793.75mm"
    height="497.41666mm"
-   viewBox="0 0 806.45001 497.41665"
+   viewBox="0 0 793.75 497.41666"
    version="1.1"
    id="svg1"
    inkscape:export-batch-path="C:\Users\thoma\OneDrive\Bureau"
@@ -26,8 +26,8 @@
     <inkscape:page
        x="0"
        y="0"
-       width="806.45001"
-       height="497.41663"
+       width="793.75"
+       height="497.41666"
        id="page1"
        margin="0"
        bleed="0" />
@@ -37,11 +37,12 @@
   <g
      inkscape:label="Calque 1"
      inkscape:groupmode="layer"
-     id="layer1">
+     id="layer1"
+     transform="translate(1044.9477,-303.86612)">
     <g
        style="font-family:Arial, Helvetica, sans-serif;fill:#13223d"
        id="g71"
-       transform="matrix(0.26458333,0,0,0.26458333,6.3499999,0)"
+       transform="matrix(0.26458333,0,0,0.26458333,-1044.9477,303.86612)"
        inkscape:label="Plan TCRR LVL 4 2027">
       <g
          id="background">
@@ -80,13 +81,15 @@
              stroke="#dfeffb"
              stroke-linejoin="round">
             <path
-               d="m -24,1110 h 792 l 60,-60 H 1960 L 2515,495 V 395 l 120,-120 h 389"
+               d="M 0.99999979,1110 H 768 l 60,-60 H 1960 L 2515,495 V 395 l 120,-120 h 364.7813"
                stroke-width="34"
-               id="path6-78" />
+               id="path6-78"
+               sodipodi:nodetypes="cccccccc" />
             <path
-               d="M -24,1390 H 112 L 392,1110"
+               d="M 2.5624998,1390 H 112 l 280,-280"
                stroke-width="29"
-               id="path7-088" />
+               id="path7-088"
+               sodipodi:nodetypes="ccc" />
           </g>
         </g>
       </g>
@@ -3705,7 +3708,7 @@
                font-weight="bold"
                text-anchor="middle"
                fill="#ffffff"
-               id="text170">P2</text>
+               id="text170">2</text>
           </g>
           <g
              data-indice="11"
@@ -3765,7 +3768,7 @@
                font-weight="bold"
                text-anchor="middle"
                fill="#ffffff"
-               id="text173">P1</text>
+               id="text173">1</text>
           </g>
           <g
              data-indice="10"
@@ -3845,7 +3848,7 @@
                font-weight="bold"
                text-anchor="middle"
                fill="#081525"
-               id="text177">P3</text>
+               id="text177">3</text>
           </g>
           <g
              data-indice="S2"
@@ -4145,7 +4148,7 @@
                font-weight="bold"
                text-anchor="middle"
                fill="#ffffff"
-               id="text192">P1</text>
+               id="text192">1</text>
           </g>
           <g
              data-indice="2"
@@ -4165,7 +4168,7 @@
                font-weight="bold"
                text-anchor="middle"
                fill="#ffffff"
-               id="text193">P2</text>
+               id="text193">2</text>
           </g>
           <g
              data-indice="3"
@@ -4185,7 +4188,7 @@
                font-weight="bold"
                text-anchor="middle"
                fill="#081525"
-               id="text194">P3</text>
+               id="text194">3</text>
           </g>
           <g
              data-indice="4"
