@@ -13,6 +13,7 @@
    inkscape:export-batch-name=""
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
   <sodipodi:namedview
@@ -25,9 +26,9 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
-     inkscape:zoom="0.097659757"
-     inkscape:cx="271.35025"
-     inkscape:cy="629.73738"
+     inkscape:zoom="0.13811175"
+     inkscape:cx="2704.3318"
+     inkscape:cy="2327.8251"
      inkscape:window-width="1920"
      inkscape:window-height="1057"
      inkscape:window-x="-8"
@@ -44,7 +45,150 @@
        bleed="0" />
   </sodipodi:namedview>
   <defs
-     id="defs1" />
+     id="defs1">
+    <linearGradient
+       id="linearGradient23"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#2ee6a8;stop-opacity:1;"
+         offset="0"
+         id="stop19" />
+      <stop
+         style="stop-color:#24d9c7;stop-opacity:1;"
+         offset="0.49866667"
+         id="stop20" />
+      <stop
+         style="stop-color:#1cc8d6;stop-opacity:1;"
+         offset="0.75"
+         id="stop21" />
+      <stop
+         style="stop-color:#129ec4;stop-opacity:1;"
+         offset="1"
+         id="stop22" />
+      <stop
+         style="stop-color:#0a6a8c;stop-opacity:1;"
+         offset="1"
+         id="stop23" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient1786"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#ee7e91;stop-opacity:1;"
+         offset="0"
+         id="stop1782" />
+      <stop
+         style="stop-color:#c94c60;stop-opacity:1;"
+         offset="0.19687501"
+         id="stop1783" />
+      <stop
+         style="stop-color:#960018;stop-opacity:1;"
+         offset="0.61874998"
+         id="stop1784" />
+      <stop
+         style="stop-color:#700012;stop-opacity:1;"
+         offset="0.80000001"
+         id="stop1785" />
+      <stop
+         style="stop-color:#4a000c;stop-opacity:1;"
+         offset="1"
+         id="stop1786" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient5"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#3e2723;stop-opacity:1;"
+         offset="0"
+         id="stop1" />
+      <stop
+         style="stop-color:#5d4037;stop-opacity:1;"
+         offset="0.2"
+         id="stop2" />
+      <stop
+         style="stop-color:#795548;stop-opacity:1;"
+         offset="0.62"
+         id="stop3" />
+      <stop
+         style="stop-color:#8d6e63;stop-opacity:1;"
+         offset="0.80000001"
+         id="stop4" />
+      <stop
+         style="stop-color:#a1887f;stop-opacity:1;"
+         offset="0.89999998"
+         id="stop6" />
+      <stop
+         style="stop-color:#bcaaa4;stop-opacity:1;"
+         offset="1"
+         id="stop5" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient5"
+       id="linearGradient4985-2-7-3"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-4359.166,1683.798)"
+       x1="59668.504"
+       y1="41218.664"
+       x2="60350.504"
+       y2="41950.023" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient23"
+       id="linearGradient19-8-9-0-8-4"
+       x1="9867.0225"
+       y1="422.58252"
+       x2="9845.5361"
+       y2="396.97656"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1786"
+       id="linearGradient30"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-11,6.66873)"
+       x1="9842.6328"
+       y1="348.72748"
+       x2="9817.793"
+       y2="326.36145" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient23"
+       id="linearGradient19-8-9-0-8-4-3"
+       x1="9867.0225"
+       y1="422.58252"
+       x2="9845.5361"
+       y2="396.97656"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient23"
+       id="linearGradient19-8-9-0-8-4-3-7"
+       x1="9867.0225"
+       y1="422.58252"
+       x2="9845.5361"
+       y2="396.97656"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1786"
+       id="linearGradient31"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-11,6.66873)"
+       x1="9842.6328"
+       y1="348.72748"
+       x2="9817.793"
+       y2="326.36145" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient23"
+       id="linearGradient19-8-9-0-8-4-3-7-1"
+       x1="9867.0225"
+       y1="422.58252"
+       x2="9845.5361"
+       y2="396.97656"
+       gradientUnits="userSpaceOnUse" />
+  </defs>
   <g
      inkscape:label="Calque 1"
      inkscape:groupmode="layer"
@@ -122,23 +266,7 @@
              stroke="#506885"
              stroke-width="3.5"
              stroke-linecap="round"
-             fill="none">
-            <circle
-               cx="-2"
-               cy="-2"
-               r="10"
-               id="circle12-1" />
-            <path
-               d="m 5,5 9,9"
-               id="path13-91" />
-          </g>
-          <text
-             x="1388"
-             y="1674"
-             font-weight="bold"
-             font-size="27px"
-             fill="#506885"
-             id="text13-6">Centre-ville</text>
+             fill="none" />
         </g>
       </g>
       <g
@@ -879,7 +1007,8 @@
           </g>
           <g
              data-indice="201"
-             id="g72">
+             id="g72"
+             transform="matrix(1.0000394,0,0,1.0000394,-0.10487607,-0.00992247)">
             <rect
                x="2663"
                y="251.95"
@@ -896,6 +1025,144 @@
                text-anchor="middle"
                fill="#ffffff"
                id="text72-9">201</text>
+          </g>
+          <g
+             id="g23-3-4-2-0-6"
+             transform="matrix(0.95737634,0,0,0.95737634,-6686.4777,-124.36261)"
+             style="font-family:Arial, Helvetica, sans-serif;fill:#13223d">
+            <circle
+               style="fill:url(#linearGradient19-8-9-0-8-4);fill-opacity:1;stroke:#00aaff;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+               id="path6-9-3-8-8-6"
+               cx="9856.2793"
+               cy="409.77954"
+               r="16.712999" />
+            <text
+               xml:space="preserve"
+               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:37.7767px;line-height:2;font-family:'Liberation Sans', sans-serif;-inkscape-font-specification:'Liberation Sans, sans-serif Bold';text-align:start;letter-spacing:0.204951px;word-spacing:0.0163962px;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#49c2cf;fill-opacity:1;fill-rule:evenodd;stroke:#44c1d1;stroke-width:0;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+               x="9850.8652"
+               y="422.79294"
+               id="text377-5-6-1-21-2-8-8-2-3-7"><tspan
+                 sodipodi:role="line"
+                 id="tspan377-6-5-7-4-9-8-0-8-9-6"
+                 style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Constantia;-inkscape-font-specification:Constantia;fill:#ffffff;stroke-width:0"
+                 x="9850.8652"
+                 y="422.79294">i</tspan></text>
+          </g>
+          <g
+             id="g23-3-4-2-0-6-2"
+             transform="matrix(0.95737634,0,0,0.95737634,-8132.5412,449.68676)"
+             style="font-family:Arial, Helvetica, sans-serif;fill:#13223d">
+            <circle
+               style="fill:url(#linearGradient19-8-9-0-8-4-3);fill-opacity:1;stroke:#00aaff;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+               id="path6-9-3-8-8-6-3"
+               cx="9856.2793"
+               cy="409.77954"
+               r="16.712999" />
+            <text
+               xml:space="preserve"
+               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:37.7767px;line-height:2;font-family:'Liberation Sans', sans-serif;-inkscape-font-specification:'Liberation Sans, sans-serif Bold';text-align:start;letter-spacing:0.204951px;word-spacing:0.0163962px;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#49c2cf;fill-opacity:1;fill-rule:evenodd;stroke:#44c1d1;stroke-width:0;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+               x="9850.8652"
+               y="422.79294"
+               id="text377-5-6-1-21-2-8-8-2-3-7-7"><tspan
+                 sodipodi:role="line"
+                 id="tspan377-6-5-7-4-9-8-0-8-9-6-3"
+                 style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Constantia;-inkscape-font-specification:Constantia;fill:#ffffff;stroke-width:0"
+                 x="9850.8652"
+                 y="422.79294">i</tspan></text>
+          </g>
+          <g
+             id="g259-7-6"
+             transform="matrix(0.95736596,0,0,0.95736596,-6607.8896,-61.58735)"
+             style="font-family:Arial, Helvetica, sans-serif;fill:#13223d">
+            <rect
+               style="fill:url(#linearGradient30);fill-opacity:1;stroke:#00aaff;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+               id="rect257-8-3-5"
+               width="33.425999"
+               height="33.426361"
+               x="9802.5"
+               y="327.5"
+               ry="2.3313293" />
+            <g
+               style="fill:#ffffff;fill-rule:evenodd;stroke-width:28.222;stroke-linejoin:round"
+               id="g1781-8-6-9-1-4-13"
+               transform="matrix(0.33554117,0,0,0.33554117,9802.4359,326.93281)">
+              <path
+                 d="m 36,9 h 28 v 3 H 52.5 L 59,18.5 55,22 H 51 L 54.2,18.8 50,14.6 45.8,18.8 49,22 H 45 L 41,18.5 47.5,12 H 36 Z"
+                 id="path1-340-6-7-9-4-9-9"
+                 style="fill:#ffffff" />
+              <path
+                 d="m 32,79 h 6 L 26,94 h -7 z m 36,0 h -6 l 12,15 h 7 z"
+                 id="path2-23-98-8-0-3-6-9"
+                 style="fill:#ffffff" />
+              <rect
+                 x="25"
+                 y="83"
+                 width="50"
+                 height="2.8"
+                 rx="1.2"
+                 id="rect2-198-6-7-3-9-5-5"
+                 style="fill:#ffffff" />
+              <rect
+                 x="20"
+                 y="89"
+                 width="60"
+                 height="3.2"
+                 rx="1.4"
+                 id="rect3-9-6-8-0-8-1-9"
+                 style="fill:#ffffff" />
+              <path
+                 fill-rule="evenodd"
+                 d="m 36.209617,21 h 27.580765 c 7.757089,0 12.928484,6 12.928484,15 v 33 a 7.75709,9 0 0 1 -7.757091,9 H 31.038224 a 7.75709,9 0 0 1 -7.75709,-9 V 36 c 0,-9 5.171393,-15 12.928483,-15 z M 50,25.5 a 2.4133169,2.8 0 1 0 0,5.6 2.4133169,2.8 0 1 0 0,-5.6 z M 31.900123,35 h 36.199753 a 3.4475956,4 0 0 1 3.447595,4 v 15 a 2.5856967,3 0 0 1 -2.585696,3 H 31.038224 A 2.5856967,3 0 0 1 28.452527,54 V 39 a 3.4475956,4 0 0 1 3.447596,-4 z m 0.861898,28 a 3.4475956,4 0 1 0 0,8 3.4475956,4 0 1 0 0,-8 z m 34.475956,0 a 3.4475956,4 0 1 0 0,8 3.4475956,4 0 1 0 0,-8 z m -24.133168,2 h 13.790382 a 1.2928483,1.5 0 0 1 0,3 H 43.104809 a 1.2928483,1.5 0 0 1 0,-3 z m 1.723798,5.5 h 10.342786 a 1.2928483,1.5 0 0 1 0,3 H 44.828607 a 1.2928483,1.5 0 0 1 0,-3 z"
+                 id="path3-8-23-1-3-80-0-2"
+                 style="fill:#ffffff;stroke-width:0.928385" />
+            </g>
+          </g>
+          <g
+             id="g259-7-6-3"
+             transform="matrix(0.95736596,0,0,0.95736596,-8187.1088,673.96202)"
+             style="font-family:Arial, Helvetica, sans-serif;fill:#13223d">
+            <rect
+               style="fill:url(#linearGradient31);fill-opacity:1;stroke:#00aaff;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+               id="rect257-8-3-5-4"
+               width="33.425999"
+               height="33.426361"
+               x="9802.5"
+               y="327.5"
+               ry="2.3313293" />
+            <g
+               style="fill:#ffffff;fill-rule:evenodd;stroke-width:28.222;stroke-linejoin:round"
+               id="g1781-8-6-9-1-4-13-7"
+               transform="matrix(0.33554117,0,0,0.33554117,9802.4359,326.93281)">
+              <path
+                 d="m 36,9 h 28 v 3 H 52.5 L 59,18.5 55,22 H 51 L 54.2,18.8 50,14.6 45.8,18.8 49,22 H 45 L 41,18.5 47.5,12 H 36 Z"
+                 id="path1-340-6-7-9-4-9-9-4"
+                 style="fill:#ffffff" />
+              <path
+                 d="m 32,79 h 6 L 26,94 h -7 z m 36,0 h -6 l 12,15 h 7 z"
+                 id="path2-23-98-8-0-3-6-9-6"
+                 style="fill:#ffffff" />
+              <rect
+                 x="25"
+                 y="83"
+                 width="50"
+                 height="2.8"
+                 rx="1.2"
+                 id="rect2-198-6-7-3-9-5-5-3"
+                 style="fill:#ffffff" />
+              <rect
+                 x="20"
+                 y="89"
+                 width="60"
+                 height="3.2"
+                 rx="1.4"
+                 id="rect3-9-6-8-0-8-1-9-6"
+                 style="fill:#ffffff" />
+              <path
+                 fill-rule="evenodd"
+                 d="m 36.209617,21 h 27.580765 c 7.757089,0 12.928484,6 12.928484,15 v 33 a 7.75709,9 0 0 1 -7.757091,9 H 31.038224 a 7.75709,9 0 0 1 -7.75709,-9 V 36 c 0,-9 5.171393,-15 12.928483,-15 z M 50,25.5 a 2.4133169,2.8 0 1 0 0,5.6 2.4133169,2.8 0 1 0 0,-5.6 z M 31.900123,35 h 36.199753 a 3.4475956,4 0 0 1 3.447595,4 v 15 a 2.5856967,3 0 0 1 -2.585696,3 H 31.038224 A 2.5856967,3 0 0 1 28.452527,54 V 39 a 3.4475956,4 0 0 1 3.447596,-4 z m 0.861898,28 a 3.4475956,4 0 1 0 0,8 3.4475956,4 0 1 0 0,-8 z m 34.475956,0 a 3.4475956,4 0 1 0 0,8 3.4475956,4 0 1 0 0,-8 z m -24.133168,2 h 13.790382 a 1.2928483,1.5 0 0 1 0,3 H 43.104809 a 1.2928483,1.5 0 0 1 0,-3 z m 1.723798,5.5 h 10.342786 a 1.2928483,1.5 0 0 1 0,3 H 44.828607 a 1.2928483,1.5 0 0 1 0,-3 z"
+                 id="path3-8-23-1-3-80-0-2-5"
+                 style="fill:#ffffff;stroke-width:0.928385" />
+            </g>
           </g>
           <g
              data-indice="201"
@@ -976,6 +1243,28 @@
                text-anchor="middle"
                fill="#081525"
                id="text76-0">203</text>
+          </g>
+          <g
+             id="g23-3-4-2-0-6-2-1"
+             transform="matrix(0.95737634,0,0,0.95737634,-8114.3045,611.18676)"
+             style="font-family:Arial, Helvetica, sans-serif;fill:#13223d">
+            <circle
+               style="fill:url(#linearGradient19-8-9-0-8-4-3-7);fill-opacity:1;stroke:#00aaff;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+               id="path6-9-3-8-8-6-3-5"
+               cx="9856.2793"
+               cy="409.77954"
+               r="16.712999" />
+            <text
+               xml:space="preserve"
+               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:37.7767px;line-height:2;font-family:'Liberation Sans', sans-serif;-inkscape-font-specification:'Liberation Sans, sans-serif Bold';text-align:start;letter-spacing:0.204951px;word-spacing:0.0163962px;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#49c2cf;fill-opacity:1;fill-rule:evenodd;stroke:#44c1d1;stroke-width:0;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+               x="9850.8652"
+               y="422.79294"
+               id="text377-5-6-1-21-2-8-8-2-3-7-7-9"><tspan
+                 sodipodi:role="line"
+                 id="tspan377-6-5-7-4-9-8-0-8-9-6-3-5"
+                 style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Constantia;-inkscape-font-specification:Constantia;fill:#ffffff;stroke-width:0"
+                 x="9850.8652"
+                 y="422.79294">i</tspan></text>
           </g>
           <g
              data-indice="JD652"
@@ -1059,94 +1348,6 @@
           </g>
         </g>
         <g
-           id="pictogrammes-76"
-           fill="#52657b">
-          <g
-             transform="translate(2744,267.95)"
-             id="g81">
-            <title
-               id="title80-21">Information</title>
-            <rect
-               x="-12"
-               y="-12"
-               width="24"
-               height="24"
-               rx="4"
-               fill="#ffffff"
-               stroke="#52657b"
-               stroke-width="2"
-               id="rect80-6" />
-            <circle
-               cx="0"
-               cy="-6"
-               r="2"
-               id="circle80" />
-            <rect
-               x="-2"
-               y="-2"
-               width="4"
-               height="10"
-               rx="0.60000002"
-               id="rect81-1" />
-          </g>
-          <g
-             transform="translate(1302,842)"
-             id="g83">
-            <title
-               id="title81-1">Information</title>
-            <rect
-               x="-12"
-               y="-12"
-               width="24"
-               height="24"
-               rx="4"
-               fill="#ffffff"
-               stroke="#52657b"
-               stroke-width="2"
-               id="rect82-57" />
-            <circle
-               cx="0"
-               cy="-6"
-               r="2"
-               id="circle82-4" />
-            <rect
-               x="-2"
-               y="-2"
-               width="4"
-               height="10"
-               rx="0.60000002"
-               id="rect83-85" />
-          </g>
-          <g
-             transform="translate(1319,1003.5)"
-             id="g85">
-            <title
-               id="title83-6">Information</title>
-            <rect
-               x="-12"
-               y="-12"
-               width="24"
-               height="24"
-               rx="4"
-               fill="#ffffff"
-               stroke="#52657b"
-               stroke-width="2"
-               id="rect84-4" />
-            <circle
-               cx="0"
-               cy="-6"
-               r="2"
-               id="circle84" />
-            <rect
-               x="-2"
-               y="-2"
-               width="4"
-               height="10"
-               rx="0.60000002"
-               id="rect85-9" />
-          </g>
-        </g>
-        <g
            id="reperes-8"
            fill="#73879b">
           <g
@@ -1197,23 +1398,6 @@
          id="legend-8">
         <g
            id="entete-0">
-          <rect
-             x="54"
-             y="49"
-             width="89"
-             height="89"
-             rx="16"
-             fill="#ffffff"
-             stroke="#13223d"
-             stroke-width="6"
-             id="rect91-1" />
-          <rect
-             x="91.5"
-             y="66"
-             width="14"
-             height="55"
-             fill="#13223d"
-             id="rect92-1" />
           <text
              x="171"
              y="91.800003"
@@ -1226,7 +1410,31 @@
              y="129.7"
              font-size="22px"
              fill="#44536a"
-             id="text93-5">Niveau 4 • 3 lignes régulières • 2 lignes scolaires</text>
+             id="text93-5">3 lignes régulières • 2 lignes scolaires</text>
+          <g
+             id="g166-3-32-5-3-3-8-6-1"
+             transform="matrix(0.09499843,0,0,0.09499843,-5188.1949,-4016.9054)"
+             style="font-family:Arial, Helvetica, sans-serif;fill:#13223d;fill-rule:evenodd;stroke-width:28.222;stroke-linejoin:round">
+            <rect
+               style="fill:url(#linearGradient4985-2-7-3);fill-rule:evenodd;stroke:#44a2b4;stroke-width:0;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+               id="rect134-1-2-7-2-7-0-8-9"
+               width="1000"
+               height="1000"
+               x="55150.34"
+               y="42768.141"
+               ry="196.86494" />
+            <text
+               xml:space="preserve"
+               style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:1130.16px;line-height:2;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';text-align:start;letter-spacing:6.13148px;word-spacing:0.490521px;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#49c2cf;fill-opacity:1;fill-rule:evenodd;stroke:#44c1d1;stroke-width:0;stroke-dasharray:none;stroke-opacity:1"
+               x="55483.684"
+               y="43680.086"
+               id="text141-47-0-1-5-6-2-2-6-8-5-8"><tspan
+                 sodipodi:role="line"
+                 id="tspan141-1-1-3-7-91-8-2-6-5-7-6"
+                 style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';fill:#ffffff;stroke-width:0"
+                 x="55483.684"
+                 y="43680.086">I</tspan></text>
+          </g>
         </g>
         <g
            id="symboles-3"
@@ -1491,33 +1699,26 @@
              font-size="19px"
              id="text113-6">Terminus</text>
           <g
-             transform="translate(706,1846)"
-             fill="#52657b"
-             id="g114">
-            <title
-               id="title113">Information</title>
-            <rect
-               x="-12"
-               y="-12"
-               width="24"
-               height="24"
-               rx="4"
-               fill="#ffffff"
-               stroke="#52657b"
-               stroke-width="2"
-               id="rect113" />
+             id="g23-3-4-2-0-6-2-1-1"
+             transform="matrix(0.77781881,0,0,0.77781881,-6960.3994,1527.2658)"
+             style="font-family:Arial, Helvetica, sans-serif;fill:#13223d">
             <circle
-               cx="0"
-               cy="-6"
-               r="2"
-               id="circle113" />
-            <rect
-               x="-2"
-               y="-2"
-               width="4"
-               height="10"
-               rx="0.60000002"
-               id="rect114-6" />
+               style="fill:url(#linearGradient19-8-9-0-8-4-3-7-1);fill-opacity:1;stroke:#00aaff;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+               id="path6-9-3-8-8-6-3-5-7"
+               cx="9856.2793"
+               cy="409.77954"
+               r="16.712999" />
+            <text
+               xml:space="preserve"
+               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:37.7767px;line-height:2;font-family:'Liberation Sans', sans-serif;-inkscape-font-specification:'Liberation Sans, sans-serif Bold';text-align:start;letter-spacing:0.204951px;word-spacing:0.0163962px;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#49c2cf;fill-opacity:1;fill-rule:evenodd;stroke:#44c1d1;stroke-width:0;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+               x="9850.8652"
+               y="422.79294"
+               id="text377-5-6-1-21-2-8-8-2-3-7-7-9-4"><tspan
+                 sodipodi:role="line"
+                 id="tspan377-6-5-7-4-9-8-0-8-9-6-3-5-8"
+                 style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Constantia;-inkscape-font-specification:Constantia;fill:#ffffff;stroke-width:0"
+                 x="9850.8652"
+                 y="422.79294">i</tspan></text>
           </g>
           <text
              x="732"

@@ -1,0 +1,5262 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="793.75mm"
+   height="497.41666mm"
+   viewBox="0 0 793.75 497.41666"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="Plan Réseaux TM.svg"
+   inkscape:export-batch-path="C:\Users\thoma\OneDrive\Bureau"
+   inkscape:export-batch-name=""
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.13811175"
+     inkscape:cx="2704.3318"
+     inkscape:cy="2327.8251"
+     inkscape:window-width="1920"
+     inkscape:window-height="1057"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="793.75"
+       height="497.41666"
+       id="page1"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient734"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#a8dadc;stop-opacity:1;"
+         offset="0"
+         id="stop730" />
+      <stop
+         style="stop-color:#3faab7;stop-opacity:1;"
+         offset="0.19687501"
+         id="stop731" />
+      <stop
+         style="stop-color:#048b9a;stop-opacity:1;"
+         offset="0.61874998"
+         id="stop732" />
+      <stop
+         style="stop-color:#085461;stop-opacity:1;"
+         offset="0.80000001"
+         id="stop733" />
+      <stop
+         style="stop-color:#042c33;stop-opacity:1;"
+         offset="1"
+         id="stop734" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient23"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#2ee6a8;stop-opacity:1;"
+         offset="0"
+         id="stop19" />
+      <stop
+         style="stop-color:#24d9c7;stop-opacity:1;"
+         offset="0.49866667"
+         id="stop20" />
+      <stop
+         style="stop-color:#1cc8d6;stop-opacity:1;"
+         offset="0.75"
+         id="stop21" />
+      <stop
+         style="stop-color:#129ec4;stop-opacity:1;"
+         offset="1"
+         id="stop22" />
+      <stop
+         style="stop-color:#0a6a8c;stop-opacity:1;"
+         offset="1"
+         id="stop23" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient1786"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#ee7e91;stop-opacity:1;"
+         offset="0"
+         id="stop1782" />
+      <stop
+         style="stop-color:#c94c60;stop-opacity:1;"
+         offset="0.19687501"
+         id="stop1783" />
+      <stop
+         style="stop-color:#960018;stop-opacity:1;"
+         offset="0.61874998"
+         id="stop1784" />
+      <stop
+         style="stop-color:#700012;stop-opacity:1;"
+         offset="0.80000001"
+         id="stop1785" />
+      <stop
+         style="stop-color:#4a000c;stop-opacity:1;"
+         offset="1"
+         id="stop1786" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient155"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#ffcc99;stop-opacity:1;"
+         offset="0"
+         id="stop151" />
+      <stop
+         style="stop-color:#ffaa33;stop-opacity:1;"
+         offset="0.19687501"
+         id="stop152" />
+      <stop
+         style="stop-color:#ff8800;stop-opacity:1;"
+         offset="0.61874998"
+         id="stop153" />
+      <stop
+         style="stop-color:#cc6600;stop-opacity:1;"
+         offset="0.80000001"
+         id="stop154" />
+      <stop
+         style="stop-color:#994c00;stop-opacity:1;"
+         offset="1"
+         id="stop155" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient155"
+       id="linearGradient3850-6-07"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-5639.6229,1676.3553)"
+       x1="60381.078"
+       y1="41918.91"
+       x2="59637.93"
+       y2="41249.777" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient23"
+       id="linearGradient19-8-9"
+       x1="9867.0225"
+       y1="422.58252"
+       x2="9845.5361"
+       y2="396.97656"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1786"
+       id="linearGradient12"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-11,6.66873)"
+       x1="9842.6328"
+       y1="348.72748"
+       x2="9817.793"
+       y2="326.36145" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient734"
+       id="linearGradient13"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.08021172,0,0,0.08021172,-901.35985,-2400.4459)"
+       x1="60381.078"
+       y1="41918.91"
+       x2="59637.93"
+       y2="41249.777" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient23"
+       id="linearGradient19-8-9-0"
+       x1="9867.0225"
+       y1="422.58252"
+       x2="9845.5361"
+       y2="396.97656"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient23"
+       id="linearGradient19-8-9-0-8-6"
+       x1="9867.0225"
+       y1="422.58252"
+       x2="9845.5361"
+       y2="396.97656"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1786"
+       id="linearGradient17"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-11,6.66873)"
+       x1="9842.6328"
+       y1="348.72748"
+       x2="9817.793"
+       y2="326.36145" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1786"
+       id="linearGradient18"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-11,6.66873)"
+       x1="9842.6328"
+       y1="348.72748"
+       x2="9817.793"
+       y2="326.36145" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient23"
+       id="linearGradient19-8-9-0-8-6-6"
+       x1="9867.0225"
+       y1="422.58252"
+       x2="9845.5361"
+       y2="396.97656"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient23"
+       id="linearGradient19-8-9-0-8-6-2"
+       x1="9867.0225"
+       y1="422.58252"
+       x2="9845.5361"
+       y2="396.97656"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1786"
+       id="linearGradient20"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-11,6.66873)"
+       x1="9842.6328"
+       y1="348.72748"
+       x2="9817.793"
+       y2="326.36145" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient23"
+       id="linearGradient19-8-9-0-8-2"
+       x1="9867.0225"
+       y1="422.58252"
+       x2="9845.5361"
+       y2="396.97656"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1786"
+       id="linearGradient21"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-11,6.66873)"
+       x1="9842.6328"
+       y1="348.72748"
+       x2="9817.793"
+       y2="326.36145" />
+  </defs>
+  <g
+     inkscape:label="Calque 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(1215.1987,-370.84222)">
+    <g
+       style="font-family:Arial, Helvetica, sans-serif;fill:#13223d"
+       id="g71"
+       transform="matrix(0.26458333,0,0,0.26458333,-1215.1987,370.84222)"
+       inkscape:label="Plan Urbain LVL4">
+      <g
+         id="background">
+        <rect
+           x="0"
+           y="0"
+           width="3000"
+           height="1880"
+           fill="#ffffff"
+           id="rect1-923" />
+        <g
+           id="geographie">
+          <path
+             d="m 0,192 h 177 l 92,92 v 146 l -70,70 H 0 Z m 3000,886 h -118 l -106,106 v 270 l -220,220 v 206 h 444 z"
+             fill="#e9f5ec"
+             id="path1-2" />
+          <path
+             d="m 0,1486 h 165 l 165,165 h 78 l 229,229 H 0 Z"
+             fill="#f1f4f7"
+             id="path2-23" />
+          <path
+             d="m 49,718 h 253 l 31,31 v 200 l -47,47 H 49 Z M 1850,40 h 640 v 170 h -380 l -50,50 h -116 v -78 h -94 z"
+             fill="#f4f5f8"
+             id="path3-19" />
+          <path
+             d="m 1856,253 h 78 l 38,38 v 72 h -116 l -36,-36 V 289 Z M 910,478 h 140 l 35,35 v 73 H 883 v -81 z m 210,237 h 130 l 27,27 v 65 l -105,105 h -52 z"
+             fill="#e9f5ec"
+             id="path4-730" />
+          <path
+             d="m 1898,277 26,26 v 34 h -40 l -24,-24 v -36 z"
+             fill="#dfeffb"
+             id="path5-43" />
+          <g
+             id="fleuve"
+             fill="none"
+             stroke="#dfeffb"
+             stroke-linejoin="round">
+            <path
+               d="M 0.99999979,1110 H 768 l 60,-60 H 1960 L 2515,495 V 395 l 120,-120 h 364.7813"
+               stroke-width="34"
+               id="path6-78"
+               sodipodi:nodetypes="cccccccc" />
+            <path
+               d="M 2.5624998,1390 H 112 l 280,-280"
+               stroke-width="29"
+               id="path7-088"
+               sodipodi:nodetypes="ccc" />
+          </g>
+        </g>
+      </g>
+      <g
+         id="lines"
+         fill="none"
+         stroke-width="8"
+         stroke-linecap="round"
+         stroke-linejoin="round">
+        <!-- Les lignes 1, 2 et 3 portent les couleurs P1, P2 et P3. Les deux lignes à la demande sont en pointillés. -->
+        <!-- Ligne 1 · Campus Alan Turing – Gare centrale -->
+        <path
+           d="m 1060,288 340,340 h 530"
+           id="ligne-1"
+           stroke="#ff0004"
+           stroke-width="7">
+          <title
+             id="title7">Ligne 1 · Campus Alan Turing – Gare centrale</title>
+        </path>
+        <!-- Ligne 2 · Aéroport – Gare centrale -->
+        <path
+           d="m 304,1664 124,-124 h 188 l 184,-184 h 360 l 96,-96 h 130 l 544,-544 v -88"
+           id="ligne-2"
+           stroke="#7e05a4"
+           stroke-width="7">
+          <title
+             id="title8">Ligne 2 · Aéroport – Gare centrale</title>
+        </path>
+        <!-- Ligne 3 · Gare centrale – Campus Marthe Gautier -->
+        <path
+           d="m 1944,628 v 94 l -120,120 v 328 l 134,134 v 146 l 50,50 h 438 80 l 16,16 v 42 l -82,82 v 94"
+           id="ligne-3"
+           stroke="#e6db00"
+           stroke-width="7">
+          <title
+             id="title9">Ligne 3 · Gare centrale – Campus Marthe Gautier</title>
+        </path>
+        <!-- Ligne 4 · Gare centrale – Gare de l’Est -->
+        <path
+           d="m 1944,628 46,-46 h 350 l 67,67 h 217 l 92,-92 V 438 l -36,-36 h -84"
+           id="ligne-4"
+           stroke="#00aaff"
+           stroke-width="7">
+          <title
+             id="title10">Ligne 4 · Gare centrale – Gare de l’Est</title>
+        </path>
+        <!-- Ligne 5 · Musée d’Art Moderne – Pôle Luca Pacioli -->
+        <path
+           d="m 340,358 368,368 v 538 l 322,322 h 264"
+           id="ligne-5"
+           stroke="#ff8c00"
+           stroke-width="7">
+          <title
+             id="title11">Ligne 5 · Musée d’Art Moderne – Pôle Luca Pacioli</title>
+        </path>
+        <!-- Ligne 6 · Grand Palais – Campus Maryse Esterle -->
+        <path
+           d="m 1986,454 v 120 l 92,92 h 178 l 74,-74 280,280 v 138"
+           id="ligne-6"
+           stroke="#8e5f34"
+           stroke-width="7">
+          <title
+             id="title12">Ligne 6 · Grand Palais – Campus Maryse Esterle</title>
+        </path>
+        <!-- Ligne 7 · Port Fluvial – Grand Palais -->
+        <path
+           d="m 418,1260 v -226 l 82,-82 h 796 l 498,-498 h 192"
+           id="ligne-7"
+           stroke="#1a6600"
+           stroke-width="7">
+          <title
+             id="title13">Ligne 7 · Port Fluvial – Grand Palais</title>
+        </path>
+        <!-- Ligne 8 · Place de l’Europe – Campus Marthe Gautier -->
+        <path
+           d="m 1372,1274 v 76 l -78,78 v 172 l 134,134 h 1018"
+           id="ligne-8"
+           stroke="#96002f"
+           stroke-width="7">
+          <title
+             id="title14">Ligne 8 · Place de l’Europe – Campus Marthe Gautier</title>
+        </path>
+        <!-- Ligne 9 · Haute-ville – Campus Alan Turing -->
+        <path
+           d="M 270,628 V 428 L 410,288 h 650"
+           id="ligne-9"
+           stroke="#007fff"
+           stroke-width="7">
+          <title
+             id="title15">Ligne 9 · Haute-ville – Campus Alan Turing</title>
+        </path>
+        <!-- Ligne 10 · Campus Alan Turing – CRT Est -->
+        <path
+           d="m 1060,288 h 1290 l 100,100 h 236 l 44,44 v 47"
+           id="ligne-10"
+           stroke="#ffca00"
+           stroke-width="7">
+          <title
+             id="title16">Ligne 10 · Campus Alan Turing – CRT Est</title>
+        </path>
+        <!-- Ligne 11 · Clinique Saint Paul – Campus Marthe Gautier -->
+        <path
+           d="m 2624,649 v 297 64 l -178,178 v 546"
+           id="ligne-11"
+           stroke="#c20344"
+           stroke-width="7">
+          <title
+             id="title17">Ligne 11 · Clinique Saint Paul – Campus Marthe Gautier</title>
+        </path>
+        <!-- Ligne 12 · Gare centrale – Parc d’attractions -->
+        <path
+           d="m 1958,628 v 100 l -114,114 h 278 v 324 l 158,158 h 414"
+           id="ligne-12"
+           stroke="#32c8a3"
+           stroke-width="7">
+          <title
+             id="title18">Ligne 12 · Gare centrale – Parc d’attractions</title>
+        </path>
+        <!-- Ligne 13 · Haute-ville – Aéroport -->
+        <path
+           d="m 270,628 134,134 v 782 l -110,110"
+           id="ligne-13"
+           stroke="#59c0d5"
+           stroke-width="7">
+          <title
+             id="title19">Ligne 13 · Haute-ville – Aéroport</title>
+        </path>
+        <!-- Ligne S1 · Préfecture – Lycée Karl Marx -->
+        <path
+           d="M 1120,952 V 668 l 380,-380"
+           id="ligne-S1"
+           stroke="#59c0d5"
+           stroke-width="6">
+          <title
+             id="title20">Ligne S1 · Préfecture – Lycée Karl Marx</title>
+        </path>
+        <!-- Ligne S2 · Gare de l’Ouest – Parc Jolimont -->
+        <path
+           d="m 722,952 v 50 l 188,188 h 476 v 160 l 150,150 h 472"
+           id="ligne-S2"
+           stroke="#007fff"
+           stroke-width="6">
+          <title
+             id="title21">Ligne S2 · Gare de l’Ouest – Parc Jolimont</title>
+        </path>
+        <!-- Ligne S3 · Boucle du Parc de l’Étang -->
+        <path
+           d="m 2050,302 h -176 l -254,254 v 86 h 46 v 80 l 106,106 h 456 L 2417,639 2250,472 v -92 l -78,-78 h -122"
+           id="ligne-S3"
+           stroke="#96002f"
+           stroke-width="6">
+          <title
+             id="title22">Ligne S3 · Boucle du Parc de l’Étang</title>
+        </path>
+        <!-- Ligne S4 · Place de l’Europe – Parc d’attractions -->
+        <path
+           d="m 1396,1270 90,-90 h 834 l 170,-170 h 204 v 314"
+           id="ligne-S4"
+           stroke="#ff8c00"
+           stroke-width="6">
+          <title
+             id="title23">Ligne S4 · Place de l’Europe – Parc d’attractions</title>
+        </path>
+        <!-- Ligne S5 · Hôtel de Région – Place de l’Europe -->
+        <path
+           d="m 1400,628 v 632"
+           id="ligne-S5"
+           stroke="#ffca00"
+           stroke-width="6">
+          <title
+             id="title24">Ligne S5 · Hôtel de Région – Place de l’Europe</title>
+        </path>
+        <!-- Transport à la demande TAD1 · Haute-ville – Bellevue -->
+        <path
+           d="M 270,628 V 792 H 106 v 96 h 164 v 42 l -76,76 h -87"
+           id="ligne-TAD1"
+           stroke="#737373"
+           stroke-width="6"
+           stroke-dasharray="11, 9"
+           stroke-linecap="butt">
+          <title
+             id="title25">Transport à la demande TAD1 · Haute-ville – Bellevue</title>
+        </path>
+        <!-- Transport à la demande TAD2 · Parc de l’Étang – Observatoire -->
+        <path
+           d="m 2050,288 v -98 h 390 V 122 H 1990 V 62 h 210"
+           id="ligne-TAD2"
+           stroke="#737373"
+           stroke-width="6"
+           stroke-dasharray="11, 9"
+           stroke-linecap="butt">
+          <title
+             id="title26">Transport à la demande TAD2 · Parc de l’Étang – Observatoire</title>
+        </path>
+      </g>
+      <g
+         id="stations"
+         fill="#ffffff"
+         stroke="#111820"
+         stroke-width="3.6">
+        <g
+           id="arrets-simples"
+           stroke-width="3">
+          <g
+             id="arrets-1"
+             stroke="#ff0004">
+            <circle
+               cx="1096.667"
+               cy="324.66699"
+               r="5.3000002"
+               id="arret-015"
+               data-lignes="1" />
+            <circle
+               cx="1133.333"
+               cy="361.33301"
+               r="5.3000002"
+               id="arret-016"
+               data-lignes="1" />
+            <circle
+               cx="1170"
+               cy="398"
+               r="5.3000002"
+               id="arret-017"
+               data-lignes="1" />
+            <circle
+               cx="1206.667"
+               cy="434.66699"
+               r="5.3000002"
+               id="arret-018"
+               data-lignes="1" />
+            <circle
+               cx="1243.333"
+               cy="471.33301"
+               r="5.3000002"
+               id="arret-019"
+               data-lignes="1" />
+            <circle
+               cx="1304"
+               cy="532"
+               r="5.3000002"
+               id="arret-020"
+               data-lignes="1" />
+            <circle
+               cx="1328"
+               cy="556"
+               r="5.3000002"
+               id="arret-021"
+               data-lignes="1" />
+            <circle
+               cx="1352"
+               cy="580"
+               r="5.3000002"
+               id="arret-022"
+               data-lignes="1" />
+            <circle
+               cx="1376"
+               cy="604"
+               r="5.3000002"
+               id="arret-023"
+               data-lignes="1" />
+            <circle
+               cx="1455"
+               cy="628"
+               r="5.3000002"
+               id="arret-024"
+               data-lignes="1" />
+            <circle
+               cx="1510"
+               cy="628"
+               r="5.3000002"
+               id="arret-025"
+               data-lignes="1" />
+            <circle
+               cx="1565"
+               cy="628"
+               r="5.3000002"
+               id="arret-026"
+               data-lignes="1" />
+            <circle
+               cx="1750"
+               cy="628"
+               r="5.3000002"
+               id="arret-027"
+               data-lignes="1" />
+            <circle
+               cx="1840"
+               cy="628"
+               r="5.3000002"
+               id="arret-028"
+               data-lignes="1" />
+          </g>
+          <g
+             id="arrets-2"
+             stroke="#7e05a4">
+            <circle
+               cx="1546"
+               cy="1100"
+               r="6.1999998"
+               id="station-college-victor-hugo"
+               data-lignes="2">
+              <title
+                 id="title27">Collège Victor Hugo · Ligne 2</title>
+            </circle>
+            <circle
+               cx="453.91699"
+               cy="1540"
+               r="5.3000002"
+               id="arret-029"
+               data-lignes="2" />
+            <circle
+               cx="506.70401"
+               cy="1540"
+               r="5.3000002"
+               id="arret-030"
+               data-lignes="2" />
+            <circle
+               cx="559.492"
+               cy="1540"
+               r="5.3000002"
+               id="arret-031"
+               data-lignes="2" />
+            <circle
+               cx="616"
+               cy="1540"
+               r="5.3000002"
+               id="arret-032"
+               data-lignes="2" />
+            <circle
+               cx="650.69501"
+               cy="1505.3051"
+               r="5.3000002"
+               id="arret-033"
+               data-lignes="2" />
+            <circle
+               cx="688.021"
+               cy="1467.979"
+               r="5.3000002"
+               id="arret-034"
+               data-lignes="2" />
+            <circle
+               cx="725.34802"
+               cy="1430.652"
+               r="5.3000002"
+               id="arret-035"
+               data-lignes="2" />
+            <circle
+               cx="762.67401"
+               cy="1393.326"
+               r="5.3000002"
+               id="arret-036"
+               data-lignes="2" />
+            <circle
+               cx="869.52899"
+               cy="1356"
+               r="5.3000002"
+               id="arret-037"
+               data-lignes="2" />
+            <circle
+               cx="939.05902"
+               cy="1356"
+               r="5.3000002"
+               id="arret-038"
+               data-lignes="2" />
+            <circle
+               cx="1008.588"
+               cy="1356"
+               r="5.3000002"
+               id="arret-039"
+               data-lignes="2" />
+            <circle
+               cx="1078.118"
+               cy="1356"
+               r="5.3000002"
+               id="arret-040"
+               data-lignes="2" />
+            <circle
+               cx="1147.647"
+               cy="1356"
+               r="5.3000002"
+               id="arret-041"
+               data-lignes="2" />
+            <circle
+               cx="1200.4301"
+               cy="1315.5699"
+               r="5.3000002"
+               id="arret-042"
+               data-lignes="2" />
+            <circle
+               cx="1256"
+               cy="1260"
+               r="5.3000002"
+               id="arret-043"
+               data-lignes="2" />
+            <circle
+               cx="1316.4709"
+               cy="1260"
+               r="5.3000002"
+               id="arret-044"
+               data-lignes="2" />
+            <circle
+               cx="1499.333"
+               cy="1146.667"
+               r="5.3000002"
+               id="arret-045"
+               data-lignes="2" />
+            <circle
+               cx="1522.667"
+               cy="1123.333"
+               r="5.3000002"
+               id="arret-046"
+               data-lignes="2" />
+            <circle
+               cx="1567"
+               cy="1079"
+               r="5.3000002"
+               id="arret-047"
+               data-lignes="2" />
+            <circle
+               cx="1626"
+               cy="1020"
+               r="5.3000002"
+               id="arret-048"
+               data-lignes="2" />
+            <circle
+               cx="1690"
+               cy="956"
+               r="5.3000002"
+               id="arret-049"
+               data-lignes="2" />
+            <circle
+               cx="1754"
+               cy="892"
+               r="5.3000002"
+               id="arret-050"
+               data-lignes="2" />
+          </g>
+          <g
+             id="arrets-3"
+             stroke="#e6db00">
+            <circle
+               cx="1824"
+               cy="1116"
+               r="6.1999998"
+               id="station-lycee-caroline-herschel"
+               data-lignes="3">
+              <title
+                 id="title28">Lycée Caroline Herschel · Ligne 3</title>
+            </circle>
+            <circle
+               cx="1824"
+               cy="886"
+               r="5.3000002"
+               id="arret-051"
+               data-lignes="3" />
+            <circle
+               cx="1824"
+               cy="930"
+               r="5.3000002"
+               id="arret-052"
+               data-lignes="3" />
+            <circle
+               cx="1824"
+               cy="974"
+               r="5.3000002"
+               id="arret-053"
+               data-lignes="3" />
+            <circle
+               cx="1824"
+               cy="1017"
+               r="5.3000002"
+               id="arret-054"
+               data-lignes="3" />
+            <circle
+               cx="1824"
+               cy="1082"
+               r="5.3000002"
+               id="arret-055"
+               data-lignes="3" />
+            <circle
+               cx="1824"
+               cy="1145"
+               r="5.3000002"
+               id="arret-056"
+               data-lignes="3" />
+            <circle
+               cx="1880.2061"
+               cy="1226.2061"
+               r="5.3000002"
+               id="arret-057"
+               data-lignes="3" />
+            <circle
+               cx="1926.413"
+               cy="1272.413"
+               r="5.3000002"
+               id="arret-058"
+               data-lignes="3" />
+            <circle
+               cx="1958"
+               cy="1324.674"
+               r="5.3000002"
+               id="arret-059"
+               data-lignes="3" />
+            <circle
+               cx="1958"
+               cy="1390.02"
+               r="5.3000002"
+               id="arret-060"
+               data-lignes="3" />
+            <circle
+               cx="1958"
+               cy="1450"
+               r="5.3000002"
+               id="arret-061"
+               data-lignes="3" />
+            <circle
+               cx="2117.5"
+               cy="1500"
+               r="5.3000002"
+               id="arret-062"
+               data-lignes="3" />
+            <circle
+               cx="2227"
+               cy="1500"
+               r="5.3000002"
+               id="arret-063"
+               data-lignes="3" />
+            <circle
+               cx="2336.5"
+               cy="1500"
+               r="5.3000002"
+               id="arret-064"
+               data-lignes="3" />
+            <circle
+               cx="2511.1479"
+               cy="1500"
+               r="5.3000002"
+               id="arret-065"
+               data-lignes="3" />
+            <circle
+               cx="2542"
+               cy="1543.6689"
+               r="5.3000002"
+               id="arret-066"
+               data-lignes="3" />
+            <circle
+               cx="2506.0669"
+               cy="1593.933"
+               r="5.3000002"
+               id="arret-067"
+               data-lignes="3" />
+          </g>
+          <g
+             id="arrets-4"
+             stroke="#00aaff">
+            <circle
+               cx="1972"
+               cy="600"
+               r="5.3000002"
+               id="arret-068"
+               data-lignes="4" />
+            <circle
+               cx="2051.667"
+               cy="582"
+               r="5.3000002"
+               id="arret-069"
+               data-lignes="4" />
+            <circle
+               cx="2109.333"
+               cy="582"
+               r="5.3000002"
+               id="arret-070"
+               data-lignes="4" />
+            <circle
+               cx="2167"
+               cy="582"
+               r="5.3000002"
+               id="arret-071"
+               data-lignes="4" />
+            <circle
+               cx="2224.667"
+               cy="582"
+               r="5.3000002"
+               id="arret-072"
+               data-lignes="4" />
+            <circle
+               cx="2282.333"
+               cy="582"
+               r="5.3000002"
+               id="arret-073"
+               data-lignes="4" />
+            <circle
+               cx="2443.167"
+               cy="649"
+               r="5.3000002"
+               id="arret-074"
+               data-lignes="4" />
+            <circle
+               cx="2479.333"
+               cy="649"
+               r="5.3000002"
+               id="arret-075"
+               data-lignes="4" />
+            <circle
+               cx="2515.5"
+               cy="649"
+               r="5.3000002"
+               id="arret-076"
+               data-lignes="4" />
+            <circle
+               cx="2551.667"
+               cy="649"
+               r="5.3000002"
+               id="arret-077"
+               data-lignes="4" />
+            <circle
+               cx="2587.833"
+               cy="649"
+               r="5.3000002"
+               id="arret-078"
+               data-lignes="4" />
+            <circle
+               cx="2653.4309"
+               cy="619.56897"
+               r="5.3000002"
+               id="arret-079"
+               data-lignes="4" />
+            <circle
+               cx="2682.8621"
+               cy="590.138"
+               r="5.3000002"
+               id="arret-080"
+               data-lignes="4" />
+            <circle
+               cx="2716"
+               cy="557"
+               r="5.3000002"
+               id="arret-081"
+               data-lignes="4" />
+            <circle
+               cx="2716"
+               cy="520.62201"
+               r="5.3000002"
+               id="arret-082"
+               data-lignes="4" />
+          </g>
+          <g
+             id="arrets-5"
+             stroke="#ff8c00">
+            <circle
+               cx="630"
+               cy="648"
+               r="6.1999998"
+               id="station-science-po"
+               data-lignes="5">
+              <title
+                 id="title29">Science Po · Ligne 5</title>
+            </circle>
+            <circle
+               cx="372.22198"
+               cy="390.22198"
+               r="5.3000002"
+               id="arret-083"
+               data-lignes="5" />
+            <circle
+               cx="404.444"
+               cy="422.444"
+               r="5.3000002"
+               id="arret-084"
+               data-lignes="5" />
+            <circle
+               cx="436.66699"
+               cy="454.66699"
+               r="5.3000002"
+               id="arret-085"
+               data-lignes="5" />
+            <circle
+               cx="468.88901"
+               cy="486.88901"
+               r="5.3000002"
+               id="arret-086"
+               data-lignes="5" />
+            <circle
+               cx="501.11099"
+               cy="519.11102"
+               r="5.3000002"
+               id="arret-087"
+               data-lignes="5" />
+            <circle
+               cx="533.33301"
+               cy="551.33301"
+               r="5.3000002"
+               id="arret-088"
+               data-lignes="5" />
+            <circle
+               cx="565.55603"
+               cy="583.55603"
+               r="5.3000002"
+               id="arret-089"
+               data-lignes="5" />
+            <circle
+               cx="597.77802"
+               cy="615.77802"
+               r="5.3000002"
+               id="arret-090"
+               data-lignes="5" />
+            <circle
+               cx="663.97198"
+               cy="681.97198"
+               r="5.3000002"
+               id="arret-091"
+               data-lignes="5" />
+            <circle
+               cx="697.94501"
+               cy="715.94501"
+               r="5.3000002"
+               id="arret-092"
+               data-lignes="5" />
+            <circle
+               cx="708"
+               cy="759.82397"
+               r="5.3000002"
+               id="arret-093"
+               data-lignes="5" />
+            <circle
+               cx="708"
+               cy="807.86798"
+               r="5.3000002"
+               id="arret-094"
+               data-lignes="5" />
+            <circle
+               cx="708"
+               cy="855.91199"
+               r="5.3000002"
+               id="arret-095"
+               data-lignes="5" />
+            <circle
+               cx="708"
+               cy="903.95599"
+               r="5.3000002"
+               id="arret-096"
+               data-lignes="5" />
+            <circle
+               cx="708"
+               cy="1041"
+               r="5.3000002"
+               id="arret-097"
+               data-lignes="5" />
+            <circle
+               cx="708"
+               cy="1080"
+               r="5.3000002"
+               id="arret-098"
+               data-lignes="5" />
+            <circle
+               cx="708"
+               cy="1140"
+               r="5.3000002"
+               id="arret-099"
+               data-lignes="5" />
+            <circle
+               cx="708"
+               cy="1182.351"
+               r="5.3000002"
+               id="arret-100"
+               data-lignes="5" />
+            <circle
+               cx="708"
+               cy="1224.703"
+               r="5.3000002"
+               id="arret-101"
+               data-lignes="5" />
+            <circle
+               cx="708"
+               cy="1264"
+               r="5.3000002"
+               id="arret-102"
+               data-lignes="5" />
+            <circle
+               cx="740.10602"
+               cy="1296.106"
+               r="5.3000002"
+               id="arret-103"
+               data-lignes="5" />
+            <circle
+               cx="770.05298"
+               cy="1326.053"
+               r="5.3000002"
+               id="arret-104"
+               data-lignes="5" />
+            <circle
+               cx="859.52502"
+               cy="1415.525"
+               r="5.3000002"
+               id="arret-105"
+               data-lignes="5" />
+            <circle
+               cx="919.04999"
+               cy="1475.05"
+               r="5.3000002"
+               id="arret-106"
+               data-lignes="5" />
+            <circle
+               cx="978.57599"
+               cy="1534.576"
+               r="5.3000002"
+               id="arret-107"
+               data-lignes="5" />
+            <circle
+               cx="1041.4561"
+               cy="1586"
+               r="5.3000002"
+               id="arret-108"
+               data-lignes="5" />
+            <circle
+               cx="1125.637"
+               cy="1586"
+               r="5.3000002"
+               id="arret-109"
+               data-lignes="5" />
+            <circle
+               cx="1209.819"
+               cy="1586"
+               r="5.3000002"
+               id="arret-110"
+               data-lignes="5" />
+          </g>
+          <g
+             id="arrets-6"
+             stroke="#8e5f34">
+            <circle
+               cx="2041.311"
+               cy="629.31097"
+               r="5.3000002"
+               id="arret-111"
+               data-lignes="6" />
+            <circle
+               cx="2093.021"
+               cy="666"
+               r="5.3000002"
+               id="arret-112"
+               data-lignes="6" />
+            <circle
+               cx="2159.929"
+               cy="666"
+               r="5.3000002"
+               id="arret-113"
+               data-lignes="6" />
+            <circle
+               cx="2226.8369"
+               cy="666"
+               r="5.3000002"
+               id="arret-114"
+               data-lignes="6" />
+            <circle
+               cx="2282.689"
+               cy="639.31097"
+               r="5.3000002"
+               id="arret-115"
+               data-lignes="6" />
+            <circle
+               cx="2434.9041"
+               cy="696.90399"
+               r="5.3000002"
+               id="arret-116"
+               data-lignes="6" />
+            <circle
+               cx="2472.8069"
+               cy="734.80701"
+               r="5.3000002"
+               id="arret-117"
+               data-lignes="6" />
+            <circle
+               cx="2510.7109"
+               cy="772.711"
+               r="5.3000002"
+               id="arret-118"
+               data-lignes="6" />
+            <circle
+               cx="2548.615"
+               cy="810.61499"
+               r="5.3000002"
+               id="arret-119"
+               data-lignes="6" />
+            <circle
+               cx="2586.519"
+               cy="848.51898"
+               r="5.3000002"
+               id="arret-120"
+               data-lignes="6" />
+            <circle
+               cx="2610"
+               cy="892.396"
+               r="5.3000002"
+               id="arret-121"
+               data-lignes="6" />
+          </g>
+          <g
+             id="arrets-7"
+             stroke="#1a6600">
+            <circle
+               cx="554"
+               cy="952"
+               r="6.1999998"
+               id="station-college-rosa-luxembourg"
+               data-lignes="7">
+              <title
+                 id="title30">Collège Rosa Luxembourg · Ligne 7</title>
+            </circle>
+            <circle
+               cx="458.061"
+               cy="993.93903"
+               r="5.3000002"
+               id="arret-122"
+               data-lignes="7" />
+            <circle
+               cx="500"
+               cy="952"
+               r="5.3000002"
+               id="arret-123"
+               data-lignes="7" />
+            <circle
+               cx="631"
+               cy="952"
+               r="5.3000002"
+               id="arret-124"
+               data-lignes="7" />
+            <circle
+               cx="788.33301"
+               cy="952"
+               r="5.3000002"
+               id="arret-125"
+               data-lignes="7" />
+            <circle
+               cx="854.66699"
+               cy="952"
+               r="5.3000002"
+               id="arret-126"
+               data-lignes="7" />
+            <circle
+               cx="921"
+               cy="952"
+               r="5.3000002"
+               id="arret-127"
+               data-lignes="7" />
+            <circle
+               cx="987.33301"
+               cy="952"
+               r="5.3000002"
+               id="arret-128"
+               data-lignes="7" />
+            <circle
+               cx="1053.667"
+               cy="952"
+               r="5.3000002"
+               id="arret-129"
+               data-lignes="7" />
+            <circle
+               cx="1173.8459"
+               cy="952"
+               r="5.3000002"
+               id="arret-130"
+               data-lignes="7" />
+            <circle
+               cx="1227.693"
+               cy="952"
+               r="5.3000002"
+               id="arret-131"
+               data-lignes="7" />
+            <circle
+               cx="1281.5389"
+               cy="952"
+               r="5.3000002"
+               id="arret-132"
+               data-lignes="7" />
+            <circle
+               cx="1323.85"
+               cy="924.15002"
+               r="5.3000002"
+               id="arret-133"
+               data-lignes="7" />
+            <circle
+               cx="1361.925"
+               cy="886.07501"
+               r="5.3000002"
+               id="arret-134"
+               data-lignes="7" />
+            <circle
+               cx="1455"
+               cy="793"
+               r="5.3000002"
+               id="arret-135"
+               data-lignes="7" />
+            <circle
+               cx="1510"
+               cy="738"
+               r="5.3000002"
+               id="arret-136"
+               data-lignes="7" />
+            <circle
+               cx="1565"
+               cy="683"
+               r="5.3000002"
+               id="arret-137"
+               data-lignes="7" />
+            <circle
+               cx="1697.441"
+               cy="550.55902"
+               r="5.3000002"
+               id="arret-138"
+               data-lignes="7" />
+            <circle
+               cx="1774.882"
+               cy="473.11801"
+               r="5.3000002"
+               id="arret-139"
+               data-lignes="7" />
+            <circle
+               cx="1876.4821"
+               cy="454"
+               r="5.3000002"
+               id="arret-140"
+               data-lignes="7" />
+          </g>
+          <g
+             id="arrets-8"
+             stroke="#96002f">
+            <circle
+               cx="1334.0551"
+               cy="1387.9449"
+               r="5.3000002"
+               id="arret-141"
+               data-lignes="8" />
+            <circle
+               cx="1294"
+               cy="1428"
+               r="5.3000002"
+               id="arret-142"
+               data-lignes="8" />
+            <circle
+               cx="1294"
+               cy="1478.677"
+               r="5.3000002"
+               id="arret-143"
+               data-lignes="8" />
+            <circle
+               cx="1294"
+               cy="1532.338"
+               r="5.3000002"
+               id="arret-144"
+               data-lignes="8" />
+            <circle
+               cx="1329.5601"
+               cy="1635.5601"
+               r="5.3000002"
+               id="arret-145"
+               data-lignes="8" />
+            <circle
+               cx="1375.02"
+               cy="1681.02"
+               r="5.3000002"
+               id="arret-146"
+               data-lignes="8" />
+            <circle
+               cx="1420.48"
+               cy="1726.48"
+               r="5.3000002"
+               id="arret-147"
+               data-lignes="8" />
+            <circle
+               cx="1481.6541"
+               cy="1734"
+               r="5.3000002"
+               id="arret-148"
+               data-lignes="8" />
+            <circle
+               cx="1545.944"
+               cy="1734"
+               r="5.3000002"
+               id="arret-149"
+               data-lignes="8" />
+            <circle
+               cx="1610.234"
+               cy="1734"
+               r="5.3000002"
+               id="arret-150"
+               data-lignes="8" />
+            <circle
+               cx="1674.5229"
+               cy="1734"
+               r="5.3000002"
+               id="arret-151"
+               data-lignes="8" />
+            <circle
+               cx="1738.813"
+               cy="1734"
+               r="5.3000002"
+               id="arret-152"
+               data-lignes="8" />
+            <circle
+               cx="1803.103"
+               cy="1734"
+               r="5.3000002"
+               id="arret-153"
+               data-lignes="8" />
+            <circle
+               cx="1867.3929"
+               cy="1734"
+               r="5.3000002"
+               id="arret-154"
+               data-lignes="8" />
+            <circle
+               cx="1931.682"
+               cy="1734"
+               r="5.3000002"
+               id="arret-155"
+               data-lignes="8" />
+            <circle
+               cx="1995.972"
+               cy="1734"
+               r="5.3000002"
+               id="arret-156"
+               data-lignes="8" />
+            <circle
+               cx="2060.262"
+               cy="1734"
+               r="5.3000002"
+               id="arret-157"
+               data-lignes="8" />
+            <circle
+               cx="2124.551"
+               cy="1734"
+               r="5.3000002"
+               id="arret-158"
+               data-lignes="8" />
+            <circle
+               cx="2188.8411"
+               cy="1734"
+               r="5.3000002"
+               id="arret-159"
+               data-lignes="8" />
+            <circle
+               cx="2253.1311"
+               cy="1734"
+               r="5.3000002"
+               id="arret-160"
+               data-lignes="8" />
+            <circle
+               cx="2317.4209"
+               cy="1734"
+               r="5.3000002"
+               id="arret-161"
+               data-lignes="8" />
+            <circle
+               cx="2381.71"
+               cy="1734"
+               r="5.3000002"
+               id="arret-162"
+               data-lignes="8" />
+          </g>
+          <g
+             id="arrets-9"
+             stroke="#007fff">
+            <circle
+               cx="270"
+               cy="553.25098"
+               r="5.3000002"
+               id="arret-163"
+               data-lignes="9" />
+            <circle
+               cx="270"
+               cy="478.50299"
+               r="5.3000002"
+               id="arret-164"
+               data-lignes="9" />
+            <circle
+               cx="287.14499"
+               cy="410.85501"
+               r="5.3000002"
+               id="arret-165"
+               data-lignes="9" />
+            <circle
+               cx="410"
+               cy="288"
+               r="5.3000002"
+               id="arret-166"
+               data-lignes="9" />
+            <circle
+               cx="525.00403"
+               cy="288"
+               r="5.3000002"
+               id="arret-167"
+               data-lignes="9" />
+            <circle
+               cx="632.00299"
+               cy="288"
+               r="5.3000002"
+               id="arret-168"
+               data-lignes="9" />
+            <circle
+               cx="739.00201"
+               cy="288"
+               r="5.3000002"
+               id="arret-169"
+               data-lignes="9" />
+            <circle
+               cx="846.00098"
+               cy="288"
+               r="5.3000002"
+               id="arret-170"
+               data-lignes="9" />
+            <circle
+               cx="953.00098"
+               cy="288"
+               r="5.3000002"
+               id="arret-171"
+               data-lignes="9" />
+          </g>
+          <g
+             id="arrets-10"
+             stroke="#ffca00">
+            <circle
+               cx="1122.8571"
+               cy="288"
+               r="5.3000002"
+               id="arret-172"
+               data-lignes="10" />
+            <circle
+               cx="1185.714"
+               cy="288"
+               r="5.3000002"
+               id="arret-173"
+               data-lignes="10" />
+            <circle
+               cx="1248.571"
+               cy="288"
+               r="5.3000002"
+               id="arret-174"
+               data-lignes="10" />
+            <circle
+               cx="1311.429"
+               cy="288"
+               r="5.3000002"
+               id="arret-175"
+               data-lignes="10" />
+            <circle
+               cx="1374.286"
+               cy="288"
+               r="5.3000002"
+               id="arret-176"
+               data-lignes="10" />
+            <circle
+               cx="1437.1429"
+               cy="288"
+               r="5.3000002"
+               id="arret-177"
+               data-lignes="10" />
+            <circle
+               cx="1637.5"
+               cy="288"
+               r="5.3000002"
+               id="arret-178"
+               data-lignes="10" />
+            <circle
+               cx="1775"
+               cy="288"
+               r="5.3000002"
+               id="arret-179"
+               data-lignes="10" />
+            <circle
+               cx="1912.5"
+               cy="288"
+               r="5.3000002"
+               id="arret-180"
+               data-lignes="10" />
+            <circle
+               cx="2149"
+               cy="288"
+               r="5.3000002"
+               id="arret-181"
+               data-lignes="10" />
+            <circle
+               cx="2274"
+               cy="288"
+               r="5.3000002"
+               id="arret-182"
+               data-lignes="10" />
+            <circle
+               cx="2377"
+               cy="315"
+               r="5.3000002"
+               id="arret-183"
+               data-lignes="10" />
+            <circle
+               cx="2460"
+               cy="388"
+               r="5.3000002"
+               id="arret-184"
+               data-lignes="10" />
+          </g>
+          <g
+             id="arrets-11"
+             stroke="#c20344">
+            <circle
+               cx="2624"
+               cy="723.25"
+               r="5.3000002"
+               id="arret-185"
+               data-lignes="11" />
+            <circle
+               cx="2624"
+               cy="797.5"
+               r="5.3000002"
+               id="arret-186"
+               data-lignes="11" />
+            <circle
+               cx="2624"
+               cy="871.75"
+               r="5.3000002"
+               id="arret-187"
+               data-lignes="11" />
+            <circle
+               cx="2532.6111"
+               cy="1101.389"
+               r="5.3000002"
+               id="arret-188"
+               data-lignes="11" />
+            <circle
+               cx="2446"
+               cy="1188"
+               r="5.3000002"
+               id="arret-189"
+               data-lignes="11" />
+            <circle
+               cx="2446"
+               cy="1382.667"
+               r="5.3000002"
+               id="arret-190"
+               data-lignes="11" />
+            <circle
+               cx="2446"
+               cy="1441.333"
+               r="5.3000002"
+               id="arret-191"
+               data-lignes="11" />
+          </g>
+          <g
+             id="arrets-12"
+             stroke="#32c8a3">
+            <circle
+               cx="2290"
+               cy="1324"
+               r="6.1999998"
+               id="station-lycee-jean-zay"
+               data-lignes="12">
+              <title
+                 id="title31">Lycée Jean Zay · Ligne 12</title>
+            </circle>
+            <circle
+               cx="2122"
+               cy="931"
+               r="5.3000002"
+               id="arret-192"
+               data-lignes="12" />
+            <circle
+               cx="2122"
+               cy="1004"
+               r="5.3000002"
+               id="arret-193"
+               data-lignes="12" />
+            <circle
+               cx="2122"
+               cy="1083"
+               r="5.3000002"
+               id="arret-194"
+               data-lignes="12" />
+            <circle
+               cx="2122"
+               cy="1131"
+               r="5.3000002"
+               id="arret-195"
+               data-lignes="12" />
+            <circle
+               cx="2210"
+               cy="1254"
+               r="5.3000002"
+               id="arret-196"
+               data-lignes="12" />
+            <circle
+               cx="2342"
+               cy="1324"
+               r="5.3000002"
+               id="arret-197"
+               data-lignes="12" />
+            <circle
+               cx="2394"
+               cy="1324"
+               r="5.3000002"
+               id="arret-198"
+               data-lignes="12" />
+            <circle
+               cx="2570"
+               cy="1324"
+               r="5.3000002"
+               id="arret-199"
+               data-lignes="12" />
+          </g>
+          <g
+             id="arrets-13"
+             stroke="#59c0d5">
+            <circle
+               cx="404"
+               cy="762"
+               r="6.1999998"
+               id="station-hippodrome"
+               data-lignes="13">
+              <title
+                 id="title32">Hippodrome · Ligne 13</title>
+            </circle>
+            <circle
+               cx="404"
+               cy="898"
+               r="6.1999998"
+               id="station-college-saint-paul"
+               data-lignes="13">
+              <title
+                 id="title33">Collège Saint Paul · Ligne 13</title>
+            </circle>
+            <circle
+               cx="337"
+               cy="695"
+               r="5.3000002"
+               id="arret-200"
+               data-lignes="13" />
+            <circle
+               cx="404"
+               cy="966"
+               r="5.3000002"
+               id="arret-201"
+               data-lignes="13" />
+            <circle
+               cx="404"
+               cy="1331"
+               r="5.3000002"
+               id="arret-202"
+               data-lignes="13" />
+            <circle
+               cx="404"
+               cy="1402"
+               r="5.3000002"
+               id="arret-203"
+               data-lignes="13" />
+            <circle
+               cx="404"
+               cy="1473"
+               r="5.3000002"
+               id="arret-204"
+               data-lignes="13" />
+          </g>
+          <g
+             id="arrets-S1"
+             stroke="#59c0d5">
+            <circle
+               cx="1120"
+               cy="900.97302"
+               r="5.3000002"
+               id="arret-205"
+               data-lignes="S1" />
+            <circle
+               cx="1120"
+               cy="849.94501"
+               r="5.3000002"
+               id="arret-206"
+               data-lignes="S1" />
+            <circle
+               cx="1120"
+               cy="798.91803"
+               r="5.3000002"
+               id="arret-207"
+               data-lignes="S1" />
+            <circle
+               cx="1120"
+               cy="747.89001"
+               r="5.3000002"
+               id="arret-208"
+               data-lignes="S1" />
+            <circle
+               cx="1120"
+               cy="696.86298"
+               r="5.3000002"
+               id="arret-209"
+               data-lignes="S1" />
+            <circle
+               cx="1135.673"
+               cy="652.32703"
+               r="5.3000002"
+               id="arret-210"
+               data-lignes="S1" />
+            <circle
+               cx="1171.755"
+               cy="616.245"
+               r="5.3000002"
+               id="arret-211"
+               data-lignes="S1" />
+            <circle
+               cx="1207.8361"
+               cy="580.164"
+               r="5.3000002"
+               id="arret-212"
+               data-lignes="S1" />
+            <circle
+               cx="1243.918"
+               cy="544.08197"
+               r="5.3000002"
+               id="arret-213"
+               data-lignes="S1" />
+            <circle
+               cx="1316.667"
+               cy="471.33301"
+               r="5.3000002"
+               id="arret-214"
+               data-lignes="S1" />
+            <circle
+               cx="1353.333"
+               cy="434.66699"
+               r="5.3000002"
+               id="arret-215"
+               data-lignes="S1" />
+            <circle
+               cx="1390"
+               cy="398"
+               r="5.3000002"
+               id="arret-216"
+               data-lignes="S1" />
+            <circle
+               cx="1426.667"
+               cy="361.33301"
+               r="5.3000002"
+               id="arret-217"
+               data-lignes="S1" />
+            <circle
+               cx="1463.333"
+               cy="324.66699"
+               r="5.3000002"
+               id="arret-218"
+               data-lignes="S1" />
+          </g>
+          <g
+             id="arrets-S2"
+             stroke="#007fff">
+            <circle
+               cx="926"
+               cy="1190"
+               r="6.1999998"
+               id="station-lycee-anne-frank"
+               data-lignes="S2">
+              <title
+                 id="title34">Lycée Anne Frank · Ligne S2</title>
+            </circle>
+            <circle
+               cx="771.828"
+               cy="1051.828"
+               r="5.3000002"
+               id="arret-219"
+               data-lignes="S2" />
+            <circle
+               cx="821.65698"
+               cy="1101.657"
+               r="5.3000002"
+               id="arret-220"
+               data-lignes="S2" />
+            <circle
+               cx="871.48499"
+               cy="1151.485"
+               r="5.3000002"
+               id="arret-221"
+               data-lignes="S2" />
+            <circle
+               cx="988"
+               cy="1190"
+               r="5.3000002"
+               id="arret-222"
+               data-lignes="S2" />
+            <circle
+               cx="1050"
+               cy="1190"
+               r="5.3000002"
+               id="arret-223"
+               data-lignes="S2" />
+            <circle
+               cx="1112"
+               cy="1190"
+               r="5.3000002"
+               id="arret-224"
+               data-lignes="S2" />
+            <circle
+               cx="1174"
+               cy="1190"
+               r="5.3000002"
+               id="arret-225"
+               data-lignes="S2" />
+            <circle
+               cx="1236"
+               cy="1190"
+               r="5.3000002"
+               id="arret-226"
+               data-lignes="S2" />
+            <circle
+               cx="1298"
+               cy="1190"
+               r="5.3000002"
+               id="arret-227"
+               data-lignes="S2" />
+            <circle
+               cx="1360"
+               cy="1190"
+               r="5.3000002"
+               id="arret-228"
+               data-lignes="S2" />
+            <circle
+               cx="1429.978"
+               cy="1393.978"
+               r="5.3000002"
+               id="arret-229"
+               data-lignes="S2" />
+            <circle
+               cx="1473.955"
+               cy="1437.955"
+               r="5.3000002"
+               id="arret-230"
+               data-lignes="S2" />
+            <circle
+               cx="1517.933"
+               cy="1481.933"
+               r="5.3000002"
+               id="arret-231"
+               data-lignes="S2" />
+            <circle
+               cx="1572.6429"
+               cy="1500"
+               r="5.3000002"
+               id="arret-232"
+               data-lignes="S2" />
+            <circle
+               cx="1634.837"
+               cy="1500"
+               r="5.3000002"
+               id="arret-233"
+               data-lignes="S2" />
+            <circle
+               cx="1697.031"
+               cy="1500"
+               r="5.3000002"
+               id="arret-234"
+               data-lignes="S2" />
+            <circle
+               cx="1759.225"
+               cy="1500"
+               r="5.3000002"
+               id="arret-235"
+               data-lignes="S2" />
+            <circle
+               cx="1821.4189"
+               cy="1500"
+               r="5.3000002"
+               id="arret-236"
+               data-lignes="S2" />
+            <circle
+               cx="1883.6121"
+               cy="1500"
+               r="5.3000002"
+               id="arret-237"
+               data-lignes="S2" />
+            <circle
+               cx="1945.806"
+               cy="1500"
+               r="5.3000002"
+               id="arret-238"
+               data-lignes="S2" />
+          </g>
+          <g
+             id="arrets-S3"
+             stroke="#96002f">
+            <circle
+               cx="1852"
+               cy="324"
+               r="6.1999998"
+               id="station-cimetiere"
+               data-lignes="S3">
+              <title
+                 id="title35">Cimetière · Ligne S3</title>
+            </circle>
+            <circle
+               cx="1720"
+               cy="456"
+               r="6.1999998"
+               id="station-place-du-18-mars-1871"
+               data-lignes="S3">
+              <title
+                 id="title36">Place du 18 mars 1871 · Ligne S3</title>
+            </circle>
+            <circle
+               cx="2250"
+               cy="380"
+               r="6.1999998"
+               id="station-cathedrale"
+               data-lignes="S3">
+              <title
+                 id="title37">Cathédrale · Ligne S3</title>
+            </circle>
+            <circle
+               cx="2250"
+               cy="806"
+               r="6.1999998"
+               id="station-parc-rive-droite"
+               data-lignes="S3">
+              <title
+                 id="title38">Parc Rive Droite · Ligne S3</title>
+            </circle>
+            <circle
+               cx="1808"
+               cy="368"
+               r="5.3000002"
+               id="arret-239"
+               data-lignes="S3" />
+            <circle
+               cx="1764"
+               cy="412"
+               r="5.3000002"
+               id="arret-240"
+               data-lignes="S3" />
+            <circle
+               cx="1674.463"
+               cy="730.46301"
+               r="5.3000002"
+               id="arret-241"
+               data-lignes="S3" />
+            <circle
+               cx="1739.495"
+               cy="795.495"
+               r="5.3000002"
+               id="arret-242"
+               data-lignes="S3" />
+            <circle
+               cx="1669.696"
+               cy="506.30399"
+               r="5.3000002"
+               id="arret-243"
+               data-lignes="S3" />
+            <circle
+               cx="1620"
+               cy="556"
+               r="5.3000002"
+               id="arret-244"
+               data-lignes="S3" />
+            <circle
+               cx="2305.667"
+               cy="750.33301"
+               r="5.3000002"
+               id="arret-245"
+               data-lignes="S3" />
+            <circle
+               cx="2361.333"
+               cy="694.66699"
+               r="5.3000002"
+               id="arret-246"
+               data-lignes="S3" />
+            <circle
+               cx="2308.7371"
+               cy="530.737"
+               r="5.3000002"
+               id="arret-247"
+               data-lignes="S3" />
+            <circle
+               cx="2267.4729"
+               cy="489.47299"
+               r="5.3000002"
+               id="arret-248"
+               data-lignes="S3" />
+            <circle
+               cx="2250"
+               cy="438.35501"
+               r="5.3000002"
+               id="arret-249"
+               data-lignes="S3" />
+            <circle
+               cx="2208.9331"
+               cy="338.93301"
+               r="5.3000002"
+               id="arret-250"
+               data-lignes="S3" />
+            <circle
+               cx="2172"
+               cy="302"
+               r="5.3000002"
+               id="arret-251"
+               data-lignes="S3" />
+            <circle
+               cx="2108.0769"
+               cy="302"
+               r="5.3000002"
+               id="arret-252"
+               data-lignes="S3" />
+          </g>
+          <g
+             id="arrets-S4"
+             stroke="#ff8c00">
+            <circle
+               cx="1535.714"
+               cy="1180"
+               r="5.3000002"
+               id="arret-253"
+               data-lignes="S4" />
+            <circle
+               cx="1585.429"
+               cy="1180"
+               r="5.3000002"
+               id="arret-254"
+               data-lignes="S4" />
+            <circle
+               cx="1635.1429"
+               cy="1180"
+               r="5.3000002"
+               id="arret-255"
+               data-lignes="S4" />
+            <circle
+               cx="1684.8571"
+               cy="1180"
+               r="5.3000002"
+               id="arret-256"
+               data-lignes="S4" />
+            <circle
+               cx="1734.571"
+               cy="1180"
+               r="5.3000002"
+               id="arret-257"
+               data-lignes="S4" />
+            <circle
+               cx="1784.286"
+               cy="1180"
+               r="5.3000002"
+               id="arret-258"
+               data-lignes="S4" />
+            <circle
+               cx="1930"
+               cy="1180"
+               r="5.3000002"
+               id="arret-259"
+               data-lignes="S4" />
+            <circle
+               cx="2026"
+               cy="1180"
+               r="5.3000002"
+               id="arret-260"
+               data-lignes="S4" />
+            <circle
+               cx="2204.052"
+               cy="1180"
+               r="5.3000002"
+               id="arret-261"
+               data-lignes="S4" />
+            <circle
+               cx="2272.104"
+               cy="1180"
+               r="5.3000002"
+               id="arret-262"
+               data-lignes="S4" />
+            <circle
+               cx="2334.2529"
+               cy="1165.7469"
+               r="5.3000002"
+               id="arret-263"
+               data-lignes="S4" />
+            <circle
+               cx="2382.373"
+               cy="1117.627"
+               r="5.3000002"
+               id="arret-264"
+               data-lignes="S4" />
+            <circle
+               cx="2430.4929"
+               cy="1069.507"
+               r="5.3000002"
+               id="arret-265"
+               data-lignes="S4" />
+            <circle
+               cx="2478.613"
+               cy="1021.387"
+               r="5.3000002"
+               id="arret-266"
+               data-lignes="S4" />
+            <circle
+               cx="2541.948"
+               cy="1010"
+               r="5.3000002"
+               id="arret-267"
+               data-lignes="S4" />
+            <circle
+               cx="2694"
+               cy="1088.5"
+               r="5.3000002"
+               id="arret-268"
+               data-lignes="S4" />
+            <circle
+               cx="2694"
+               cy="1167"
+               r="5.3000002"
+               id="arret-269"
+               data-lignes="S4" />
+            <circle
+               cx="2694"
+               cy="1245.5"
+               r="5.3000002"
+               id="arret-270"
+               data-lignes="S4" />
+          </g>
+          <g
+             id="arrets-S5"
+             stroke="#ffca00">
+            <circle
+               cx="1400"
+               cy="970"
+               r="6.1999998"
+               id="station-institut-simone-weil"
+               data-lignes="S5">
+              <title
+                 id="title39">Institut Simone Weil · Ligne S5</title>
+            </circle>
+            <circle
+               cx="1400"
+               cy="1019"
+               r="6.1999998"
+               id="station-pont-des-arts"
+               data-lignes="S5">
+              <title
+                 id="title40">Pont des Arts · Ligne S5</title>
+            </circle>
+            <circle
+               cx="1400"
+               cy="701.33301"
+               r="5.3000002"
+               id="arret-271"
+               data-lignes="S5" />
+            <circle
+               cx="1400"
+               cy="774.66699"
+               r="5.3000002"
+               id="arret-272"
+               data-lignes="S5" />
+            <circle
+               cx="1400"
+               cy="888.66699"
+               r="5.3000002"
+               id="arret-273"
+               data-lignes="S5" />
+            <circle
+               cx="1400"
+               cy="929.33301"
+               r="5.3000002"
+               id="arret-274"
+               data-lignes="S5" />
+            <circle
+               cx="1400"
+               cy="1085"
+               r="5.3000002"
+               id="arret-275"
+               data-lignes="S5" />
+            <circle
+               cx="1400"
+               cy="1126"
+               r="5.3000002"
+               id="arret-276"
+               data-lignes="S5" />
+            <circle
+               cx="1400"
+               cy="1166"
+               r="5.3000002"
+               id="arret-277"
+               data-lignes="S5" />
+            <circle
+               cx="1400"
+               cy="1212"
+               r="5.3000002"
+               id="arret-278"
+               data-lignes="S5" />
+          </g>
+          <g
+             id="arrets-TAD1"
+             stroke="#737373">
+            <circle
+               cx="270"
+               cy="792"
+               r="5.3000002"
+               id="arret-279"
+               data-lignes="TAD1" />
+            <circle
+               cx="188"
+               cy="792"
+               r="5.3000002"
+               id="arret-280"
+               data-lignes="TAD1" />
+            <circle
+               cx="106"
+               cy="792"
+               r="5.3000002"
+               id="arret-281"
+               data-lignes="TAD1" />
+            <circle
+               cx="106"
+               cy="888"
+               r="5.3000002"
+               id="arret-282"
+               data-lignes="TAD1" />
+            <circle
+               cx="188"
+               cy="888"
+               r="5.3000002"
+               id="arret-283"
+               data-lignes="TAD1" />
+            <circle
+               cx="270"
+               cy="888"
+               r="5.3000002"
+               id="arret-284"
+               data-lignes="TAD1" />
+            <circle
+               cx="237"
+               cy="963"
+               r="5.3000002"
+               id="arret-285"
+               data-lignes="TAD1" />
+            <circle
+               cx="150"
+               cy="1006"
+               r="5.3000002"
+               id="arret-286"
+               data-lignes="TAD1" />
+          </g>
+          <g
+             id="arrets-TAD2"
+             stroke="#737373">
+            <circle
+               cx="2050"
+               cy="240"
+               r="5.3000002"
+               id="arret-287"
+               data-lignes="TAD2" />
+            <circle
+               cx="2050"
+               cy="190"
+               r="5.3000002"
+               id="arret-288"
+               data-lignes="TAD2" />
+            <circle
+               cx="2115"
+               cy="190"
+               r="5.3000002"
+               id="arret-289"
+               data-lignes="TAD2" />
+            <circle
+               cx="2180"
+               cy="190"
+               r="5.3000002"
+               id="arret-290"
+               data-lignes="TAD2" />
+            <circle
+               cx="2245"
+               cy="190"
+               r="5.3000002"
+               id="arret-291"
+               data-lignes="TAD2" />
+            <circle
+               cx="2310"
+               cy="190"
+               r="5.3000002"
+               id="arret-292"
+               data-lignes="TAD2" />
+            <circle
+               cx="2375"
+               cy="190"
+               r="5.3000002"
+               id="arret-293"
+               data-lignes="TAD2" />
+            <circle
+               cx="2440"
+               cy="190"
+               r="5.3000002"
+               id="arret-294"
+               data-lignes="TAD2" />
+            <circle
+               cx="2440"
+               cy="122"
+               r="5.3000002"
+               id="arret-295"
+               data-lignes="TAD2" />
+            <circle
+               cx="2328"
+               cy="122"
+               r="5.3000002"
+               id="arret-296"
+               data-lignes="TAD2" />
+            <circle
+               cx="2215"
+               cy="122"
+               r="5.3000002"
+               id="arret-297"
+               data-lignes="TAD2" />
+            <circle
+               cx="2102"
+               cy="122"
+               r="5.3000002"
+               id="arret-298"
+               data-lignes="TAD2" />
+            <circle
+               cx="1990"
+               cy="62"
+               r="5.3000002"
+               id="arret-299"
+               data-lignes="TAD2" />
+            <circle
+               cx="2060"
+               cy="62"
+               r="5.3000002"
+               id="arret-300"
+               data-lignes="TAD2" />
+            <circle
+               cx="2130"
+               cy="62"
+               r="5.3000002"
+               id="arret-301"
+               data-lignes="TAD2" />
+          </g>
+        </g>
+        <g
+           id="correspondances">
+          <circle
+             cx="800"
+             cy="1356"
+             r="9.5"
+             id="station-hotel-de-police"
+             data-lignes="2 5">
+            <title
+               id="title41">Hôtel de Police · Lignes 2, 5</title>
+          </circle>
+          <rect
+             x="394.5"
+             y="1140.5"
+             width="33"
+             height="19"
+             rx="9.5"
+             id="station-arena"
+             data-lignes="7 13">
+            <title
+               id="title42">Arena · Lignes 7, 13</title>
+          </rect>
+          <circle
+             cx="1280"
+             cy="508"
+             r="9.5"
+             id="station-clinique-sainte-marie"
+             data-lignes="1 S1">
+            <title
+               id="title43">Clinique Sainte Marie · Lignes 1, S1</title>
+          </circle>
+          <circle
+             cx="1400"
+             cy="848"
+             r="9.5"
+             id="station-college-rosa-parks"
+             data-lignes="7 S5">
+            <title
+               id="title44">Collège Rosa Parks · Lignes 7, S5</title>
+          </circle>
+          <rect
+             x="1608"
+             y="616"
+             width="24"
+             height="38"
+             rx="12"
+             id="station-hotel-de-ville"
+             data-lignes="1 7 S3">
+            <title
+               id="title45">Hôtel de Ville · Lignes 1, 7, S3</title>
+          </rect>
+          <rect
+             x="1797"
+             y="821"
+             width="64"
+             height="28"
+             rx="14"
+             id="station-palais-des-beaux-arts"
+             data-lignes="2 3 12 S3">
+            <title
+               id="title46">Palais des Beaux-Arts · Lignes 2, 3, 12, S3</title>
+          </rect>
+          <rect
+             x="1947"
+             y="817"
+             width="22"
+             height="36"
+             rx="11"
+             id="station-bibliotheque"
+             data-lignes="12 S3">
+            <title
+               id="title47">Bibliothèque · Lignes 12, S3</title>
+          </rect>
+          <circle
+             cx="1994"
+             cy="582"
+             r="11"
+             id="station-centre-commercial-tulipe"
+             data-lignes="4 6">
+            <title
+               id="title48">Centre commercial Tulipe · Lignes 4, 6</title>
+          </circle>
+          <rect
+             x="2314.8601"
+             y="571"
+             width="50.279999"
+             height="22"
+             rx="11"
+             transform="rotate(135,2340,582)"
+             id="correspondance-009"
+             data-lignes="4 6 S3">
+            <title
+               id="title49">Lignes 4, 6, S3</title>
+          </rect>
+          <rect
+             x="2381.8601"
+             y="638"
+             width="50.279999"
+             height="22"
+             rx="11"
+             transform="rotate(135,2407,649)"
+             id="correspondance-010"
+             data-lignes="4 6 S3">
+            <title
+               id="title50">Lignes 4, 6, S3</title>
+          </rect>
+          <rect
+             x="2600.5"
+             y="936.5"
+             width="33"
+             height="19"
+             rx="9.5"
+             id="station-centre-commercial-lilas"
+             data-lignes="6 11">
+            <title
+               id="title51">Centre Commercial Lilas · Lignes 6, 11</title>
+          </rect>
+          <circle
+             cx="2129"
+             cy="1180"
+             r="11"
+             id="station-peuplier"
+             data-lignes="12 S4">
+            <title
+               id="title52">Peuplier · Lignes 12, S4</title>
+          </circle>
+          <circle
+             cx="2446"
+             cy="1324"
+             r="9.5"
+             id="station-stade"
+             data-lignes="11 12">
+            <title
+               id="title53">Stade · Lignes 11, 12</title>
+          </circle>
+          <rect
+             x="2436.5"
+             y="1630.5"
+             width="33"
+             height="19"
+             rx="9.5"
+             id="station-chru-marthe-gautier"
+             data-lignes="3 11">
+            <title
+               id="title54">CHRU Marthe Gautier · Lignes 3, 11</title>
+          </rect>
+          <rect
+             x="385.92899"
+             y="1543"
+             width="36.141998"
+             height="22"
+             rx="11"
+             transform="rotate(45,404,1554)"
+             id="station-centre-commercial-iris"
+             data-lignes="2 13">
+            <title
+               id="title55">Centre Commercial Iris · Lignes 2, 13</title>
+          </rect>
+          <rect
+             x="1649.75"
+             y="619.75"
+             width="16.5"
+             height="30.5"
+             rx="8.25"
+             id="correspondance-016"
+             data-lignes="1 S3">
+            <title
+               id="title56">Lignes 1, S3</title>
+          </rect>
+          <rect
+             x="1413.6801"
+             y="1218.75"
+             width="30.639999"
+             height="16.5"
+             rx="8.25"
+             transform="rotate(45,1429,1227)"
+             id="correspondance-017"
+             data-lignes="2 S4">
+            <title
+               id="title57">Lignes 2, S4</title>
+          </rect>
+          <rect
+             x="1439.6801"
+             y="1192.75"
+             width="30.639999"
+             height="16.5"
+             rx="8.25"
+             transform="rotate(45,1455,1201)"
+             id="correspondance-018"
+             data-lignes="2 S4">
+            <title
+               id="title58">Lignes 2, S4</title>
+          </rect>
+          <rect
+             x="1465.6801"
+             y="1166.75"
+             width="30.639999"
+             height="16.5"
+             rx="8.25"
+             transform="rotate(45,1481,1175)"
+             id="correspondance-019"
+             data-lignes="2 S4">
+            <title
+               id="title59">Lignes 2, S4</title>
+          </rect>
+          <rect
+             x="1858.858"
+             y="775"
+             width="46.284"
+             height="18"
+             rx="9"
+             transform="rotate(45,1882,784)"
+             id="correspondance-020"
+             data-lignes="2 3 12">
+            <title
+               id="title60">Lignes 2, 3, 12</title>
+          </rect>
+          <rect
+             x="1921"
+             y="695"
+             width="46"
+             height="18"
+             rx="9"
+             id="correspondance-021"
+             data-lignes="2 3 12">
+            <title
+               id="title61">Lignes 2, 3, 12</title>
+          </rect>
+          <circle
+             cx="1834"
+             cy="1180"
+             r="8.25"
+             id="correspondance-022"
+             data-lignes="3 S4">
+            <title
+               id="title62">Lignes 3, S4</title>
+          </circle>
+          <circle
+             cx="2446"
+             cy="1500"
+             r="8.25"
+             id="correspondance-023"
+             data-lignes="3 11">
+            <title
+               id="title63">Lignes 3, 11</title>
+          </circle>
+          <rect
+             x="2650.75"
+             y="379.75"
+             width="16.5"
+             height="30.5"
+             rx="8.25"
+             id="correspondance-024"
+             data-lignes="4 10">
+            <title
+               id="title64">Lignes 4, 10</title>
+          </rect>
+          <rect
+             x="2694.6799"
+             y="413.75"
+             width="30.639999"
+             height="16.5"
+             rx="8.25"
+             transform="rotate(135,2710,422)"
+             id="correspondance-025"
+             data-lignes="4 10">
+            <title
+               id="title65">Lignes 4, 10</title>
+          </rect>
+          <rect
+             x="699.75"
+             y="993.75"
+             width="30.5"
+             height="16.5"
+             rx="8.25"
+             id="correspondance-026"
+             data-lignes="5 S2">
+            <title
+               id="title66">Lignes 5, S2</title>
+          </rect>
+          <rect
+             x="395.75"
+             y="1025.75"
+             width="30.5"
+             height="16.5"
+             rx="8.25"
+             id="correspondance-027"
+             data-lignes="7 13">
+            <title
+               id="title67">Lignes 7, 13</title>
+          </rect>
+          <rect
+             x="395.75"
+             y="1071.75"
+             width="30.5"
+             height="16.5"
+             rx="8.25"
+             id="correspondance-028"
+             data-lignes="7 13">
+            <title
+               id="title68">Lignes 7, 13</title>
+          </rect>
+          <rect
+             x="395.75"
+             y="1196.75"
+             width="30.5"
+             height="16.5"
+             rx="8.25"
+             id="correspondance-029"
+             data-lignes="7 13">
+            <title
+               id="title69">Lignes 7, 13</title>
+          </rect>
+          <rect
+             x="1363.75"
+             y="1301.75"
+             width="30.5"
+             height="16.5"
+             rx="8.25"
+             id="correspondance-030"
+             data-lignes="8 S2">
+            <title
+               id="title70">Lignes 8, S2</title>
+          </rect>
+          <rect
+             x="1363.75"
+             y="1341.75"
+             width="30.5"
+             height="16.5"
+             rx="8.25"
+             id="correspondance-031"
+             data-lignes="8 S2">
+            <title
+               id="title71">Lignes 8, S2</title>
+          </rect>
+          <rect
+             x="2113.75"
+             y="819.75"
+             width="16.5"
+             height="30.5"
+             rx="8.25"
+             id="correspondance-032"
+             data-lignes="12 S3">
+            <title
+               id="title72">Lignes 12, S3</title>
+          </rect>
+          <rect
+             x="1877.75"
+             y="819.75"
+             width="16.5"
+             height="30.5"
+             rx="8.25"
+             id="correspondance-033"
+             data-lignes="12 S3">
+            <title
+               id="title73">Lignes 12, S3</title>
+          </rect>
+          <rect
+             x="2006.75"
+             y="819.75"
+             width="16.5"
+             height="30.5"
+             rx="8.25"
+             id="correspondance-034"
+             data-lignes="12 S3">
+            <title
+               id="title74">Lignes 12, S3</title>
+          </rect>
+          <rect
+             x="2063.75"
+             y="819.75"
+             width="16.5"
+             height="30.5"
+             rx="8.25"
+             id="correspondance-035"
+             data-lignes="12 S3">
+            <title
+               id="title75">Lignes 12, S3</title>
+          </rect>
+        </g>
+        <g
+           id="terminus">
+          <rect
+             x="278.92899"
+             y="1646"
+             width="40.141998"
+             height="26"
+             rx="13"
+             transform="rotate(45,299,1659)"
+             id="station-aeroport"
+             data-lignes="2 13"
+             data-terminus="13 2">
+            <title
+               id="title76">Aéroport · Lignes 2, 13</title>
+          </rect>
+          <circle
+             cx="2624"
+             cy="649"
+             r="13"
+             id="station-clinique-saint-paul"
+             data-lignes="4 11"
+             data-terminus="11">
+            <title
+               id="title77">Clinique Saint Paul · Lignes 4, 11</title>
+          </circle>
+          <circle
+             cx="1060"
+             cy="288"
+             r="14"
+             id="station-campus-alan-turing"
+             data-lignes="1 9 10"
+             data-terminus="9 1 10">
+            <title
+               id="title78">Campus Alan Turing · Lignes 1, 9, 10</title>
+          </circle>
+          <rect
+             x="2434"
+             y="1722"
+             width="38"
+             height="24"
+             rx="12"
+             id="station-campus-marthe-gautier"
+             data-lignes="3 8 11"
+             data-terminus="8 11 3">
+            <title
+               id="title79">Campus Marthe Gautier · Lignes 3, 8, 11</title>
+          </rect>
+          <circle
+             cx="2008"
+             cy="1500"
+             r="13"
+             id="station-parc-jolimont"
+             data-lignes="3 S2"
+             data-terminus="S2">
+            <title
+               id="title80">Parc Jolimont · Lignes 3, S2</title>
+          </circle>
+          <rect
+             x="2584"
+             y="376"
+             width="24"
+             height="38"
+             rx="12"
+             id="station-gare-de-lest"
+             data-lignes="4 10"
+             data-terminus="4">
+            <title
+               id="title81">Gare de l’Est · Lignes 4, 10</title>
+          </rect>
+          <circle
+             cx="340"
+             cy="358"
+             r="12"
+             id="station-musee-dart-moderne"
+             data-lignes="5 9"
+             data-terminus="5">
+            <title
+               id="title82">Musée d’Art Moderne · Lignes 5, 9</title>
+          </circle>
+          <circle
+             cx="1294"
+             cy="1586"
+             r="13"
+             id="station-pole-luca-pacioli"
+             data-lignes="5 8"
+             data-terminus="5">
+            <title
+               id="title83">Pôle Luca Pacioli · Lignes 5, 8</title>
+          </circle>
+          <circle
+             cx="1986"
+             cy="454"
+             r="13"
+             id="station-grand-palais"
+             data-lignes="6 7"
+             data-terminus="6 7">
+            <title
+               id="title84">Grand Palais · Lignes 6, 7</title>
+          </circle>
+          <rect
+             x="2597"
+             y="997"
+             width="40"
+             height="26"
+             rx="13"
+             id="station-campus-maryse-esterle"
+             data-lignes="6 11 S4"
+             data-terminus="6">
+            <title
+               id="title85">Campus Maryse Esterle · Lignes 6, 11, S4</title>
+          </rect>
+          <rect
+             x="392"
+             y="1248"
+             width="38"
+             height="24"
+             rx="12"
+             id="station-port-fluvial"
+             data-lignes="7 13"
+             data-terminus="7">
+            <title
+               id="title86">Port Fluvial · Lignes 7, 13</title>
+          </rect>
+          <rect
+             x="1355"
+             y="1243"
+             width="62"
+             height="34"
+             rx="17"
+             id="station-place-de-leurope"
+             data-lignes="2 8 S2 S4 S5"
+             data-terminus="8 S4 S5">
+            <title
+               id="title87">Place de l’Europe · Lignes 2, 8, S2, S4, S5</title>
+          </rect>
+          <circle
+             cx="270"
+             cy="628"
+             r="12"
+             id="station-haute-ville"
+             data-lignes="9 13 TAD1"
+             data-terminus="9 13 TAD1">
+            <title
+               id="title88">Haute-ville · Lignes 9, 13, TAD1</title>
+          </circle>
+          <rect
+             x="1914"
+             y="612"
+             width="60"
+             height="32"
+             rx="16"
+             id="station-gare-centrale"
+             data-lignes="1 2 3 4 12"
+             data-terminus="1 2 3 4 12">
+            <title
+               id="title89">Gare centrale · Lignes 1, 2, 3, 4, 12</title>
+          </rect>
+          <circle
+             cx="2694"
+             cy="1324"
+             r="12"
+             id="station-parc-dattractions"
+             data-lignes="12 S4"
+             data-terminus="12 S4">
+            <title
+               id="title90">Parc d’attractions · Lignes 12, S4</title>
+          </circle>
+          <circle
+             cx="1400"
+             cy="628"
+             r="13"
+             id="station-hotel-de-region"
+             data-lignes="1 S5"
+             data-terminus="S5">
+            <title
+               id="title91">Hôtel de Région · Lignes 1, S5</title>
+          </circle>
+          <rect
+             x="695"
+             y="939"
+             width="40"
+             height="26"
+             rx="13"
+             id="station-gare-de-louest"
+             data-lignes="5 7 S2"
+             data-terminus="S2">
+            <title
+               id="title92">Gare de l’Ouest · Lignes 5, 7, S2</title>
+          </rect>
+          <circle
+             cx="107"
+             cy="1006"
+             r="12"
+             id="station-bellevue"
+             data-lignes="TAD1"
+             data-terminus="TAD1">
+            <title
+               id="title93">Bellevue · Ligne TAD1</title>
+          </circle>
+          <circle
+             cx="1120"
+             cy="952"
+             r="12"
+             id="station-prefecture"
+             data-lignes="7 S1"
+             data-terminus="S1">
+            <title
+               id="title94">Préfecture · Lignes 7, S1</title>
+          </circle>
+          <circle
+             cx="1500"
+             cy="288"
+             r="12"
+             id="station-lycee-karl-marx"
+             data-lignes="10 S1"
+             data-terminus="S1">
+            <title
+               id="title95">Lycée Karl Marx · Lignes 10, S1</title>
+          </circle>
+          <rect
+             x="2038"
+             y="276"
+             width="24"
+             height="38"
+             rx="12"
+             id="station-parc-de-letang"
+             data-lignes="10 S3 TAD2"
+             data-terminus="S3 TAD2">
+            <title
+               id="title96">Parc de l’Étang · Lignes 10, S3, TAD2</title>
+          </rect>
+          <circle
+             cx="2200"
+             cy="62"
+             r="12"
+             id="station-observatoire"
+             data-lignes="TAD2"
+             data-terminus="TAD2">
+            <title
+               id="title97">Observatoire · Ligne TAD2</title>
+          </circle>
+          <rect
+             x="2704"
+             y="467"
+             width="38"
+             height="24"
+             rx="12"
+             id="station-crt-est"
+             data-lignes="4 10"
+             data-terminus="10">
+            <title
+               id="title98">CRT Est · Lignes 4, 10</title>
+          </rect>
+        </g>
+      </g>
+      <g
+         id="labels">
+        <g
+           id="traits-de-rappel"
+           fill="none"
+           stroke="#8093aa"
+           stroke-width="1.85"
+           stroke-linecap="round">
+          <path
+             d="m 325,1669 h 41"
+             id="rappel-aeroport"
+             data-arret="station-aeroport" />
+          <path
+             d="m 2639,664 15,15 h 10"
+             id="rappel-clinique-saint-paul-1"
+             data-arret="station-clinique-saint-paul" />
+          <path
+             d="M 1060,267 V 257"
+             id="rappel-campus-alan-turing-2"
+             data-arret="station-campus-alan-turing" />
+          <path
+             d="m 2478,1734 h 22"
+             id="rappel-campus-marthe-gautier-7"
+             data-arret="station-campus-marthe-gautier" />
+          <path
+             d="m 2027,1512 22,22"
+             id="rappel-parc-jolimont-4"
+             data-arret="station-parc-jolimont" />
+          <path
+             d="m 2605,372 30,-30"
+             id="rappel-gare-de-lest-9"
+             data-arret="station-gare-de-lest" />
+          <path
+             d="M 325,343 306,324 H 280"
+             id="rappel-musee-dart-moderne-1"
+             data-arret="station-musee-dart-moderne" />
+          <path
+             d="m 1279,1601 -28,28"
+             id="rappel-pole-luca-pacioli-9"
+             data-arret="station-pole-luca-pacioli" />
+          <path
+             d="m 1976,470 -25,25"
+             id="rappel-grand-palais-36"
+             data-arret="station-grand-palais" />
+          <path
+             d="m 2640,998 21,-21 h 44"
+             id="rappel-campus-maryse-esterle-2"
+             data-arret="station-campus-maryse-esterle" />
+          <path
+             d="m 428,1245 14,-14"
+             id="rappel-port-fluvial-0"
+             data-arret="station-port-fluvial" />
+          <path
+             d="m 1417,1277 9,9"
+             id="rappel-place-de-leurope-7"
+             data-arret="station-place-de-leurope" />
+          <path
+             d="m 1838,1116 h 17"
+             id="rappel-lycee-caroline-herschel"
+             data-arret="station-lycee-caroline-herschel" />
+          <path
+             d="M 248,628 H 230 L 219,617"
+             id="rappel-haute-ville-2"
+             data-arret="station-haute-ville" />
+          <path
+             d="m 1975,645 33,33 v 29"
+             id="rappel-gare-centrale-0"
+             data-arret="station-gare-centrale" />
+          <path
+             d="m 2713,1324 h 12"
+             id="rappel-parc-dattractions-0"
+             data-arret="station-parc-dattractions" />
+          <path
+             d="m 1414,616 12,-12"
+             id="rappel-hotel-de-region-5"
+             data-arret="station-hotel-de-region" />
+          <path
+             d="m 2260,390 16,16"
+             id="rappel-cathedrale-3"
+             data-arret="station-cathedrale" />
+          <path
+             d="M 694,938 670,914"
+             id="rappel-gare-de-louest-57"
+             data-arret="station-gare-de-louest" />
+          <path
+             d="m 107,1027 v 12"
+             id="rappel-bellevue-7"
+             data-arret="station-bellevue" />
+          <path
+             d="m 1106,966 -25,25"
+             id="rappel-prefecture-4"
+             data-arret="station-prefecture" />
+          <path
+             d="m 1514,274 10,-10"
+             id="rappel-lycee-karl-marx-4"
+             data-arret="station-lycee-karl-marx" />
+          <path
+             d="m 2033,277 -22,-22"
+             id="rappel-parc-de-letang-3"
+             data-arret="station-parc-de-letang" />
+          <path
+             d="m 2220,62 h 20"
+             id="rappel-observatoire-3"
+             data-arret="station-observatoire" />
+          <path
+             d="m 812,1344 21,-21"
+             id="rappel-hotel-de-police-8"
+             data-arret="station-hotel-de-police" />
+          <path
+             d="m 414,752 15,-15"
+             id="rappel-hippodrome-6"
+             data-arret="station-hippodrome" />
+          <path
+             d="M 394,888 363,857"
+             id="rappel-college-saint-paul"
+             data-arret="station-college-saint-paul" />
+          <path
+             d="M 389,1150 H 372"
+             id="rappel-arena-4"
+             data-arret="station-arena" />
+          <path
+             d="m 620,658 -15,15"
+             id="rappel-science-po-4"
+             data-arret="station-science-po" />
+          <path
+             d="m 1298,508 h 29"
+             id="rappel-clinique-sainte-marie-5"
+             data-arret="station-clinique-sainte-marie" />
+          <path
+             d="m 1416,848 h 15"
+             id="rappel-college-rosa-parks-9"
+             data-arret="station-college-rosa-parks" />
+          <path
+             d="m 1641,620 40,-40 h 31"
+             id="rappel-hotel-de-ville-2"
+             data-arret="station-hotel-de-ville" />
+          <path
+             d="m 1388,977 -11,11 h -7"
+             id="rappel-institut-simone-weil-4"
+             data-arret="station-institut-simone-weil" />
+          <path
+             d="m 1386,1019 h -24"
+             id="rappel-pont-des-arts-4"
+             data-arret="station-pont-des-arts" />
+          <path
+             d="m 1557,1111 h 28"
+             id="rappel-college-victor-hugo-2"
+             data-arret="station-college-victor-hugo" />
+          <path
+             d="m 1788,838 h -44"
+             id="rappel-palais-des-beaux-arts-4"
+             data-arret="station-palais-des-beaux-arts" />
+          <path
+             d="m 1971,854 11,11"
+             id="rappel-bibliotheque-2"
+             data-arret="station-bibliotheque" />
+          <path
+             d="m 2007,569 33,-33"
+             id="rappel-centre-commercial-tulipe"
+             data-arret="station-centre-commercial-tulipe" />
+          <path
+             d="m 1861,333 16,16"
+             id="rappel-cimetiere-53"
+             data-arret="station-cimetiere" />
+          <path
+             d="m 1705,456 h -18"
+             id="rappel-place-du-18-mars-1871-2"
+             data-arret="station-place-du-18-mars-1871" />
+          <path
+             d="m 2749,479 h 14"
+             id="rappel-crt-est-34"
+             data-arret="station-crt-est" />
+          <path
+             d="m 2260,816 23,23 v 11"
+             id="rappel-parc-rive-droite-02"
+             data-arret="station-parc-rive-droite" />
+          <path
+             d="m 2641,949 h 37"
+             id="rappel-centre-commercial-lilas-3"
+             data-arret="station-centre-commercial-lilas" />
+          <path
+             d="m 2111,1170 -16,-16"
+             id="rappel-peuplier-7"
+             data-arret="station-peuplier" />
+          <path
+             d="m 2302,1336 21,21"
+             id="rappel-lycee-jean-zay-2"
+             data-arret="station-lycee-jean-zay" />
+          <path
+             d="m 2458,1312 17,-17"
+             id="rappel-stade-0"
+             data-arret="station-stade" />
+          <path
+             d="m 2476,1640 h 20"
+             id="rappel-chru-marthe-gautier-7"
+             data-arret="station-chru-marthe-gautier" />
+          <path
+             d="m 938,1178 21,-21"
+             id="rappel-lycee-anne-frank-7"
+             data-arret="station-lycee-anne-frank" />
+          <path
+             d="m 554,965 v 12"
+             id="rappel-college-rosa-luxembourg-6"
+             data-arret="station-college-rosa-luxembourg" />
+          <path
+             d="m 422,1572 14,14"
+             id="rappel-centre-commercial-iris-1"
+             data-arret="station-centre-commercial-iris" />
+        </g>
+        <g
+           id="noms-des-arrets">
+          <g
+             id="nom-aeroport">
+            <text
+               x="380"
+               y="1689.1"
+               font-size="26px"
+               font-weight="bold"
+               id="text98">Aéroport</text>
+          </g>
+          <g
+             id="g259-7-4"
+             transform="matrix(0.83762455,0,0,0.83762455,-7802.3139,1463.058)"
+             style="font-family:Arial, Helvetica, sans-serif;fill:#13223d">
+            <rect
+               style="fill:url(#linearGradient12);fill-opacity:1;stroke:#00aaff;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+               id="rect257-8-3-2"
+               width="33.425999"
+               height="33.426361"
+               x="9802.5"
+               y="327.5"
+               ry="2.3313293" />
+            <g
+               style="fill:#ffffff;fill-rule:evenodd;stroke-width:28.222;stroke-linejoin:round"
+               id="g1781-8-6-9-1-4-5"
+               transform="matrix(0.33554117,0,0,0.33554117,9802.4359,326.93281)">
+              <path
+                 d="m 36,9 h 28 v 3 H 52.5 L 59,18.5 55,22 H 51 L 54.2,18.8 50,14.6 45.8,18.8 49,22 H 45 L 41,18.5 47.5,12 H 36 Z"
+                 id="path1-340-6-7-9-4-9-8"
+                 style="fill:#ffffff" />
+              <path
+                 d="m 32,79 h 6 L 26,94 h -7 z m 36,0 h -6 l 12,15 h 7 z"
+                 id="path2-23-98-8-0-3-6-6"
+                 style="fill:#ffffff" />
+              <rect
+                 x="25"
+                 y="83"
+                 width="50"
+                 height="2.8"
+                 rx="1.2"
+                 id="rect2-198-6-7-3-9-5-2"
+                 style="fill:#ffffff" />
+              <rect
+                 x="20"
+                 y="89"
+                 width="60"
+                 height="3.2"
+                 rx="1.4"
+                 id="rect3-9-6-8-0-8-1-6"
+                 style="fill:#ffffff" />
+              <path
+                 fill-rule="evenodd"
+                 d="m 36.209617,21 h 27.580765 c 7.757089,0 12.928484,6 12.928484,15 v 33 a 7.75709,9 0 0 1 -7.757091,9 H 31.038224 a 7.75709,9 0 0 1 -7.75709,-9 V 36 c 0,-9 5.171393,-15 12.928483,-15 z M 50,25.5 a 2.4133169,2.8 0 1 0 0,5.6 2.4133169,2.8 0 1 0 0,-5.6 z M 31.900123,35 h 36.199753 a 3.4475956,4 0 0 1 3.447595,4 v 15 a 2.5856967,3 0 0 1 -2.585696,3 H 31.038224 A 2.5856967,3 0 0 1 28.452527,54 V 39 a 3.4475956,4 0 0 1 3.447596,-4 z m 0.861898,28 a 3.4475956,4 0 1 0 0,8 3.4475956,4 0 1 0 0,-8 z m 34.475956,0 a 3.4475956,4 0 1 0 0,8 3.4475956,4 0 1 0 0,-8 z m -24.133168,2 h 13.790382 a 1.2928483,1.5 0 0 1 0,3 H 43.104809 a 1.2928483,1.5 0 0 1 0,-3 z m 1.723798,5.5 h 10.342786 a 1.2928483,1.5 0 0 1 0,3 H 44.828607 a 1.2928483,1.5 0 0 1 0,-3 z"
+                 id="path3-8-23-1-3-80-0-5"
+                 style="fill:#ffffff;stroke-width:0.928385" />
+            </g>
+          </g>
+          <g
+             id="g734-8-4-1"
+             transform="matrix(0.34906045,0,0,0.34906045,-897.55961,1424.9709)"
+             style="font-family:Arial, Helvetica, sans-serif;fill:#13223d">
+            <rect
+               style="fill:url(#linearGradient13);fill-rule:evenodd;stroke:#44a2b4;stroke-width:0;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+               id="rect134-5-5-3-56-1-6-8-1-9"
+               width="80.211723"
+               height="80.211723"
+               x="3872"
+               y="895.00006"
+               ry="5.5937724" />
+            <image
+               width="57.954006"
+               height="62.246899"
+               preserveAspectRatio="none"
+               xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAogAAAK4CAMAAADA7fwlAAADAFBMVEX///9AQECAgIDAwMAQEBDw&#10;8PDQ0NAwMDCgoKBgYGDg4OAgICBwcHCQkJBQUFCwsLD9/f38/Pz09PT5+fnu7u7v7+/6+vri4uLr&#10;6+vn5+fR0dH39/d/f3+srKzq6urLy8v29vb7+/vo6OjV1dXX19cAAAAAAAAAAAAAAAAAAAAAAAAA&#10;AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&#10;AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&#10;AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&#10;AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&#10;AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&#10;AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&#10;AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&#10;AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&#10;AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&#10;AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&#10;AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&#10;AAAAAAAAAAAAAACN1ai0AAAAAXRSTlMAQObYZgAAHJ9JREFUeNrtnWl327iyRUlKpCVFtq7Ta93E&#10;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&#10;2/Yx4v8DiAOa+dWheSwAAAAASUVORK5CYII=&#10;"
+               id="image1-4-4-7"
+               x="3883.1289"
+               y="903.98248"
+               style="fill:#ffffff;stroke:#ffffff" />
+          </g>
+          <g
+             id="nom-clinique-saint-paul">
+            <text
+               x="2673"
+               y="661.20001"
+               font-size="24px"
+               font-weight="bold"
+               id="text99">Clinique</text>
+            <text
+               x="2673"
+               y="687.59998"
+               font-size="24px"
+               font-weight="bold"
+               id="text100">Saint Paul</text>
+          </g>
+          <g
+             id="nom-campus-alan-turing">
+            <text
+               x="1060"
+               y="243.39999"
+               font-size="24px"
+               font-weight="bold"
+               text-anchor="middle"
+               id="text101">Campus Alan Turing</text>
+          </g>
+          <g
+             id="nom-campus-marthe-gautier">
+            <text
+               x="2510"
+               y="1743.1"
+               font-size="26px"
+               font-weight="bold"
+               id="text102">Campus Marthe Gautier</text>
+          </g>
+          <g
+             id="nom-parc-jolimont">
+            <text
+               x="2034"
+               y="1558.4"
+               font-size="24px"
+               font-weight="bold"
+               id="text103">Parc Jolimont</text>
+          </g>
+          <g
+             id="nom-gare-de-lest">
+            <text
+               x="2690"
+               y="330.39999"
+               font-size="24px"
+               font-weight="bold"
+               id="text104">Gare de l’Est</text>
+          </g>
+          <text
+             x="2751"
+             y="362.29999"
+             font-size="18px"
+             text-anchor="middle"
+             id="text105">(marchandises)</text>
+          <g
+             id="nom-musee-dart-moderne">
+            <text
+               x="267"
+               y="332.20001"
+               font-size="24px"
+               font-weight="bold"
+               text-anchor="end"
+               id="text106">Musée d’Art</text>
+            <text
+               x="267"
+               y="358.60001"
+               font-size="24px"
+               font-weight="bold"
+               text-anchor="end"
+               id="text107">Moderne</text>
+          </g>
+          <g
+             id="nom-pole-luca-pacioli">
+            <text
+               x="1245"
+               y="1650.4"
+               font-size="24px"
+               font-weight="bold"
+               text-anchor="end"
+               id="text108">Pôle Luca Pacioli</text>
+          </g>
+          <g
+             id="nom-grand-palais">
+            <text
+               x="1944"
+               y="510.39999"
+               font-size="24px"
+               font-weight="bold"
+               text-anchor="end"
+               id="text109">Grand Palais</text>
+          </g>
+          <g
+             id="nom-campus-maryse-esterle">
+            <text
+               x="2720"
+               y="985.20001"
+               font-size="24px"
+               font-weight="bold"
+               id="text110">Campus</text>
+            <text
+               x="2720"
+               y="1011.6"
+               font-size="24px"
+               font-weight="bold"
+               id="text111">Maryse Esterle</text>
+          </g>
+          <g
+             id="nom-port-fluvial">
+            <text
+               x="451"
+               y="1229.2"
+               font-size="24px"
+               font-weight="bold"
+               id="text112">Port</text>
+            <text
+               x="451"
+               y="1255.6"
+               font-size="24px"
+               font-weight="bold"
+               id="text113">Fluvial</text>
+          </g>
+          <g
+             id="nom-place-de-leurope">
+            <text
+               x="1433"
+               y="1272.8"
+               font-size="26px"
+               font-weight="bold"
+               id="text114">Place de</text>
+            <text
+               x="1433"
+               y="1301.4"
+               font-size="26px"
+               font-weight="bold"
+               id="text115">l’Europe</text>
+          </g>
+          <g
+             id="nom-lycee-caroline-herschel">
+            <text
+               x="1863"
+               y="1106.8"
+               font-size="20px"
+               fill="#263751"
+               id="text116">Lycée Caroline</text>
+            <text
+               x="1863"
+               y="1129.2"
+               font-size="20px"
+               fill="#263751"
+               id="text117">Herschel</text>
+          </g>
+          <g
+             id="nom-haute-ville">
+            <text
+               x="214"
+               y="615.40002"
+               font-size="24px"
+               font-weight="bold"
+               text-anchor="end"
+               id="text118">Haute-ville</text>
+          </g>
+          <g
+             id="nom-gare-centrale">
+            <text
+               x="2004"
+               y="743.09998"
+               font-size="26px"
+               font-weight="bold"
+               id="text119">Gare centrale</text>
+          </g>
+          <g
+             id="nom-parc-dattractions">
+            <text
+               x="2732"
+               y="1328.4"
+               font-size="24px"
+               font-weight="bold"
+               id="text120">Parc d’attractions</text>
+          </g>
+          <g
+             id="nom-hotel-de-region">
+            <text
+               x="1433"
+               y="537.20001"
+               font-size="24px"
+               font-weight="bold"
+               id="text121">Hôtel de</text>
+            <text
+               x="1433"
+               y="563.59998"
+               font-size="24px"
+               font-weight="bold"
+               id="text122">Région</text>
+          </g>
+          <g
+             id="nom-cathedrale">
+            <text
+               x="2285"
+               y="415"
+               font-size="20px"
+               fill="#263751"
+               id="text123">Cathédrale</text>
+          </g>
+          <g
+             id="nom-gare-de-louest">
+            <text
+               x="666"
+               y="871.40002"
+               font-size="24px"
+               font-weight="bold"
+               text-anchor="end"
+               id="text124">Gare de l’Ouest</text>
+          </g>
+          <g
+             id="nom-bellevue">
+            <text
+               x="150"
+               y="1070.4"
+               font-size="24px"
+               font-weight="bold"
+               id="text125">Bellevue</text>
+          </g>
+          <g
+             id="nom-prefecture">
+            <text
+               x="999.13702"
+               y="1017.4"
+               font-size="24px"
+               font-weight="bold"
+               id="text126">Préfecture</text>
+          </g>
+          <g
+             id="nom-lycee-karl-marx">
+            <text
+               x="1530"
+               y="230.39999"
+               font-size="24px"
+               font-weight="bold"
+               id="text127">Lycée Karl Marx</text>
+          </g>
+          <g
+             id="nom-parc-de-letang">
+            <text
+               x="2006"
+               y="244.39999"
+               font-size="24px"
+               font-weight="bold"
+               text-anchor="end"
+               id="text128">Parc de l’Étang</text>
+          </g>
+          <g
+             id="nom-observatoire">
+            <text
+               x="2336"
+               y="70.400002"
+               font-size="24px"
+               font-weight="bold"
+               id="text129">Observatoire</text>
+          </g>
+          <g
+             id="nom-hotel-de-police">
+            <text
+               x="826"
+               y="1289.8"
+               font-size="20px"
+               font-weight="bold"
+               id="text130">Hôtel de</text>
+            <text
+               x="826"
+               y="1312.2"
+               font-size="20px"
+               font-weight="bold"
+               id="text131">Police</text>
+          </g>
+          <g
+             id="nom-hippodrome">
+            <text
+               x="416"
+               y="725"
+               font-size="20px"
+               fill="#263751"
+               id="text132">Hippodrome</text>
+          </g>
+          <g
+             id="nom-college-saint-paul">
+            <text
+               x="352"
+               y="839.79999"
+               font-size="20px"
+               text-anchor="end"
+               fill="#263751"
+               id="text133">Collège</text>
+            <text
+               x="352"
+               y="862.20001"
+               font-size="20px"
+               text-anchor="end"
+               fill="#263751"
+               id="text134">Saint Paul</text>
+          </g>
+          <g
+             id="nom-arena">
+            <text
+               x="363"
+               y="1157"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="end"
+               id="text135">Arena</text>
+          </g>
+          <g
+             id="nom-science-po">
+            <text
+               x="602"
+               y="699"
+               font-size="20px"
+               text-anchor="end"
+               fill="#263751"
+               id="text136">Science Po</text>
+          </g>
+          <g
+             id="nom-clinique-sainte-marie">
+            <text
+               x="1341"
+               y="479.79999"
+               font-size="20px"
+               font-weight="bold"
+               id="text137">Clinique</text>
+            <text
+               x="1341"
+               y="502.20001"
+               font-size="20px"
+               font-weight="bold"
+               id="text138">Sainte Marie</text>
+          </g>
+          <g
+             id="nom-college-rosa-parks">
+            <text
+               x="1440"
+               y="844.79999"
+               font-size="20px"
+               font-weight="bold"
+               id="text139">Collège</text>
+            <text
+               x="1440"
+               y="867.20001"
+               font-size="20px"
+               font-weight="bold"
+               id="text140">Rosa Parks</text>
+          </g>
+          <g
+             id="nom-hotel-de-ville">
+            <text
+               x="1726"
+               y="587"
+               font-size="20px"
+               font-weight="bold"
+               id="text141">Hôtel de Ville</text>
+          </g>
+          <g
+             id="nom-institut-simone-weil">
+            <text
+               x="1361"
+               y="995"
+               font-size="20px"
+               text-anchor="end"
+               fill="#263751"
+               id="text142">Institut Simone Weil</text>
+          </g>
+          <g
+             id="nom-pont-des-arts">
+            <text
+               x="1352"
+               y="1030"
+               font-size="20px"
+               text-anchor="end"
+               fill="#263751"
+               id="text143">Pont des Arts</text>
+          </g>
+          <g
+             id="nom-college-victor-hugo">
+            <text
+               x="1595"
+               y="1105.8"
+               font-size="20px"
+               fill="#263751"
+               id="text144">Collège</text>
+            <text
+               x="1595"
+               y="1128.2"
+               font-size="20px"
+               fill="#263751"
+               id="text145">Victor Hugo</text>
+          </g>
+          <g
+             id="nom-palais-des-beaux-arts">
+            <text
+               x="1732"
+               y="837.79999"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="end"
+               id="text146">Palais des</text>
+            <text
+               x="1732"
+               y="860.20001"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="end"
+               id="text147">Beaux-Arts</text>
+          </g>
+          <g
+             id="nom-bibliotheque">
+            <text
+               x="1981"
+               y="887.29999"
+               font-size="18px"
+               font-weight="bold"
+               id="text148">Bibliothèque</text>
+          </g>
+          <g
+             id="nom-centre-commercial-tulipe">
+            <text
+               x="2032"
+               y="504.01001"
+               font-size="19px"
+               font-weight="bold"
+               id="text149">Centre commercial</text>
+            <text
+               x="2032"
+               y="525.28998"
+               font-size="19px"
+               font-weight="bold"
+               id="text150">Tulipe</text>
+          </g>
+          <g
+             id="nom-cimetiere">
+            <text
+               x="1882"
+               y="355"
+               font-size="20px"
+               fill="#263751"
+               id="text151">Cimetière</text>
+          </g>
+          <g
+             id="nom-place-du-18-mars-1871">
+            <text
+               x="1677"
+               y="447.79999"
+               font-size="20px"
+               text-anchor="end"
+               fill="#263751"
+               id="text152">Place du</text>
+            <text
+               x="1677"
+               y="470.20001"
+               font-size="20px"
+               text-anchor="end"
+               fill="#263751"
+               id="text153">18 mars 1871</text>
+          </g>
+          <g
+             id="nom-crt-est">
+            <text
+               x="2825"
+               y="487.39999"
+               font-size="24px"
+               font-weight="bold"
+               id="text154">CRT Est</text>
+          </g>
+          <g
+             id="nom-parc-rive-droite">
+            <text
+               x="2278"
+               y="876"
+               font-size="20px"
+               fill="#263751"
+               id="text155">Parc Rive Droite</text>
+          </g>
+          <g
+             id="nom-centre-commercial-lilas">
+            <text
+               x="2690"
+               y="938.79999"
+               font-size="20px"
+               font-weight="bold"
+               id="text156">Centre Commercial</text>
+            <text
+               x="2690"
+               y="961.20001"
+               font-size="20px"
+               font-weight="bold"
+               id="text157">Lilas</text>
+          </g>
+          <g
+             id="nom-peuplier">
+            <text
+               x="2093"
+               y="1147"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="end"
+               id="text158">Peuplier</text>
+          </g>
+          <g
+             id="nom-lycee-jean-zay">
+            <text
+               x="2328"
+               y="1369.8"
+               font-size="20px"
+               fill="#263751"
+               id="text159">Lycée</text>
+            <text
+               x="2328"
+               y="1392.2"
+               font-size="20px"
+               fill="#263751"
+               id="text160">Jean Zay</text>
+          </g>
+          <g
+             id="nom-stade">
+            <text
+               x="2481"
+               y="1287"
+               font-size="20px"
+               font-weight="bold"
+               id="text161">Stade</text>
+          </g>
+          <g
+             id="nom-chru-marthe-gautier">
+            <text
+               x="2507"
+               y="1647"
+               font-size="20px"
+               font-weight="bold"
+               id="text162">CHRU Marthe Gautier</text>
+          </g>
+          <g
+             id="nom-lycee-anne-frank">
+            <text
+               x="957"
+               y="1126.8"
+               font-size="20px"
+               fill="#263751"
+               id="text163">Lycée</text>
+            <text
+               x="957"
+               y="1149.2"
+               font-size="20px"
+               fill="#263751"
+               id="text164">Anne Frank</text>
+          </g>
+          <g
+             id="nom-college-rosa-luxembourg">
+            <text
+               x="554"
+               y="1001.8"
+               font-size="20px"
+               text-anchor="middle"
+               fill="#263751"
+               id="text165">Collège Rosa</text>
+            <text
+               x="554"
+               y="1024.2"
+               font-size="20px"
+               text-anchor="middle"
+               fill="#263751"
+               id="text166">Luxembourg</text>
+          </g>
+          <g
+             id="nom-centre-commercial-iris">
+            <text
+               x="449"
+               y="1585.8"
+               font-size="20px"
+               font-weight="bold"
+               id="text167">Centre Commercial</text>
+            <text
+               x="449"
+               y="1608.2"
+               font-size="20px"
+               font-weight="bold"
+               id="text168">Iris</text>
+          </g>
+        </g>
+        <g
+           id="indices-des-lignes"
+           font-weight="bold"
+           text-anchor="middle">
+          <g
+             data-indice="13"
+             id="g169">
+            <rect
+               x="380"
+               y="1702"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#59c0d5"
+               id="rect168-7" />
+            <text
+               x="400"
+               y="1723"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#081525"
+               id="text169">13</text>
+          </g>
+          <g
+             data-indice="2"
+             id="g170">
+            <rect
+               x="425"
+               y="1702"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#7e05a4"
+               id="rect169-56" />
+            <text
+               x="445"
+               y="1723"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text170">P2</text>
+          </g>
+          <g
+             data-indice="11"
+             id="g171">
+            <rect
+               x="2673"
+               y="699.20001"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#c20344"
+               id="rect170-7" />
+            <text
+               x="2693"
+               y="720.20001"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text171">11</text>
+          </g>
+          <g
+             data-indice="9"
+             id="g172">
+            <rect
+               x="995"
+               y="187"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#007fff"
+               id="rect171-9" />
+            <text
+               x="1015"
+               y="208"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text172">9</text>
+          </g>
+          <g
+             data-indice="1"
+             id="g173">
+            <rect
+               x="1040"
+               y="187"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#ff0004"
+               id="rect172-0" />
+            <text
+               x="1060"
+               y="208"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text173">P1</text>
+          </g>
+          <g
+             data-indice="10"
+             id="g174">
+            <rect
+               x="1085"
+               y="187"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#ffca00"
+               id="rect173-8" />
+            <text
+               x="1105"
+               y="208"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#081525"
+               id="text174">10</text>
+          </g>
+          <g
+             data-indice="8"
+             id="g175">
+            <rect
+               x="2510"
+               y="1756"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#96002f"
+               id="rect174-5" />
+            <text
+               x="2530"
+               y="1777"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text175">8</text>
+          </g>
+          <g
+             data-indice="11"
+             id="g176">
+            <rect
+               x="2555"
+               y="1756"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#c20344"
+               id="rect175-7" />
+            <text
+               x="2575"
+               y="1777"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text176">11</text>
+          </g>
+          <g
+             data-indice="3"
+             id="g177">
+            <rect
+               x="2600"
+               y="1756"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#e6db00"
+               id="rect176-4" />
+            <text
+               x="2620"
+               y="1777"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#081525"
+               id="text177">P3</text>
+          </g>
+          <g
+             data-indice="S2"
+             id="g178">
+            <rect
+               x="2034"
+               y="1570"
+               width="46"
+               height="28"
+               rx="14"
+               fill="#007fff"
+               id="rect177-2" />
+            <text
+               x="2057"
+               y="1591"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text178">S2</text>
+          </g>
+          <g
+             data-indice="4"
+             id="g179">
+            <rect
+               x="2639"
+               y="308"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#00aaff"
+               id="rect178-5" />
+            <text
+               x="2659"
+               y="329"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#081525"
+               id="text179">4</text>
+          </g>
+          <g
+             data-indice="5"
+             id="g180">
+            <rect
+               x="227"
+               y="275.79999"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#ff8c00"
+               id="rect179-6" />
+            <text
+               x="247"
+               y="296.79999"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#081525"
+               id="text180">5</text>
+          </g>
+          <g
+             data-indice="5"
+             id="g181">
+            <rect
+               x="1205"
+               y="1662"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#ff8c00"
+               id="rect180-5" />
+            <text
+               x="1225"
+               y="1683"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#081525"
+               id="text181">5</text>
+          </g>
+          <g
+             data-indice="6"
+             id="g182">
+            <rect
+               x="1859"
+               y="522"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#8e5f34"
+               id="rect181-88" />
+            <text
+               x="1879"
+               y="543"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text182">6</text>
+          </g>
+          <g
+             data-indice="7"
+             id="g183">
+            <rect
+               x="1904"
+               y="522"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#1a6600"
+               id="rect182-2" />
+            <text
+               x="1924"
+               y="543"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text183">7</text>
+          </g>
+          <g
+             data-indice="6"
+             id="g184">
+            <rect
+               x="2720"
+               y="1023.2"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#8e5f34"
+               id="rect183-8" />
+            <text
+               x="2740"
+               y="1044.2"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text184">6</text>
+          </g>
+          <g
+             data-indice="7"
+             id="g185">
+            <rect
+               x="451"
+               y="1267.2"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#1a6600"
+               id="rect184-5" />
+            <text
+               x="471"
+               y="1288.2"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text185">7</text>
+          </g>
+          <g
+             data-indice="8"
+             id="g186">
+            <rect
+               x="1415"
+               y="1314.3"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#96002f"
+               id="rect185-2" />
+            <text
+               x="1435"
+               y="1335.3"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text186">8</text>
+          </g>
+          <g
+             data-indice="S4"
+             id="g187">
+            <rect
+               x="1460"
+               y="1314.3"
+               width="46"
+               height="28"
+               rx="14"
+               fill="#ff8c00"
+               id="rect186-7" />
+            <text
+               x="1483"
+               y="1335.3"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#081525"
+               id="text187">S4</text>
+          </g>
+          <g
+             data-indice="S5"
+             id="g188">
+            <rect
+               x="1511"
+               y="1314.3"
+               width="46"
+               height="28"
+               rx="14"
+               fill="#ffca00"
+               id="rect187" />
+            <text
+               x="1534"
+               y="1335.3"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#081525"
+               id="text188">S5</text>
+          </g>
+          <g
+             id="g23-3-4-2"
+             transform="matrix(0.83763363,0,0,0.83763363,-6679.4356,985.05492)"
+             style="font-family:Arial, Helvetica, sans-serif;fill:#13223d">
+            <circle
+               style="fill:url(#linearGradient19-8-9-0);fill-opacity:1;stroke:#00aaff;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+               id="path6-9-3-8"
+               cx="9856.2793"
+               cy="409.77954"
+               r="16.712999" />
+            <text
+               xml:space="preserve"
+               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:37.7767px;line-height:2;font-family:'Liberation Sans', sans-serif;-inkscape-font-specification:'Liberation Sans, sans-serif Bold';text-align:start;letter-spacing:0.204951px;word-spacing:0.0163962px;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#49c2cf;fill-opacity:1;fill-rule:evenodd;stroke:#44c1d1;stroke-width:0;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+               x="9850.8652"
+               y="422.79294"
+               id="text377-5-6-1-21-2-8-8-2"><tspan
+                 sodipodi:role="line"
+                 id="tspan377-6-5-7-4-9-8-0-8"
+                 style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Constantia;-inkscape-font-specification:Constantia;fill:#ffffff;stroke-width:0"
+                 x="9850.8652"
+                 y="422.79294">i</tspan></text>
+          </g>
+          <g
+             id="g23-3-4-2-0-5"
+             transform="matrix(0.83763363,0,0,0.83763363,-7060.3148,-106.17419)"
+             style="font-family:Arial, Helvetica, sans-serif;fill:#13223d">
+            <circle
+               style="fill:url(#linearGradient19-8-9-0-8-2);fill-opacity:1;stroke:#00aaff;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+               id="path6-9-3-8-8-3"
+               cx="9856.2793"
+               cy="409.77954"
+               r="16.712999" />
+            <text
+               xml:space="preserve"
+               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:37.7767px;line-height:2;font-family:'Liberation Sans', sans-serif;-inkscape-font-specification:'Liberation Sans, sans-serif Bold';text-align:start;letter-spacing:0.204951px;word-spacing:0.0163962px;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#49c2cf;fill-opacity:1;fill-rule:evenodd;stroke:#44c1d1;stroke-width:0;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+               x="9850.8652"
+               y="422.79294"
+               id="text377-5-6-1-21-2-8-8-2-3-4"><tspan
+                 sodipodi:role="line"
+                 id="tspan377-6-5-7-4-9-8-0-8-9-3"
+                 style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Constantia;-inkscape-font-specification:Constantia;fill:#ffffff;stroke-width:0"
+                 x="9850.8652"
+                 y="422.79294">i</tspan></text>
+          </g>
+          <g
+             id="g259-7-2"
+             transform="matrix(0.83762455,0,0,0.83762455,-7711.3399,992.87854)"
+             style="font-family:Arial, Helvetica, sans-serif;fill:#13223d">
+            <rect
+               style="fill:url(#linearGradient21);fill-opacity:1;stroke:#00aaff;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+               id="rect257-8-3-26"
+               width="33.425999"
+               height="33.426361"
+               x="9802.5"
+               y="327.5"
+               ry="2.3313293" />
+            <g
+               style="fill:#ffffff;fill-rule:evenodd;stroke-width:28.222;stroke-linejoin:round"
+               id="g1781-8-6-9-1-4-4"
+               transform="matrix(0.33554117,0,0,0.33554117,9802.4359,326.93281)">
+              <path
+                 d="m 36,9 h 28 v 3 H 52.5 L 59,18.5 55,22 H 51 L 54.2,18.8 50,14.6 45.8,18.8 49,22 H 45 L 41,18.5 47.5,12 H 36 Z"
+                 id="path1-340-6-7-9-4-9-0"
+                 style="fill:#ffffff" />
+              <path
+                 d="m 32,79 h 6 L 26,94 h -7 z m 36,0 h -6 l 12,15 h 7 z"
+                 id="path2-23-98-8-0-3-6-7"
+                 style="fill:#ffffff" />
+              <rect
+                 x="25"
+                 y="83"
+                 width="50"
+                 height="2.8"
+                 rx="1.2"
+                 id="rect2-198-6-7-3-9-5-0"
+                 style="fill:#ffffff" />
+              <rect
+                 x="20"
+                 y="89"
+                 width="60"
+                 height="3.2"
+                 rx="1.4"
+                 id="rect3-9-6-8-0-8-1-3"
+                 style="fill:#ffffff" />
+              <path
+                 fill-rule="evenodd"
+                 d="m 36.209617,21 h 27.580765 c 7.757089,0 12.928484,6 12.928484,15 v 33 a 7.75709,9 0 0 1 -7.757091,9 H 31.038224 a 7.75709,9 0 0 1 -7.75709,-9 V 36 c 0,-9 5.171393,-15 12.928483,-15 z M 50,25.5 a 2.4133169,2.8 0 1 0 0,5.6 2.4133169,2.8 0 1 0 0,-5.6 z M 31.900123,35 h 36.199753 a 3.4475956,4 0 0 1 3.447595,4 v 15 a 2.5856967,3 0 0 1 -2.585696,3 H 31.038224 A 2.5856967,3 0 0 1 28.452527,54 V 39 a 3.4475956,4 0 0 1 3.447596,-4 z m 0.861898,28 a 3.4475956,4 0 1 0 0,8 3.4475956,4 0 1 0 0,-8 z m 34.475956,0 a 3.4475956,4 0 1 0 0,8 3.4475956,4 0 1 0 0,-8 z m -24.133168,2 h 13.790382 a 1.2928483,1.5 0 0 1 0,3 H 43.104809 a 1.2928483,1.5 0 0 1 0,-3 z m 1.723798,5.5 h 10.342786 a 1.2928483,1.5 0 0 1 0,3 H 44.828607 a 1.2928483,1.5 0 0 1 0,-3 z"
+                 id="path3-8-23-1-3-80-0-4"
+                 style="fill:#ffffff;stroke-width:0.928385" />
+            </g>
+          </g>
+          <g
+             data-indice="9"
+             id="g189">
+            <rect
+               x="52"
+               y="627"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#007fff"
+               id="rect188-6" />
+            <text
+               x="72"
+               y="648"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text189">9</text>
+          </g>
+          <g
+             data-indice="13"
+             id="g190">
+            <rect
+               x="97"
+               y="627"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#59c0d5"
+               id="rect189-7" />
+            <text
+               x="117"
+               y="648"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#081525"
+               id="text190">13</text>
+          </g>
+          <g
+             data-indice="TAD1"
+             id="g191">
+            <rect
+               x="142"
+               y="627"
+               width="72"
+               height="28"
+               rx="14"
+               fill="#737373"
+               id="rect190-3" />
+            <text
+               x="178"
+               y="647.65002"
+               font-size="19px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text191">TAD1</text>
+          </g>
+          <g
+             data-indice="1"
+             id="g192">
+            <rect
+               x="2004"
+               y="754"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#ff0004"
+               id="rect191-3" />
+            <text
+               x="2024"
+               y="775"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text192">P1</text>
+          </g>
+          <g
+             id="g23-3-4-2-0-8"
+             transform="matrix(0.83763363,0,0,0.83763363,-6065.1184,393.25959)"
+             style="font-family:Arial, Helvetica, sans-serif;fill:#13223d">
+            <circle
+               style="fill:url(#linearGradient19-8-9-0-8-6);fill-opacity:1;stroke:#00aaff;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+               id="path6-9-3-8-8-2"
+               cx="9856.2793"
+               cy="409.77954"
+               r="16.712999" />
+            <text
+               xml:space="preserve"
+               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:37.7767px;line-height:2;font-family:'Liberation Sans', sans-serif;-inkscape-font-specification:'Liberation Sans, sans-serif Bold';text-align:start;letter-spacing:0.204951px;word-spacing:0.0163962px;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#49c2cf;fill-opacity:1;fill-rule:evenodd;stroke:#44c1d1;stroke-width:0;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+               x="9850.8652"
+               y="422.79294"
+               id="text377-5-6-1-21-2-8-8-2-3-5"><tspan
+                 sodipodi:role="line"
+                 id="tspan377-6-5-7-4-9-8-0-8-9-4"
+                 style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Constantia;-inkscape-font-specification:Constantia;fill:#ffffff;stroke-width:0"
+                 x="9850.8652"
+                 y="422.79294">i</tspan></text>
+          </g>
+          <g
+             id="g23-3-4-2-0-8-0"
+             transform="matrix(0.83763363,0,0,0.83763363,-5596.3175,1426.7549)"
+             style="font-family:Arial, Helvetica, sans-serif;fill:#13223d">
+            <circle
+               style="fill:url(#linearGradient19-8-9-0-8-6-6);fill-opacity:1;stroke:#00aaff;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+               id="path6-9-3-8-8-2-5"
+               cx="9856.2793"
+               cy="409.77954"
+               r="16.712999" />
+            <text
+               xml:space="preserve"
+               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:37.7767px;line-height:2;font-family:'Liberation Sans', sans-serif;-inkscape-font-specification:'Liberation Sans, sans-serif Bold';text-align:start;letter-spacing:0.204951px;word-spacing:0.0163962px;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#49c2cf;fill-opacity:1;fill-rule:evenodd;stroke:#44c1d1;stroke-width:0;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+               x="9850.8652"
+               y="422.79294"
+               id="text377-5-6-1-21-2-8-8-2-3-5-9"><tspan
+                 sodipodi:role="line"
+                 id="tspan377-6-5-7-4-9-8-0-8-9-4-6"
+                 style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Constantia;-inkscape-font-specification:Constantia;fill:#ffffff;stroke-width:0"
+                 x="9850.8652"
+                 y="422.79294">i</tspan></text>
+          </g>
+          <g
+             id="g259-7-41"
+             transform="matrix(0.83762455,0,0,0.83762455,-6000.771,447.91179)"
+             style="font-family:Arial, Helvetica, sans-serif;fill:#13223d">
+            <rect
+               style="fill:url(#linearGradient17);fill-opacity:1;stroke:#00aaff;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+               id="rect257-8-3-6"
+               width="33.425999"
+               height="33.426361"
+               x="9802.5"
+               y="327.5"
+               ry="2.3313293" />
+            <g
+               style="fill:#ffffff;fill-rule:evenodd;stroke-width:28.222;stroke-linejoin:round"
+               id="g1781-8-6-9-1-4-1"
+               transform="matrix(0.33554117,0,0,0.33554117,9802.4359,326.93281)">
+              <path
+                 d="m 36,9 h 28 v 3 H 52.5 L 59,18.5 55,22 H 51 L 54.2,18.8 50,14.6 45.8,18.8 49,22 H 45 L 41,18.5 47.5,12 H 36 Z"
+                 id="path1-340-6-7-9-4-9-6"
+                 style="fill:#ffffff" />
+              <path
+                 d="m 32,79 h 6 L 26,94 h -7 z m 36,0 h -6 l 12,15 h 7 z"
+                 id="path2-23-98-8-0-3-6-3"
+                 style="fill:#ffffff" />
+              <rect
+                 x="25"
+                 y="83"
+                 width="50"
+                 height="2.8"
+                 rx="1.2"
+                 id="rect2-198-6-7-3-9-5-3"
+                 style="fill:#ffffff" />
+              <rect
+                 x="20"
+                 y="89"
+                 width="60"
+                 height="3.2"
+                 rx="1.4"
+                 id="rect3-9-6-8-0-8-1-5"
+                 style="fill:#ffffff" />
+              <path
+                 fill-rule="evenodd"
+                 d="m 36.209617,21 h 27.580765 c 7.757089,0 12.928484,6 12.928484,15 v 33 a 7.75709,9 0 0 1 -7.757091,9 H 31.038224 a 7.75709,9 0 0 1 -7.75709,-9 V 36 c 0,-9 5.171393,-15 12.928483,-15 z M 50,25.5 a 2.4133169,2.8 0 1 0 0,5.6 2.4133169,2.8 0 1 0 0,-5.6 z M 31.900123,35 h 36.199753 a 3.4475956,4 0 0 1 3.447595,4 v 15 a 2.5856967,3 0 0 1 -2.585696,3 H 31.038224 A 2.5856967,3 0 0 1 28.452527,54 V 39 a 3.4475956,4 0 0 1 3.447596,-4 z m 0.861898,28 a 3.4475956,4 0 1 0 0,8 3.4475956,4 0 1 0 0,-8 z m 34.475956,0 a 3.4475956,4 0 1 0 0,8 3.4475956,4 0 1 0 0,-8 z m -24.133168,2 h 13.790382 a 1.2928483,1.5 0 0 1 0,3 H 43.104809 a 1.2928483,1.5 0 0 1 0,-3 z m 1.723798,5.5 h 10.342786 a 1.2928483,1.5 0 0 1 0,3 H 44.828607 a 1.2928483,1.5 0 0 1 0,-3 z"
+                 id="path3-8-23-1-3-80-0-53"
+                 style="fill:#ffffff;stroke-width:0.928385" />
+            </g>
+          </g>
+          <g
+             id="g23-3-4-2-0-8-4"
+             transform="matrix(0.83763363,0,0,0.83763363,-7689.7978,553.75488)"
+             style="font-family:Arial, Helvetica, sans-serif;fill:#13223d">
+            <circle
+               style="fill:url(#linearGradient19-8-9-0-8-6-2);fill-opacity:1;stroke:#00aaff;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+               id="path6-9-3-8-8-2-4"
+               cx="9856.2793"
+               cy="409.77954"
+               r="16.712999" />
+            <text
+               xml:space="preserve"
+               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:37.7767px;line-height:2;font-family:'Liberation Sans', sans-serif;-inkscape-font-specification:'Liberation Sans, sans-serif Bold';text-align:start;letter-spacing:0.204951px;word-spacing:0.0163962px;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#49c2cf;fill-opacity:1;fill-rule:evenodd;stroke:#44c1d1;stroke-width:0;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+               x="9850.8652"
+               y="422.79294"
+               id="text377-5-6-1-21-2-8-8-2-3-5-2"><tspan
+                 sodipodi:role="line"
+                 id="tspan377-6-5-7-4-9-8-0-8-9-4-9"
+                 style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Constantia;-inkscape-font-specification:Constantia;fill:#ffffff;stroke-width:0"
+                 x="9850.8652"
+                 y="422.79294">i</tspan></text>
+          </g>
+          <g
+             id="g259-7-41-3"
+             transform="matrix(0.83762455,0,0,0.83762455,-7625.4504,608.67859)"
+             style="font-family:Arial, Helvetica, sans-serif;fill:#13223d">
+            <rect
+               style="fill:url(#linearGradient20);fill-opacity:1;stroke:#00aaff;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+               id="rect257-8-3-6-0"
+               width="33.425999"
+               height="33.426361"
+               x="9802.5"
+               y="327.5"
+               ry="2.3313293" />
+            <g
+               style="fill:#ffffff;fill-rule:evenodd;stroke-width:28.222;stroke-linejoin:round"
+               id="g1781-8-6-9-1-4-1-7"
+               transform="matrix(0.33554117,0,0,0.33554117,9802.4359,326.93281)">
+              <path
+                 d="m 36,9 h 28 v 3 H 52.5 L 59,18.5 55,22 H 51 L 54.2,18.8 50,14.6 45.8,18.8 49,22 H 45 L 41,18.5 47.5,12 H 36 Z"
+                 id="path1-340-6-7-9-4-9-6-7"
+                 style="fill:#ffffff" />
+              <path
+                 d="m 32,79 h 6 L 26,94 h -7 z m 36,0 h -6 l 12,15 h 7 z"
+                 id="path2-23-98-8-0-3-6-3-8"
+                 style="fill:#ffffff" />
+              <rect
+                 x="25"
+                 y="83"
+                 width="50"
+                 height="2.8"
+                 rx="1.2"
+                 id="rect2-198-6-7-3-9-5-3-7"
+                 style="fill:#ffffff" />
+              <rect
+                 x="20"
+                 y="89"
+                 width="60"
+                 height="3.2"
+                 rx="1.4"
+                 id="rect3-9-6-8-0-8-1-5-3"
+                 style="fill:#ffffff" />
+              <path
+                 fill-rule="evenodd"
+                 d="m 36.209617,21 h 27.580765 c 7.757089,0 12.928484,6 12.928484,15 v 33 a 7.75709,9 0 0 1 -7.757091,9 H 31.038224 a 7.75709,9 0 0 1 -7.75709,-9 V 36 c 0,-9 5.171393,-15 12.928483,-15 z M 50,25.5 a 2.4133169,2.8 0 1 0 0,5.6 2.4133169,2.8 0 1 0 0,-5.6 z M 31.900123,35 h 36.199753 a 3.4475956,4 0 0 1 3.447595,4 v 15 a 2.5856967,3 0 0 1 -2.585696,3 H 31.038224 A 2.5856967,3 0 0 1 28.452527,54 V 39 a 3.4475956,4 0 0 1 3.447596,-4 z m 0.861898,28 a 3.4475956,4 0 1 0 0,8 3.4475956,4 0 1 0 0,-8 z m 34.475956,0 a 3.4475956,4 0 1 0 0,8 3.4475956,4 0 1 0 0,-8 z m -24.133168,2 h 13.790382 a 1.2928483,1.5 0 0 1 0,3 H 43.104809 a 1.2928483,1.5 0 0 1 0,-3 z m 1.723798,5.5 h 10.342786 a 1.2928483,1.5 0 0 1 0,3 H 44.828607 a 1.2928483,1.5 0 0 1 0,-3 z"
+                 id="path3-8-23-1-3-80-0-53-0"
+                 style="fill:#ffffff;stroke-width:0.928385" />
+            </g>
+          </g>
+          <g
+             id="g259-7-41-2"
+             transform="matrix(0.83762455,0,0,0.83762455,-5364.5801,33.259482)"
+             style="font-family:Arial, Helvetica, sans-serif;fill:#13223d">
+            <rect
+               style="fill:url(#linearGradient18);fill-opacity:1;stroke:#00aaff;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+               id="rect257-8-3-6-1"
+               width="33.425999"
+               height="33.426361"
+               x="9802.5"
+               y="327.5"
+               ry="2.3313293" />
+            <g
+               style="fill:#ffffff;fill-rule:evenodd;stroke-width:28.222;stroke-linejoin:round"
+               id="g1781-8-6-9-1-4-1-4"
+               transform="matrix(0.33554117,0,0,0.33554117,9802.4359,326.93281)">
+              <path
+                 d="m 36,9 h 28 v 3 H 52.5 L 59,18.5 55,22 H 51 L 54.2,18.8 50,14.6 45.8,18.8 49,22 H 45 L 41,18.5 47.5,12 H 36 Z"
+                 id="path1-340-6-7-9-4-9-6-6"
+                 style="fill:#ffffff" />
+              <path
+                 d="m 32,79 h 6 L 26,94 h -7 z m 36,0 h -6 l 12,15 h 7 z"
+                 id="path2-23-98-8-0-3-6-3-2"
+                 style="fill:#ffffff" />
+              <rect
+                 x="25"
+                 y="83"
+                 width="50"
+                 height="2.8"
+                 rx="1.2"
+                 id="rect2-198-6-7-3-9-5-3-9"
+                 style="fill:#ffffff" />
+              <rect
+                 x="20"
+                 y="89"
+                 width="60"
+                 height="3.2"
+                 rx="1.4"
+                 id="rect3-9-6-8-0-8-1-5-1"
+                 style="fill:#ffffff" />
+              <path
+                 fill-rule="evenodd"
+                 d="m 36.209617,21 h 27.580765 c 7.757089,0 12.928484,6 12.928484,15 v 33 a 7.75709,9 0 0 1 -7.757091,9 H 31.038224 a 7.75709,9 0 0 1 -7.75709,-9 V 36 c 0,-9 5.171393,-15 12.928483,-15 z M 50,25.5 a 2.4133169,2.8 0 1 0 0,5.6 2.4133169,2.8 0 1 0 0,-5.6 z M 31.900123,35 h 36.199753 a 3.4475956,4 0 0 1 3.447595,4 v 15 a 2.5856967,3 0 0 1 -2.585696,3 H 31.038224 A 2.5856967,3 0 0 1 28.452527,54 V 39 a 3.4475956,4 0 0 1 3.447596,-4 z m 0.861898,28 a 3.4475956,4 0 1 0 0,8 3.4475956,4 0 1 0 0,-8 z m 34.475956,0 a 3.4475956,4 0 1 0 0,8 3.4475956,4 0 1 0 0,-8 z m -24.133168,2 h 13.790382 a 1.2928483,1.5 0 0 1 0,3 H 43.104809 a 1.2928483,1.5 0 0 1 0,-3 z m 1.723798,5.5 h 10.342786 a 1.2928483,1.5 0 0 1 0,3 H 44.828607 a 1.2928483,1.5 0 0 1 0,-3 z"
+                 id="path3-8-23-1-3-80-0-53-5"
+                 style="fill:#ffffff;stroke-width:0.928385" />
+            </g>
+          </g>
+          <g
+             data-indice="2"
+             id="g193">
+            <rect
+               x="2049"
+               y="754"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#7e05a4"
+               id="rect192-5" />
+            <text
+               x="2069"
+               y="775"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text193">P2</text>
+          </g>
+          <g
+             data-indice="3"
+             id="g194">
+            <rect
+               x="2094"
+               y="754"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#e6db00"
+               id="rect193-6" />
+            <text
+               x="2114"
+               y="775"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#081525"
+               id="text194">P3</text>
+          </g>
+          <g
+             data-indice="4"
+             id="g195">
+            <rect
+               x="2139"
+               y="754"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#00aaff"
+               id="rect194-9" />
+            <text
+               x="2159"
+               y="775"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#081525"
+               id="text195">4</text>
+          </g>
+          <g
+             data-indice="12"
+             id="g196">
+            <rect
+               x="2184"
+               y="754"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#32c8a3"
+               id="rect195-4" />
+            <text
+               x="2204"
+               y="775"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#081525"
+               id="text196">12</text>
+          </g>
+          <g
+             data-indice="12"
+             id="g197">
+            <rect
+               x="2732"
+               y="1340"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#32c8a3"
+               id="rect196-4" />
+            <text
+               x="2752"
+               y="1361"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#081525"
+               id="text197">12</text>
+          </g>
+          <g
+             data-indice="S4"
+             id="g198">
+            <rect
+               x="2777"
+               y="1340"
+               width="46"
+               height="28"
+               rx="14"
+               fill="#ff8c00"
+               id="rect197-5" />
+            <text
+               x="2800"
+               y="1361"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#081525"
+               id="text198">S4</text>
+          </g>
+          <g
+             data-indice="S5"
+             id="g199">
+            <rect
+               x="1433"
+               y="575.20001"
+               width="46"
+               height="28"
+               rx="14"
+               fill="#ffca00"
+               id="rect198-9" />
+            <text
+               x="1456"
+               y="596.20001"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#081525"
+               id="text199">S5</text>
+          </g>
+          <g
+             data-indice="S2"
+             id="g200">
+            <rect
+               x="620"
+               y="883"
+               width="46"
+               height="28"
+               rx="14"
+               fill="#007fff"
+               id="rect199-6" />
+            <text
+               x="643"
+               y="904"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text200">S2</text>
+          </g>
+          <g
+             data-indice="TAD1"
+             id="g201">
+            <rect
+               x="67"
+               y="1048"
+               width="72"
+               height="28"
+               rx="14"
+               fill="#737373"
+               id="rect200-9" />
+            <text
+               x="103"
+               y="1068.65"
+               font-size="19px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text201">TAD1</text>
+          </g>
+          <g
+             data-indice="S1"
+             id="g202">
+            <rect
+               x="942.13702"
+               y="995"
+               width="46"
+               height="28"
+               rx="14"
+               fill="#59c0d5"
+               id="rect201-2" />
+            <text
+               x="965.13702"
+               y="1016"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#081525"
+               id="text202">S1</text>
+          </g>
+          <g
+             data-indice="S1"
+             id="g203">
+            <rect
+               x="1530"
+               y="242"
+               width="46"
+               height="28"
+               rx="14"
+               fill="#59c0d5"
+               id="rect202-9" />
+            <text
+               x="1553"
+               y="263"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#081525"
+               id="text203">S1</text>
+          </g>
+          <g
+             data-indice="S3"
+             id="g204">
+            <rect
+               x="1883"
+               y="188"
+               width="46"
+               height="28"
+               rx="14"
+               fill="#96002f"
+               id="rect203-5" />
+            <text
+               x="1906"
+               y="209"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text204">S3</text>
+          </g>
+          <g
+             data-indice="TAD2"
+             id="g205">
+            <rect
+               x="1934"
+               y="188"
+               width="72"
+               height="28"
+               rx="14"
+               fill="#737373"
+               id="rect204-6" />
+            <text
+               x="1970"
+               y="208.64999"
+               font-size="19px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text205">TAD2</text>
+          </g>
+          <g
+             data-indice="TAD2"
+             id="g206">
+            <rect
+               x="2253"
+               y="48"
+               width="72"
+               height="28"
+               rx="14"
+               fill="#737373"
+               id="rect205-1" />
+            <text
+               x="2289"
+               y="68.650002"
+               font-size="19px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#ffffff"
+               id="text206">TAD2</text>
+          </g>
+          <g
+             data-indice="10"
+             id="g207">
+            <rect
+               x="2774"
+               y="465"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#ffca00"
+               id="rect206-7" />
+            <text
+               x="2794"
+               y="486"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#081525"
+               id="text207">10</text>
+          </g>
+        </g>
+        <g
+           id="quartiers"
+           font-style="italic"
+           fill="#58687b">
+          <text
+             x="187"
+             y="834.90002"
+             font-size="14px"
+             text-anchor="middle"
+             id="text208">Quartier résidentiel</text>
+          <text
+             x="187"
+             y="855.90002"
+             font-size="14px"
+             text-anchor="middle"
+             id="text209">de Bellevue</text>
+          <text
+             x="2230"
+             y="160.95"
+             font-size="17px"
+             text-anchor="middle"
+             id="text210">Quartier résidentiel de l’Observatoire</text>
+        </g>
+        <g
+           id="pictogrammes"
+           fill="#52657b">
+          <g
+             id="g23-3-4"
+             transform="matrix(0.83763363,0,0,0.83763363,-7770.948,1372.7549)"
+             style="font-family:Arial, Helvetica, sans-serif;fill:#13223d">
+            <circle
+               style="fill:url(#linearGradient19-8-9);fill-opacity:1;stroke:#00aaff;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+               id="path6-9-3"
+               cx="9856.2793"
+               cy="409.77954"
+               r="16.712999" />
+            <text
+               xml:space="preserve"
+               style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:37.7767px;line-height:2;font-family:'Liberation Sans', sans-serif;-inkscape-font-specification:'Liberation Sans, sans-serif Bold';text-align:start;letter-spacing:0.204951px;word-spacing:0.0163962px;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#49c2cf;fill-opacity:1;fill-rule:evenodd;stroke:#44c1d1;stroke-width:0;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+               x="9850.8652"
+               y="422.79294"
+               id="text377-5-6-1-21-2-8-8"><tspan
+                 sodipodi:role="line"
+                 id="tspan377-6-5-7-4-9-8-0"
+                 style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Constantia;-inkscape-font-specification:Constantia;fill:#ffffff;stroke-width:0"
+                 x="9850.8652"
+                 y="422.79294">i</tspan></text>
+          </g>
+          <g
+             transform="translate(184,1725)"
+             fill="#6c7e92"
+             id="g233">
+            <title
+               id="title232">Aéroport</title>
+            <path
+               d="m -32,-11 h 5 l 8,7 h 13 l -13,-25 h 7 l 22,25 h 15 q 10,0 10,4 0,4 -10,4 H 10 l -22,25 h -7 L -6,4 h -13 l -8,7 h -5 l 3,-11 z"
+               id="path233-8" />
+          </g>
+        </g>
+      </g>
+      <g
+         id="legend">
+        <g
+           id="entete">
+          <text
+             x="171"
+             y="91.800003"
+             font-size="48px"
+             font-weight="bold"
+             letter-spacing="-1.3"
+             id="text234">Plan du réseau</text>
+          <text
+             x="173"
+             y="129"
+             font-size="20px"
+             fill="#44536a"
+             id="text235">3 ligne Pulse • 10 lignes Complémentaire • 5 lignes Soyeuse • 2 lignes à la demande</text>
+          <g
+             id="g4340-0-9-5"
+             transform="matrix(0.09499843,0,0,0.09499843,-5066.5535,-4016.1985)"
+             style="font-family:Arial, Helvetica, sans-serif;fill:#13223d;fill-rule:evenodd;stroke-width:28.222;stroke-linejoin:round">
+            <rect
+               style="fill:url(#linearGradient3850-6-07);fill-rule:evenodd;stroke:#44a2b4;stroke-width:0;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+               id="rect4339-2-7-9"
+               width="1000"
+               height="1000"
+               x="53869.883"
+               y="42760.699"
+               ry="198.3548" />
+            <text
+               xml:space="preserve"
+               style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:1130.16px;line-height:2;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';text-align:start;letter-spacing:6.13148px;word-spacing:0.490521px;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#49c2cf;fill-opacity:1;fill-rule:evenodd;stroke:#44c1d1;stroke-width:0;stroke-dasharray:none;stroke-opacity:1"
+               x="53956.281"
+               y="43664.645"
+               id="text4339-8-3-9"><tspan
+                 sodipodi:role="line"
+                 id="tspan4339-2-7-8"
+                 style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';fill:#ffffff;stroke-width:0"
+                 x="53956.281"
+                 y="43664.645">U</tspan></text>
+          </g>
+        </g>
+        <g
+           id="symboles">
+          <rect
+             x="2530"
+             y="32"
+             width="422"
+             height="210"
+             rx="18"
+             fill="#ffffff"
+             stroke="#cad5e0"
+             stroke-width="2"
+             id="rect235-5" />
+          <text
+             x="2665"
+             y="69.349998"
+             font-size="21px"
+             font-weight="bold"
+             id="text236">Ligne de bus</text>
+          <path
+             d="m 2560,62 h 70"
+             stroke="#ff0004"
+             stroke-width="7"
+             id="path236-6" />
+          <text
+             x="2665"
+             y="106.35"
+             font-size="21px"
+             id="text237">Arrêt</text>
+          <path
+             d="m 2560,99 h 70"
+             stroke="#007fff"
+             stroke-width="7"
+             id="path237-0" />
+          <circle
+             cx="2595"
+             cy="99"
+             r="5.5"
+             stroke="#007fff"
+             fill="#ffffff"
+             stroke-width="3"
+             id="circle237" />
+          <text
+             x="2665"
+             y="141.35001"
+             font-size="21px"
+             id="text238">Correspondance</text>
+          <path
+             d="m 2560,134 h 70"
+             stroke="#007fff"
+             stroke-width="7"
+             id="path238-6" />
+          <path
+             d="m 2560,145 h 70"
+             stroke="#ff8c00"
+             stroke-width="7"
+             id="path239-0" />
+          <rect
+             x="2587"
+             y="126"
+             width="16"
+             height="27"
+             rx="8"
+             stroke="#111820"
+             fill="#ffffff"
+             stroke-width="3.5"
+             id="rect239-4" />
+          <text
+             x="2665"
+             y="183.35001"
+             font-size="21px"
+             id="text239">Terminus</text>
+          <g
+             data-indice="5"
+             id="g240">
+            <rect
+               x="2575"
+               y="162"
+               width="40"
+               height="28"
+               rx="14"
+               fill="#ff8c00"
+               id="rect240-7" />
+            <text
+               x="2595"
+               y="183"
+               font-size="20px"
+               font-weight="bold"
+               text-anchor="middle"
+               fill="#081525"
+               id="text240">5</text>
+          </g>
+          <text
+             x="2665"
+             y="223.35001"
+             font-size="21px"
+             id="text241">Transport à la demande</text>
+          <path
+             d="m 2560,216 h 70"
+             stroke="#737373"
+             stroke-width="6"
+             stroke-dasharray="11, 9"
+             id="path241-8" />
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
